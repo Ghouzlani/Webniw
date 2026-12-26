@@ -1,4 +1,4 @@
-import { $, $$, on, still, press, seen } from './lib/dom.js';
+import { $, $$, on, still, rtl, flow, face, press, seen } from './lib/dom.js';
 import { drawCertificate } from './lib/certificate.js';
 
 /* ---------- the still life ---------- */
@@ -15,12 +15,12 @@ const box = $('#hero-gl');
   const dip = createDiploma({ width: .84, text: { name: 'Dr Salma Idrissi', course: 'Advanced Echocardiography', left: 'Institute of Practice', right: '14 June 2025' } }); set.add(dip.root);
   const spot = new T.Vector3(1.38, 1.64, .1), TAN = Math.tan(12 * Math.PI / 180), LEFT = -1.24, RIGHT = 1.92;
   /* frame it: beside the words on wide screens, in the space they leave free, and below them on narrow ones */
-  const words = () => { const r = document.createRange(); return Math.max(...$$('.hero h1, .hero .lead, .hero .row').map((e) => { r.selectNodeContents(e); return r.getBoundingClientRect().right; })) - box.getBoundingClientRect().left; };
+  const words = () => { const r = document.createRange(), side = rtl ? 'left' : 'right', all = $$('.hero h1, .hero .lead, .hero .row').map((e) => { r.selectNodeContents(e); return r.getBoundingClientRect()[side]; }); return (rtl ? Math.min(...all) : Math.max(...all)) - box.getBoundingClientRect().left; };
   /* two arrangements: a wide shelf, and a taller pile for phones */
   const arrange = (wide) => { const [px, fx, bx, bz] = wide ? [-.34, .66, 1.27, .5] : [-.22, .60, 1.0, .72]; pile.position.x = s0.position.x = px; fig.root.position.x = s1.position.x = fx; bag.root.position.set(bx, 0, bz); s2.position.set(bx, .002, bz); wide ? spot.set(1.38, 1.64, .1) : spot.set(.86, 2.3, -.1); };
   st.onFit((w, h) => {
     const wide = matchMedia('(min-width:62.01rem)').matches, a = w / h; let d; arrange(wide);
-    if (wide) { const edge = w - Math.max(0, (w - 1600) / 2); d = Math.max(6.7, (RIGHT - LEFT) * w / (2 * TAN * a * (edge - words() - 30))); st.camera.position.set(0, 1.3, d); st.camera.lookAt(0, 1.02, 0); set.position.x = TAN * d * a * (2 * edge / w - 1) - RIGHT; }
+    if (wide) { const side = Math.max(0, (w - 1600) / 2), edge = rtl ? side : w - side; d = Math.max(6.7, (RIGHT - LEFT) * w / (2 * TAN * a * (Math.abs(edge - words()) - 30))); st.camera.position.set(0, 1.3, d); st.camera.lookAt(0, 1.02, 0); set.position.x = TAN * d * a * (2 * edge / w - 1) - (rtl ? LEFT : RIGHT); }
     else { d = Math.max(2.8 / a, 2.95) / (2 * TAN); st.camera.position.set(0, 1.55, d); st.camera.lookAt(0, 1.3, 0); set.position.x = -.13; }
   });
   document.fonts.ready.then(() => st.size());
@@ -47,7 +47,7 @@ const box = $('#hero-gl');
 /* ---------- your name on it ---------- */
 const input = $('#name-i'), win = $('#name-w'), url = $('[data-url]', win), kinds = $('#name-k'); let kind = 'model', mine = false;
 const cert = $('.ms__cert canvas', win);
-const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '') || 'yourname';
+const slug = (s) => (s === 'ياسمين العلوي' ? 'Yasmine Alaoui' : s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '') || 'yourname';
 function write(n) {
   const name = n.trim() || 'Your Name'; drawCertificate(cert, { name, course: 'Advanced Echocardiography', left: 'Institute of Practice', right: '14 June 2025', sample: false }); url.textContent = slug(name) + (kind === 'academy' ? '.academy' : '.com');
   $$('[data-name]', win).forEach((e) => { if ('split' in e.dataset) { const w = name.split(/\s+/); e.replaceChildren(...(w.length > 1 ? [w[0], w.slice(1).join(' ')] : w).map((x) => Object.assign(document.createElement('span'), { textContent: x }))); const long = Math.max(...w.map((x) => x.length), w.slice(1).join(' ').length); e.style.fontSize = long > 7 ? `min(${(17 * 7.4 / long).toFixed(2)}cqw,33cqh)` : ''; } else e.textContent = name; });
@@ -56,11 +56,11 @@ function show(k, quiet) {
   const old = $(`[data-s="${kind}"]`, win), nu = $(`[data-s="${k}"]`, win); kind = k; win.dataset.k = k; press(kinds, $(`[data-k="${k}"]`, kinds)); write(input.value); if (old === nu) return;
   nu.hidden = false; nu.style.zIndex = 2; old.style.zIndex = 1; const end = () => { old.hidden = true; nu.style.zIndex = ''; };
   if (still || quiet) return end(); $$('article', win).forEach((a) => { if (a !== nu && a !== old) a.hidden = true; });
-  nu.animate([{ clipPath: 'inset(0 0 0 100%)' }, { clipPath: 'inset(0)' }], { duration: 760, easing: 'cubic-bezier(.65,0,.15,1)' }).onfinish = end;
+  nu.animate([{ clipPath: rtl ? 'inset(0 100% 0 0)' : 'inset(0 0 0 100%)' }, { clipPath: 'inset(0)' }], { duration: 760, easing: 'cubic-bezier(.65,0,.15,1)' }).onfinish = end;
 }
 on(kinds, 'click', (e) => { const b = e.target.closest('button'); if (b) { mine = true; show(b.dataset.k); } });
 on(input, 'input', () => { mine = true; write(input.value); }); on(input, 'focus', () => { if (!mine) { mine = true; input.select(); } }); on($('#name-f'), 'submit', (e) => { e.preventDefault(); input.blur(); });
-write(input.value); document.fonts.load('500 40px "Ysabeau"').then(() => write(input.value));
+write(input.value); face('500 40px "Ysabeau"').then(() => write(input.value));
 if (!still) seen(win, () => { const seq = ['professional', 'academy', 'store', 'model']; let i = 0; const go = () => { if (mine || i >= seq.length) return; show(seq[i++]); setTimeout(go, 3400); }; setTimeout(go, 2600); }, { threshold: .5 });
 
 /* ---------- the fan of services ---------- */

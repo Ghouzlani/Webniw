@@ -1,0 +1,471 @@
+// The home page.
+
+## index
+
+Webniw. Academies, portfolios and stores, designed and built
+Webniw. Académies, portfolios et boutiques, conçus et réalisés
+Webniw. أكاديميات ومواقع شخصية ومتاجر، تصميمًا وتنفيذًا
+
+Webniw designs and builds online academies, portfolios for models and professionals, and stores. You approve the design before we build it, and we look after it once it is live.
+Webniw conçoit et réalise des académies en ligne, des portfolios pour mannequins et professionnels, et des boutiques. Vous validez le design avant la réalisation, et nous nous en occupons une fois en ligne.
+تصمم Webniw وتنفذ أكاديميات على الإنترنت، ومواقع شخصية لعارضي الأزياء والمهنيين، ومتاجر. توافق على التصميم قبل أن ننفذه، ونعتني به بعد إطلاقه.
+
+A web design studio that builds online academies, portfolios for models and professionals, and stores.
+Un studio de création web qui réalise des académies en ligne, des portfolios pour mannequins et professionnels, et des boutiques.
+استوديو لتصميم المواقع ينجز أكاديميات على الإنترنت، ومواقع شخصية لعارضي الأزياء والمهنيين، ومتاجر.
+
+Your work deserves its own address
+Votre travail mérite sa propre adresse
+عملك يستحق عنوانًا خاصًا به
+
+Your work deserves its own address.
+Votre travail mérite sa propre adresse.
+عملك يستحق عنوانًا خاصًا به.
+
+We design and build online academies, portfolios for models and professionals, and stores that customers enjoy using.
+Nous concevons et réalisons des académies en ligne, des portfolios pour mannequins et professionnels, et des boutiques agréables à utiliser.
+نصمم وننفذ أكاديميات على الإنترنت، ومواقع شخصية لعارضي الأزياء والمهنيين، ومتاجر يستمتع الزبائن باستعمالها.
+
+Try it with your name
+Essayer avec votre nom
+جرّبه باسمك
+
+See your name on it.
+Voyez-y votre nom.
+شاهد اسمك عليه.
+
+Type your name, or your brand’s
+Tapez votre nom, ou celui de votre marque
+اكتب اسمك أو اسم علامتك
+
+Kind of site
+Type de site
+نوع الموقع
+
+Model
+Mannequin
+عارضة أزياء
+
+Professional
+Professionnel
+مهنية
+
+Academy
+Académie
+أكاديمية
+
+Store
+Boutique
+متجر
+
+Yasmine Alaoui
+=
+ياسمين العلوي
+
+Book
+Book
+الصور
+
+Digitals
+Polas
+صور طبيعية
+
+Work
+Parcours
+الأعمال
+
+Contact
+Contact
+اتصل بي
+
+176 cm
+176 cm
+176 سم
+
+84, 62, 90
+84, 62, 90
+84، 62، 90
+
+Paris and Casablanca
+Paris et Casablanca
+باريس والدار البيضاء
+
+Practice
+Cabinet
+العيادة
+
+Papers
+Articles
+الأبحاث
+
+Certificates
+Certificats
+الشهادات
+
+FR
+=
+=
+
+EN
+=
+=
+
+Cardiologist. Fifteen years helping people keep their hearts in good order.
+Cardiologue. Quinze ans à aider les gens à garder un cœur en bonne santé.
+طبيبة قلب. خمس عشرة سنة في مساعدة الناس على الحفاظ على صحة قلوبهم.
+
+Book a consultation
+Prendre rendez-vous
+احجز موعدًا
+
+Download résumé
+Télécharger le CV
+حمّل السيرة الذاتية
+
+Courses
+Cours
+الدورات
+
+Exams
+Examens
+الاختبارات
+
+Sign in
+Se connecter
+تسجيل الدخول
+
+The present perfect
+Le present perfect
+المضارع التام
+
+Lesson 4 of 12
+Leçon 4 sur 12
+الدرس 4 من 12
+
+Continue
+Continuer
+متابعة
+
+New in
+Nouveautés
+الجديد
+
+Bags
+Sacs
+الحقائب
+
+Care
+Entretien
+العناية
+
+Bag (1)
+Panier (1)
+السلة (1)
+
+The Medina bag
+Le sac Médina
+حقيبة المدينة
+
+Full-grain leather, stitched by hand.
+Cuir pleine fleur, cousu à la main.
+جلد طبيعي كامل، مخيط باليد.
+
+Add to bag, 2,400 MAD
+Ajouter au panier, 2 400 MAD
+أضف إلى السلة، 2 400 درهم
+
+We check that your address is free, register it for you, and set up an email address to match.
+Nous vérifions que votre adresse est libre, nous l’enregistrons à votre nom et nous créons une adresse email assortie.
+نتأكد من أن عنوانك متاح، ونسجله باسمك، وننشئ لك بريدًا إلكترونيًا مطابقًا.
+
+Pick the one that fits you.
+Choisissez celui qui vous va.
+اختر ما يناسبك.
+
+Lessons, exams, certificates and payments, under your own name.
+Leçons, examens, certificats et paiements, sous votre propre nom.
+دروس واختبارات وشهادات ومدفوعات، تحت اسمك أنت.
+
+Your book, your sizes and a 3D figure made to your measurements.
+Votre book, vos mensurations et une silhouette 3D à vos mesures.
+صورك وقياساتك ومجسم ثلاثي الأبعاد على مقاسك.
+
+Experience, papers and certificates that people can open and check.
+Parcours, articles et certificats que l’on peut ouvrir et vérifier.
+مسارك وأبحاثك وشهاداتك، يمكن لأي شخص فتحها والتحقق منها.
+
+Products customers can turn around, and a checkout that takes a minute.
+Des produits que l’on fait tourner, et un paiement en une minute.
+منتجات يديرها الزبون كما يشاء، وعملية شراء في دقيقة.
+
+One page with one thing to do.
+Une page, une seule chose à faire.
+صفحة واحدة، وخطوة واحدة.
+
+Booking, client areas and the tool that replaces your spreadsheet.
+Réservations, espaces clients et l’outil qui remplace votre tableur.
+حجوزات وفضاءات للعملاء، والأداة التي تغنيك عن جدول إكسل.
+
+Two you can open right now.
+Deux à ouvrir tout de suite.
+موقعان يمكنك فتحهما الآن.
+
+Both are online and in use. Have a look around, then tell us what yours should do differently.
+Les deux sont en ligne et utilisés. Faites-en le tour, puis dites-nous ce que le vôtre devrait faire autrement.
+كلاهما على الإنترنت ومستعمل. تجول فيهما، ثم أخبرنا بما تريده مختلفًا في موقعك.
+
+The Teacher, home page: English lessons in Casablanca and online
+The Teacher, page d’accueil : cours d’anglais à Casablanca et en ligne
+The Teacher، الصفحة الرئيسية: دروس إنجليزية في الدار البيضاء وعن بعد
+
+The Teacher
+=
+=
+
+English lessons in Casablanca and online, with sample lessons and a level test.
+Cours d’anglais à Casablanca et en ligne, avec des leçons d’essai et un test de niveau.
+دروس إنجليزية في الدار البيضاء وعن بعد، مع دروس تجريبية واختبار لتحديد المستوى.
+
+StudyBFA, a course page with chapters and revision tools
+StudyBFA, une page de cours avec chapitres et outils de révision
+StudyBFA، صفحة مادة بفصولها وأدوات المراجعة
+
+StudyBFA
+=
+=
+
+Revision for banking, finance and insurance students, by semester and subject.
+Révisions pour étudiants en banque, finance et assurance, par semestre et par matière.
+مراجعة لطلبة البنوك والمالية والتأمين، حسب الفصل والمادة.
+
+What you do, and what we do.
+Ce que vous faites, ce que nous faisons.
+ما عليك، وما علينا.
+
+Tell us about it
+Parlez-nous-en
+أخبرنا عنه
+
+You
+Vous
+أنت
+
+We
+Nous
+نحن
+
+answer six short questions.
+répondez à six courtes questions.
+تجيب عن ستة أسئلة قصيرة.
+
+reply within one working day with ideas and a time to talk.
+répondons sous un jour ouvré, avec des idées et une heure pour en parler.
+نرد خلال يوم عمل بأفكار وموعد للحديث.
+
+Agree the plan
+Convenir du plan
+نتفق على الخطة
+
+choose what goes in.
+choisissez ce qu’il contiendra.
+تختار ما يحتويه الموقع.
+
+send one fixed price and the dates, in writing.
+envoyons un prix fixe et les dates, par écrit.
+نرسل سعرًا ثابتًا والمواعيد، كتابةً.
+
+See it first
+Le voir avant
+تراه أولًا
+
+look at the design and ask for changes.
+regardez le design et demandez des changements.
+تطلع على التصميم وتطلب التعديلات.
+
+build only after you approve it.
+réalisons le site seulement après votre accord.
+لا نبدأ التنفيذ إلا بعد موافقتك.
+
+Open the doors
+Ouvrir les portes
+نفتح الأبواب
+
+share your address.
+partagez votre adresse.
+تشارك عنوانك.
+
+put it live, then stay for updates, fixes and new pages.
+le mettons en ligne, puis restons là pour les mises à jour, les corrections et les nouvelles pages.
+نطلق الموقع، ونبقى معك للتحديثات والإصلاحات والصفحات الجديدة.
+
+Every site comes with these.
+Inclus avec chaque site.
+كل موقع يأتي مع هذا.
+
+Your address and email
+Votre adresse et votre email
+عنوانك وبريدك
+
+yourname.com and hello@yourname.com, registered to you.
+votrenom.com et bonjour@votrenom.com, enregistrés à votre nom.
+العنوان yourname.com والبريد hello@yourname.com، مسجلان باسمك.
+
+Hosting and security
+Hébergement et sécurité
+الاستضافة والحماية
+
+Fast servers, HTTPS and backups. You never have to think about them.
+Serveurs rapides, HTTPS et sauvegardes. Vous n’avez jamais à y penser.
+خوادم سريعة واتصال مشفر ونسخ احتياطية. لا داعي لأن تفكر فيها أبدًا.
+
+Your languages
+Vos langues
+لغاتك
+
+French, English and Arabic, with Arabic laid out from right to left.
+Français, anglais et arabe, avec une mise en page de droite à gauche pour l’arabe.
+العربية والفرنسية والإنجليزية، مع تصميم عربي حقيقي من اليمين إلى اليسار.
+
+Every screen
+Tous les écrans
+كل الشاشات
+
+Phone, tablet and computer, each one designed and checked.
+Téléphone, tablette et ordinateur, chacun conçu et vérifié.
+الهاتف واللوح والحاسوب، كل واحد مصمم ومجرّب.
+
+Found on Google
+Trouvé sur Google
+يظهر على Google
+
+Clear titles, quick pages and a good preview when someone shares your link.
+Des titres clairs, des pages rapides et un bel aperçu quand on partage votre lien.
+عناوين واضحة وصفحات سريعة، ومعاينة جميلة حين يشارك أحدهم رابطك.
+
+Changes after launch
+Des changements après la mise en ligne
+تعديلات بعد الإطلاق
+
+Edit it yourself, or send us a note and we do it.
+Modifiez-le vous-même, ou envoyez-nous un mot et nous le faisons.
+عدّله بنفسك، أو أرسل لنا رسالة ونتولى الأمر.
+
+Before you ask.
+Avant que vous ne demandiez.
+قبل أن تسأل.
+
+How much does it cost?
+Combien ça coûte ?
+كم يكلف؟
+
+It depends on what goes in it, so we don’t publish a list. After a short call you get one fixed price in writing. Work starts only once you have agreed to it.
+Cela dépend de ce que vous y mettez, c’est pourquoi nous ne publions pas de liste. Après un court appel, vous recevez un prix fixe par écrit. Le travail ne commence qu’une fois votre accord donné.
+يعتمد ذلك على محتوى الموقع، لهذا لا ننشر لائحة أسعار. بعد مكالمة قصيرة تتوصل بسعر ثابت كتابةً، ولا يبدأ العمل إلا بعد موافقتك.
+
+How long does it take?
+Combien de temps faut-il ?
+كم يستغرق؟
+
+A landing page is quick and an academy takes longer. The dates come with your quote, so you know them before you say yes.
+Une landing page va vite, une académie prend plus de temps. Les dates accompagnent votre devis, vous les connaissez donc avant de dire oui.
+صفحة الهبوط سريعة، والأكاديمية تأخذ وقتًا أطول. تأتي المواعيد مع عرض السعر، فتعرفها قبل أن توافق.
+
+I already have a website. Can you improve it?
+J’ai déjà un site. Pouvez-vous l’améliorer ?
+لدي موقع. هل يمكنكم تحسينه؟
+
+Yes. We can redesign it and keep your address, your texts and your place on Google.
+Oui. Nous pouvons le repenser en gardant votre adresse, vos textes et votre place sur Google.
+نعم. نعيد تصميمه ونحافظ على عنوانك ونصوصك ومكانك على Google.
+
+I don’t have photos or texts yet.
+Je n’ai encore ni photos ni textes.
+ليست لدي صور ولا نصوص بعد.
+
+That’s common. Tell us what you have. We write a first version with you and tell you exactly which photos to take.
+C’est courant. Dites-nous ce que vous avez. Nous écrivons une première version avec vous et vous disons exactement quelles photos prendre.
+هذا شائع. أخبرنا بما لديك. نكتب معك نسخة أولى، ونخبرك بالضبط أي صور تلتقط.
+
+Who owns the site?
+À qui appartient le site ?
+من يملك الموقع؟
+
+You do. The address is registered to you, and everything we design for you is yours.
+À vous. L’adresse est enregistrée à votre nom, et tout ce que nous créons pour vous vous appartient.
+أنت. العنوان مسجل باسمك، وكل ما نصممه لك ملكك.
+
+Can I change it myself later?
+Pourrai-je le modifier moi-même ?
+هل يمكنني تعديله بنفسي لاحقًا؟
+
+Yes, if you want to. We show you how to update it. If you would rather not, send us a note and we make the change.
+Oui, si vous le souhaitez. Nous vous montrons comment faire. Sinon, envoyez-nous un mot et nous nous en chargeons.
+نعم، إن أردت. نريك كيف تحدّثه. وإن كنت لا تفضل ذلك، أرسل لنا رسالة ونجري التعديل.
+
+What shall we build?
+Que construisons-nous ?
+ماذا نبني لك؟
+
+Choose one. Six short questions later, we have what we need to reply with real ideas.
+Choisissez. Six courtes questions plus tard, nous avons ce qu’il faut pour vous répondre avec de vraies idées.
+اختر واحدًا. بعد ستة أسئلة قصيرة يصبح لدينا ما يكفي لنرد عليك بأفكار حقيقية.
+
+An academy
+Une académie
+أكاديمية
+
+A model portfolio
+Un portfolio de mannequin
+موقع عارض أزياء
+
+A professional portfolio
+Un portfolio professionnel
+موقع مهني
+
+A store
+Une boutique
+متجر
+
+A landing page
+Une landing page
+صفحة هبوط
+
+An app
+Une application
+تطبيق
+
+I’m not sure yet
+Je ne sais pas encore
+لست متأكدًا بعد
+
+## home.js
+
+Dr Salma Idrissi
+=
+د. سلمى الإدريسي
+
+Advanced Echocardiography
+Échocardiographie avancée
+تخطيط صدى القلب المتقدم
+
+Institute of Practice
+Institut de Pratique
+معهد الممارسة
+
+14 June 2025
+14 juin 2025
+14 يونيو 2025
+
+Your Name
+Votre nom
+اسمك
+
+yourname
+votrenom
+yourname
+
+## index !code
+
+value="Yasmine Alaoui"
+value="Yasmine Alaoui"
+value="ياسمين العلوي"

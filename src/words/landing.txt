@@ -1,0 +1,309 @@
+// The page for landing pages, and the five-second test.
+
+## landing-pages
+
+Landing pages that people understand in five seconds. Webniw
+Des landing pages que l’on comprend en cinq secondes. Webniw
+صفحات هبوط تُفهم في خمس ثوانٍ. Webniw
+
+One page with one thing to do, for a launch, an event or an advert. Take the five-second test and see the difference a clear page makes.
+Une page, une seule chose à faire, pour un lancement, un événement ou une publicité. Faites le test des cinq secondes et voyez ce que change une page claire.
+صفحة واحدة بخطوة واحدة، لإطلاق منتج أو فعالية أو إعلان. جرّب اختبار الثواني الخمس وشاهد الفرق الذي تصنعه صفحة واضحة.
+
+One page. One thing to do.
+Une page. Une seule chose à faire.
+صفحة واحدة. خطوة واحدة.
+
+One page.
+Une page.
+صفحة واحدة.
+
+One thing to do.
+Une seule chose à faire.
+خطوة واحدة.
+
+Visitors decide quickly whether to stay. Take the five-second test below and you will feel why a clear page matters.
+Les visiteurs décident vite s’ils restent. Faites le test des cinq secondes ci-dessous et vous sentirez pourquoi une page claire compte.
+يقرر الزوار بسرعة هل يبقون. جرّب اختبار الثواني الخمس أدناه وستشعر لماذا تهم الصفحة الواضحة.
+
+What the page says, in order.
+Ce que dit la page, dans l’ordre.
+ما تقوله الصفحة، بالترتيب.
+
+What it is
+Ce que c’est
+ما هو
+
+One line that a stranger understands.
+Une ligne qu’un inconnu comprend.
+سطر واحد يفهمه الغريب.
+
+What to do
+Quoi faire
+ما المطلوب
+
+One button, in reach from the first second.
+Un bouton, accessible dès la première seconde.
+زر واحد، في المتناول من الثانية الأولى.
+
+What it looks like
+À quoi ça ressemble
+كيف يبدو
+
+A picture of the real thing.
+Une photo du vrai produit.
+صورة للمنتج الحقيقي.
+
+Why believe it
+Pourquoi y croire
+لماذا نصدقه
+
+Names, places and promises that can be checked.
+Des noms, des lieux et des promesses vérifiables.
+أسماء وأماكن ووعود يمكن التحقق منها.
+
+What it costs
+Combien ça coûte
+كم يكلف
+
+The price, before anyone has to ask.
+Le prix, avant qu’on ait à le demander.
+السعر، قبل أن يضطر أحد إلى السؤال.
+
+What to do, again
+Quoi faire, encore
+المطلوب، مرة أخرى
+
+The same button, for people who read to the end.
+Le même bouton, pour ceux qui lisent jusqu’au bout.
+الزر نفسه، لمن يقرأ حتى النهاية.
+
+Baked at 3:40 every morning in the old medina.
+Cuit à 3 h 40 chaque matin dans l’ancienne médina.
+يُخبز على الساعة 3:40 كل صباح في المدينة القديمة.
+
+Not warm when it arrives? You don’t pay for it.
+Il n’arrive pas chaud ? Vous ne payez pas.
+لم يصل ساخنًا؟ لا تدفع ثمنه.
+
+39 MAD
+39 MAD
+39 درهمًا
+
+a loaf, delivery included
+le pain, livraison comprise
+للرغيف، شاملًا التوصيل
+
+Good reasons to make one.
+De bonnes raisons d’en faire une.
+أسباب وجيهة لإنشاء واحدة.
+
+A launch
+Un lancement
+إطلاق
+
+Collect names before the doors open, then tell everyone at once.
+Recueillez les noms avant l’ouverture, puis prévenez tout le monde d’un coup.
+اجمع الأسماء قبل الافتتاح، ثم أخبر الجميع دفعة واحدة.
+
+An advert
+Une publicité
+إعلان
+
+Send people to the exact thing they clicked on, instead of your home page.
+Menez les gens exactement là où ils ont cliqué, et non à votre page d’accueil.
+خذ الناس إلى الشيء الذي نقروا عليه بالضبط، بدل صفحتك الرئيسية.
+
+An event
+Un événement
+فعالية
+
+Date, place, ticket. A reminder goes out the day before.
+Date, lieu, billet. Un rappel part la veille.
+التاريخ والمكان والتذكرة، وتذكير يُرسل قبلها بيوم.
+
+An idea
+Une idée
+فكرة
+
+Find out whether people want it before you spend a year building it.
+Sachez si les gens en veulent avant de passer un an à la construire.
+اعرف إن كان الناس يريدونها قبل أن تقضي سنة في بنائها.
+
+What is the one thing?
+Quelle est cette seule chose ?
+ما هي تلك الخطوة؟
+
+Tell us what people should do on your page and we will build it around that.
+Dites-nous ce que l’on doit faire sur votre page, et nous la construirons autour.
+أخبرنا بما تريد أن يفعله الناس على صفحتك، ونبنيها حول ذلك.
+
+Start my page
+Démarrer ma page
+ابدأ صفحتي
+
+## landing-pages landing.js
+
+Plan my page
+Préparer ma page
+خطط لصفحتي
+
+Fresh bread at your door by seven.
+Du pain frais à votre porte avant sept heures.
+خبز طازج عند بابك قبل السابعة.
+
+Get my first loaf
+Recevoir mon premier pain
+أريد رغيفي الأول
+
+## landing.js
+
+HOME | ABOUT US | OUR VALUES | NEWS (12) | PARTNERS | GALLERY | CONTACT | LOGIN | FR | EN
+ACCUEIL | QUI SOMMES-NOUS | NOS VALEURS | ACTUALITÉS (12) | PARTENAIRES | GALERIE | CONTACT | CONNEXION | FR | EN
+الرئيسية | من نحن | قيمنا | الأخبار (12) | شركاؤنا | معرض الصور | اتصل بنا | دخول | AR | FR
+
+Welcome to our website!!!
+Bienvenue sur notre site !!!
+مرحبًا بكم في موقعنا!!!
+
+Innovation. Quality. Passion. Excellence. Since 1998.
+Innovation. Qualité. Passion. Excellence. Depuis 1998.
+ابتكار. جودة. شغف. تميز. منذ 1998.
+
+LATEST NEWS
+DERNIÈRES ACTUALITÉS
+آخر الأخبار
+
+Our stand at the regional fair was a great success. Read more...
+Notre stand à la foire régionale a été un grand succès. Lire la suite...
+حقق رواقنا في المعرض الجهوي نجاحًا كبيرًا. اقرأ المزيد...
+
+OUR VISION
+NOTRE VISION
+رؤيتنا
+
+To be the leading provider of solutions in our sector through a synergy of tradition and innovation.
+Être le premier fournisseur de solutions de notre secteur grâce à une synergie entre tradition et innovation.
+أن نكون المزود الرائد للحلول في قطاعنا عبر تكامل الأصالة والابتكار.
+
+CLICK HERE!
+CLIQUEZ ICI !
+اضغط هنا!
+
+Sign up to our newsletter to receive our newsletter
+Inscrivez-vous à notre newsletter pour recevoir notre newsletter
+اشترك في نشرتنا البريدية لتصلك نشرتنا البريدية
+
+YOU ARE VISITOR 0048213
+VOUS ÊTES LE VISITEUR 0048213
+أنت الزائر رقم 0048213
+
+Download our brochure (PDF, 48 MB)
+Téléchargez notre brochure (PDF, 48 Mo)
+حمّل كتيبنا (PDF، 48 ميغا)
+
+Our partners
+Nos partenaires
+شركاؤنا
+
+Our certifications
+Nos certifications
+اعتماداتنا
+
+Our team
+Notre équipe
+فريقنا
+
+SPECIAL OFFER*
+OFFRE SPÉCIALE*
+عرض خاص*
+
+Order tonight. Wake up to breakfast.
+Commandez ce soir. Réveillez-vous avec le petit-déjeuner.
+اطلب الليلة، واستيقظ على الفطور.
+
+What does that business sell?
+Que vend cette entreprise ?
+ماذا تبيع هذه الشركة؟
+
+Kitchen equipment
+Du matériel de cuisine
+معدات مطبخ
+
+Bread, delivered
+Du pain, livré
+خبزًا يصل إلى البيت
+
+Business advice
+Du conseil aux entreprises
+استشارات للشركات
+
+No idea
+Aucune idée
+لا أدري
+
+Ready when you are
+Quand vous voulez
+حين تكون مستعدًا
+
+The five-second test
+Le test des cinq secondes
+اختبار الثواني الخمس
+
+We show you two pages for the same business, five seconds each. After each one, tell us what it sells.
+Nous vous montrons deux pages pour la même entreprise, cinq secondes chacune. Après chacune, dites-nous ce qu’elle vend.
+نعرض عليك صفحتين لشركة واحدة، خمس ثوانٍ لكل صفحة. بعد كل واحدة، أخبرنا ماذا تبيع.
+
+Start the test
+Commencer le test
+ابدأ الاختبار
+
+Good eye. It took real effort, though.
+Bien vu. Mais il a fallu un vrai effort.
+ملاحظة جيدة. لكنها تطلبت جهدًا.
+
+They sell bread.
+Elle vend du pain.
+إنها تبيع الخبز.
+
+The word “bread” was only in the address. Most people would have left by now.
+Le mot « fournil » n’était que dans l’adresse. La plupart des gens seraient déjà partis.
+لم تظهر كلمة « خبز » إلا في عنوان الموقع. أغلب الناس كانوا سيغادرون قبل ذلك.
+
+It was the last thing on their mind, so it never made it onto the page. Now the same bakery, with one thing to do.
+Elle n’y a même pas pensé, alors ce n’est écrit nulle part sur la page. Voici la même boulangerie, avec une seule chose à faire.
+لم يخطر لها أن تذكر ذلك، فلم يظهر في الصفحة. إليك المخبزة نفسها، بخطوة واحدة.
+
+Show me the second page
+Montrez-moi la seconde page
+أرني الصفحة الثانية
+
+Bread, delivered. Of course.
+Du pain, livré. Évidemment.
+خبز يصل إلى البيت. طبعًا.
+
+It was bread, delivered.
+C’était du pain, livré.
+كان خبزًا يصل إلى البيت.
+
+Same bakery, same five seconds. The only difference is that this page decided what to say.
+Même boulangerie, mêmes cinq secondes. La seule différence : cette page a choisi quoi dire.
+المخبزة نفسها، والثواني الخمس نفسها. الفرق الوحيد أن هذه الصفحة قررت ماذا تقول.
+
+Look away and the best page is lost too. That is why the first line has to work on its own.
+Un regard ailleurs, et même la meilleure page est perdue. C’est pourquoi la première ligne doit suffire à elle seule.
+التفاتة واحدة، وتضيع حتى أفضل صفحة. لهذا يجب أن يكفي السطر الأول وحده.
+
+Take it again
+Refaire le test
+أعد الاختبار
+
+fournil-bread.com
+fournil-medina.com
+khobz-medina.com
+
+## landing.js !code
+
+`<p class="five__n">Page ${n + 1} of 2</p>
+`<p class="five__n">Page ${n + 1} sur 2</p>
+`<p class="five__n">الصفحة ${n + 1} من 2</p>

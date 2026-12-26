@@ -66,7 +66,8 @@ p{text-wrap:pretty}
 .nav{position:fixed;inset:0 0 auto;z-index:50;view-transition-name:nav;color:var(--navc,var(--ink));transition:transform .45s var(--out),background-color .3s,color .3s,box-shadow .3s}
 .nav__cta{transition:transform .3s var(--out),box-shadow .2s}
 .nav__in{display:flex;align-items:center;gap:1.5rem;max-width:100rem;margin:auto;padding:1.05rem var(--pad)}
-.nav__links{margin-inline:auto}.nav__links ul{display:flex;gap:.15rem}
+.nav__links{margin-inline:auto}.langs{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}.langs a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:560;text-decoration:none}.langs a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:.1em}.langs [aria-current]{opacity:.62}.nav__langs{gap:.9rem;flex-wrap:nowrap;font-size:1rem}.nav__langs li:has([aria-current]){display:none}.nav__langs a{white-space:nowrap}.foot__langs{margin-top:1.6rem}
+[lang=ar]{font-family:"Alexandria",var(--body)}.langs [lang=ar]{font-size:.94em}.nav__links ul{display:flex;gap:.15rem}
 .nav__links a{display:block;padding:.65rem .95rem;border-radius:2rem;font-weight:560;font-size:1rem;text-decoration:none;transition:background-color .2s}
 .nav__links a:hover{background:color-mix(in srgb,currentColor 11%,transparent)}.nav__links [aria-current]{background:color-mix(in srgb,currentColor 15%,transparent)}
 .nav.is-stuck{color:var(--ink);background:#fffffff0;backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}.nav.is-away{transform:translateY(-102%)}
@@ -77,7 +78,7 @@ p{text-wrap:pretty}
 .sheet li a{display:block;font:560 clamp(2.3rem,10.5vw,3.6rem)/1.18 var(--display);letter-spacing:-.035em;text-decoration:none}.sheet [aria-current]{opacity:.62}
 .sheet__end{display:grid;gap:1.2rem;justify-items:start}
 .menu-open{overflow:hidden}.menu-open .nav{color:#fff!important;background:none!important;box-shadow:none!important;transform:none!important}.menu-open .nav__cta{visibility:hidden}.menu-open .burger{background:#fff!important}.menu-open .burger i{background:var(--ink)!important}.menu-open .burger i:first-child{transform:translateY(.28rem) rotate(45deg)}.menu-open .burger i:last-child{transform:translateY(-.28rem) rotate(-45deg)}
-@media (max-width:67rem){.nav__links{display:none}.nav__cta{margin-left:auto}.burger{display:grid}.nav__in{padding-block:.8rem;gap:.8rem}}
+@media (max-width:80rem){.nav__langs{display:none}}@media (max-width:67rem){.nav__links{display:none}.nav__cta{margin-left:auto}.burger{display:grid}.nav__in{padding-block:.8rem;gap:.8rem}}
 @media (max-width:26rem){.nav__cta{padding-inline:1.1rem}}
 
 /* a stage in the page's colour */

@@ -6,9 +6,10 @@ import {
   CatmullRomCurve3, Vector2, Vector3, Quaternion, Matrix4, InstancedMesh, Object3D, MeshPhysicalMaterial, CanvasTexture, RepeatWrapping, SRGBColorSpace, DoubleSide, MathUtils
 } from 'three';
 import { drawCertificate } from '../lib/certificate.js';
+import { rtl, face } from '../lib/dom.js';
 
 const TAU = Math.PI * 2, { damp, lerp, clamp } = MathUtils, ease = (x) => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
-const DISPLAY = '"Ysabeau", Optima, sans-serif', BODY = '"Mona Sans", system-ui, sans-serif', INK = '#2b0814', SOFT = '#66444f';
+const DISPLAY = '"Ysabeau", "Alexandria", Optima, sans-serif', BODY = '"Mona Sans", "Alexandria", system-ui, sans-serif', INK = '#2b0814', SOFT = '#66444f';
 function canvas(w, h, draw, color = false) { const c = document.createElement('canvas'); c.width = w; c.height = h; const t = new CanvasTexture(c); t.anisotropy = 8; if (color) t.colorSpace = SRGBColorSpace; t.redraw = () => { const g = c.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h); draw(g, w, h); t.needsUpdate = true; }; t.redraw(); return t; }
 
 /* ---------- surfaces ---------- */
@@ -16,17 +17,17 @@ const weave = () => { const t = canvas(128, 128, (g, w) => { for (let y = 0; y <
 const leaves = () => canvas(256, 256, (g, w, h) => { g.fillStyle = '#efe7d6'; g.fillRect(0, 0, w, h); for (let y = 0; y < h; y += 2) { const v = Math.random(); g.fillStyle = v > .5 ? `rgba(120,96,66,${.10 + v * .22})` : `rgba(255,252,244,${.5 + v})`; g.fillRect(0, y, w, 1 + (v > .8)); } }, true);
 
 /* ---------- what is printed inside ---------- */
-const round = (g, x, y, w, h, r, fill, stroke) => { g.beginPath(); g.roundRect(x, y, w, h, r); if (fill) { g.fillStyle = fill; g.fill(); } if (stroke) { g.strokeStyle = stroke; g.stroke(); } };
-const text = (g, s, x, y, size, { f = DISPLAY, w = 560, c = INK, a = 'left' } = {}) => { g.font = `${w} ${size}px ${f}`; g.fillStyle = c; g.textAlign = a; g.fillText(s, x, y); };
+const PW = 720, PH = 1010, mx = (x, w = 0) => (rtl ? PW - x - w : x); // Arabic pages are read from the right
+const round = (g, x, y, w, h, r, fill, stroke) => { x = mx(x, w); g.beginPath(); g.roundRect(x, y, w, h, r); if (fill) { g.fillStyle = fill; g.fill(); } if (stroke) { g.strokeStyle = stroke; g.stroke(); } };
+const text = (g, s, x, y, size, { f = DISPLAY, w = 560, c = INK, a = 'left' } = {}) => { const ar = /[\u0600-\u06ff]/.test(s); if (rtl && (ar || !/[a-z]{2}/.test(s))) { x = mx(x); a = { left: 'right', right: 'left' }[a] || a; } g.direction = ar ? 'rtl' : 'ltr'; g.font = `${w} ${size}px ${f}`; g.fillStyle = c; g.textAlign = a; g.fillText(s, x, y); };
 const tick = (g, x, y, k, c = '#fff') => { g.strokeStyle = c; g.lineWidth = 7 * k; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(x - 13 * k, y); g.lineTo(x - 3 * k, y + 10 * k); g.lineTo(x + 14 * k, y - 11 * k); g.stroke(); };
-const PW = 720, PH = 1010;
 const paper = (g) => { g.fillStyle = '#fbf8f1'; g.fillRect(0, 0, PW, PH); };
 const contents = (title, rows, tone) => (g) => { paper(g); text(g, title, 74, 176, 104, { c: tone }); rows.forEach(([a, b, on], i) => { const y = 300 + i * 112; g.fillStyle = '#2b081422'; g.fillRect(74, y - 66, PW - 148, 2); text(g, a, 74, y, 38, { f: BODY, w: on ? 680 : 480, c: on ? tone : INK }); text(g, b, PW - 74, y, 34, { f: BODY, w: 560, c: on ? tone : SOFT, a: 'right' }); }); };
 const PAGES = {
   lessons: ['#a3082f', contents('Lessons', [['The past simple', 'Done'], ['Irregular verbs', 'Done'], ['The present perfect', 'Now', 1], ['For and since', '12 min'], ['Telling a story', '15 min'], ['A job interview', '18 min']], '#a3082f'), (g) => {
     paper(g); round(g, 60, 70, PW - 120, 430, 36, '#a3082f'); text(g, 'She has learned', 104, 200, 68, { c: '#fff' }); text(g, 'so much.', 104, 276, 68, { c: '#ffc9d6' });
     g.strokeStyle = '#ffffff66'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(108, 400); g.lineTo(PW - 108, 400); g.stroke(); g.strokeStyle = '#e8a21c'; g.beginPath(); g.moveTo(108, 400); g.lineTo(390, 400); g.stroke(); g.fillStyle = '#fff'; g.beginPath(); g.arc(390, 400, 19, 0, TAU); g.fill();
-    text(g, 'The present perfect', 60, 604, 62); g.fillStyle = '#2b08142e'; [1, .94, .98, .62].forEach((k, i) => { g.beginPath(); g.roundRect(60, 654 + i * 44, (PW - 120) * k, 13, 7); g.fill(); }); round(g, 60, 862, 250, 78, 40, '#a3082f'); text(g, 'Continue', 185, 912, 34, { f: BODY, w: 640, c: '#fff', a: 'center' });
+    text(g, 'The present perfect', 60, 604, 62); g.fillStyle = '#2b08142e'; [1, .94, .98, .62].forEach((k, i) => { g.beginPath(); g.roundRect(mx(60, (PW - 120) * k), 654 + i * 44, (PW - 120) * k, 13, 7); g.fill(); }); round(g, 60, 862, 250, 78, 40, '#a3082f'); text(g, 'Continue', 185, 912, 34, { f: BODY, w: 640, c: '#fff', a: 'center' });
   }],
   practice: ['#b3740a', contents('Practice', [['Questions', '6 of 6'], ['Right first time', '5'], ['Cards today', '12', 1], ['Since', 'Good'], ['For', 'Good'], ['Yet', 'Again']], '#94600a'), (g) => {
     paper(g); text(g, 'Question 3 of 6', 60, 120, 34, { f: BODY, w: 580, c: SOFT }); text(g, 'She ____ here', 60, 226, 84); text(g, 'since 2020.', 60, 312, 84);
@@ -35,7 +36,7 @@ const PAGES = {
   }],
   exams: ['#16307a', contents('Exams', [['Level B1', 'Friday'], ['Questions', '20'], ['Time', '30 min'], ['Pass mark', '70%', 1], ['Attempts', '2'], ['Marked', 'At once']], '#16307a'), (g) => {
     paper(g); text(g, '18:42', 60, 156, 118, { f: BODY, w: 640, c: '#16307a' }); text(g, 'left', 408, 156, 38, { f: BODY, w: 520, c: SOFT }); const key = [1, 0, 2, 1, 3, 0, 1, 2, 3, 1];
-    key.forEach((k, i) => { const y = 252 + i * 72; text(g, String(i + 1), 100, y + 13, 36, { f: BODY, w: 600, a: 'right' }); for (let j = 0; j < 4; j++) { const x = 190 + j * 112; g.beginPath(); g.arc(x, y, 25, 0, TAU); if (j === k && i < 8) { g.fillStyle = '#16307a'; g.fill(); } else { g.strokeStyle = '#16307a88'; g.lineWidth = 4; g.stroke(); } } if (i < 8) tick(g, 634, y, 1, i === 4 ? '#e8a21c' : '#0a4a40'); });
+    key.forEach((k, i) => { const y = 252 + i * 72; text(g, String(i + 1), 100, y + 13, 36, { f: BODY, w: 600, a: 'right' }); for (let j = 0; j < 4; j++) { const x = mx(190 + j * 112); g.beginPath(); g.arc(x, y, 25, 0, TAU); if (j === k && i < 8) { g.fillStyle = '#16307a'; g.fill(); } else { g.strokeStyle = '#16307a88'; g.lineWidth = 4; g.stroke(); } } if (i < 8) tick(g, mx(634), y, 1, i === 4 ? '#e8a21c' : '#0a4a40'); });
   }],
   certificates: ['#0a4a40', contents('Certificates', [['Name', 'Salma Idrissi'], ['Result', '86%'], ['Number', '2026-0418'], ['Issued', 'Today'], ['Status', 'Valid', 1], ['PDF', 'Ready']], '#0a4a40'), (g) => {
     paper(g); const c = document.createElement('canvas'); c.width = 1000; c.height = 1404; drawCertificate(c, { course: 'English, Level B1', left: 'Bennis Academy', tone: '#0a4a40', sample: false }); g.drawImage(c, 14, 14, PW - 28, PH - 28);
@@ -51,7 +52,7 @@ const board = (len, wide, thick, r = .45) => { const s = new Shape(), a = len / 
 const uvBox = (g, k = .16) => { const p = g.attributes.position, n = g.attributes.normal, u = g.attributes.uv; for (let i = 0; i < p.count; i++) { const ax = Math.abs(n.getX(i)), ay = Math.abs(n.getY(i)), az = Math.abs(n.getZ(i)); if (ay >= ax && ay >= az) u.setXY(i, p.getX(i) * k, p.getZ(i) * k); else if (ax > az) u.setXY(i, p.getZ(i) * k, p.getY(i) * k); else u.setXY(i, p.getX(i) * k, p.getY(i) * k); } return g; };
 
 function book(key, { L, D, T, cloth, foil = '#ffcf78', label, band = 0 }, tex) {
-  const root = new Group(), B = .42, over = .55, hinge = D / 2 - .75, [, leftArt, rightArt] = PAGES[key], arts = [];
+  const root = new Group(), B = .42, over = .55, hinge = D / 2 - .75, [leftArt, rightArt] = rtl ? PAGES[key].slice(1).reverse() : PAGES[key].slice(1), arts = [];
   const cover = new MeshPhysicalMaterial({ color: cloth, roughness: .74, bumpMap: tex.weave, bumpScale: 1.1, sheen: .55, sheenRoughness: .5, sheenColor: cloth }), gold = (map) => new MeshPhysicalMaterial({ color: foil, metalness: .62, roughness: .3, emissive: foil, emissiveIntensity: .16, alphaMap: map, transparent: true, polygonOffset: true, polygonOffsetFactor: -2 });
   const add = (g, geo, mat, x = 0, y = 0, z = 0) => { const m = new Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; g.add(m); return m; };
   const wide = hinge + D / 2 - .28, lid = new Group(); lid.position.set(0, T - B / 2, hinge); root.add(lid);
@@ -62,7 +63,7 @@ function book(key, { L, D, T, cloth, foil = '#ffcf78', label, band = 0 }, tex) {
   /* title, stamped in foil on the curve of the spine */
   const N = 26, tw = L - 1.2, strip = new PlaneGeometry(tw, 1, 1, N), sv = strip.attributes.position, su = strip.attributes.uv, bez = (t) => { const a = [z0 + .5, .14], b = [D / 2 - .1 + out * .95, .1], c = [D / 2 - .1 + out * .95, T - .1], d = [z0 + .5, T - .14], k = 1 - t, q = [0, 1].map((i) => k * k * k * a[i] + 3 * k * k * t * b[i] + 3 * k * t * t * c[i] + t * t * t * d[i]); return q; };
   for (let i = 0; i < sv.count; i++) { const t = lerp(.12, .88, su.getY(i)), [z, y] = bez(t); sv.setY(i, y); sv.setZ(i, z + .035); } strip.computeVertexNormals();
-  const title = canvas(2048, Math.round(2048 * T * .86 / tw), (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; [70, 104, w - 74, w - 108].forEach((x, i) => g.fillRect(x, 0, i % 2 ? 6 : 16, h)); g.textAlign = 'center'; g.textBaseline = 'middle'; let z = h * .74; do { g.font = `600 ${z}px ${DISPLAY}`; z -= 4; } while (g.measureText(label).width > w * .74); g.fillText(label, w / 2, h * .53); if (band) { const o = g.measureText(label).width / 2 + 90; [-1, 1].forEach((s) => { g.save(); g.translate(w / 2 + s * o, h / 2); g.rotate(Math.PI / 4); g.fillRect(-h * .09, -h * .09, h * .18, h * .18); g.restore(); }); } });
+  const title = canvas(2048, Math.round(2048 * T * .86 / tw), (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; [70, 104, w - 74, w - 108].forEach((x, i) => g.fillRect(x, 0, i % 2 ? 6 : 16, h)); g.textAlign = 'center'; g.textBaseline = 'middle'; let z = h * (rtl ? .56 : .74); do { g.font = `600 ${z}px ${DISPLAY}`; z -= 4; } while (g.measureText(label).width > w * .74); g.fillText(label, w / 2, h * (rtl ? .45 : .53)); if (band) { const o = g.measureText(label).width / 2 + 90; [-1, 1].forEach((s) => { g.save(); g.translate(w / 2 + s * o, h / 2); g.rotate(Math.PI / 4); g.fillRect(-h * .09, -h * .09, h * .18, h * .18); g.restore(); }); } });
   arts.push(title); const tm = add(root, strip, gold(title)); tm.castShadow = false;
   /* the page block, hollow at the fore edge */
   const pt = T - B * 2, bz = D / 2 - .95, fz = -D / 2 + over, ps = new Shape(); ps.moveTo(bz, B); ps.lineTo(fz, B); ps.quadraticCurveTo(fz + .75, B + pt / 2, fz, B + pt); ps.lineTo(bz, B + pt); ps.quadraticCurveTo(bz + .8, B + pt / 2, bz, B);
@@ -114,7 +115,7 @@ export function createBooks() {
   const root = new Group(), tex = { weave: weave(), leaves: leaves() }, books = {}; tex.weave.repeat.set(3, 3); let y = 0;
   Object.entries(SET).forEach(([k, s], i) => { const b = book(k, s, tex); b.rest = { p: new Vector3(s.at[0], y, s.at[1]), q: new Quaternion().setFromAxisAngle(new Vector3(0, 1, 0), s.at[2]), layer: i }; b.k = 0; b.root.position.copy(b.rest.p); b.root.quaternion.copy(b.rest.q); y += s.T + .04; books[k] = b; root.add(b.root); });
   const top = cap(tex); top.rest = new Vector3(.2, y + 6.15, .2); top.root.position.copy(top.rest); top.root.rotation.set(.085, -.5, -.05); root.add(top.root);
-  Promise.all([document.fonts?.load(`560 40px ${DISPLAY}`), document.fonts?.load(`600 40px ${BODY}`)]).then(() => BOOKS.forEach((k) => books[k].arts.forEach((t) => t.redraw())));
+  Promise.all([face('560 40px "Ysabeau"'), face('600 40px "Mona Sans"')]).then(() => BOOKS.forEach((k) => books[k].arts.forEach((t) => t.redraw())));
   /* a book held up to be read: cover towards us, spine upright */
   const UP = new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(new Vector3(0, -1, 0), new Vector3(0, 0, 1), new Vector3(-1, 0, 0)));
   const m = new Matrix4(), hp = new Vector3(), hq = new Quaternion(), hs = new Vector3(), off = new Vector3(), v = new Vector3();

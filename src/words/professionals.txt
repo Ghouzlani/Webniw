@@ -1,0 +1,341 @@
+// The page for professionals. The French and Arabic of the sample site itself are in src/js/professionals.js.
+
+## professionals
+
+Portfolio websites for professionals and academics. Webniw
+Sites portfolio pour professionnels et universitaires. Webniw
+مواقع شخصية للمهنيين والأكاديميين. Webniw
+
+A personal website for doctors, lawyers, architects and researchers, with certificates people can open and download, papers with one-tap citations, and pages in French, English and Arabic.
+Un site personnel pour médecins, avocats, architectes et chercheurs, avec des certificats à ouvrir et à télécharger, des articles à citer d’un geste, et des pages en français, anglais et arabe.
+موقع شخصي للأطباء والمحامين والمهندسين والباحثين، بشهادات يمكن فتحها وتحميلها، وأبحاث يسهل الاستشهاد بها بنقرة، وصفحات بالعربية والفرنسية والإنجليزية.
+
+When someone looks you up, this is what they find
+Quand on vous cherche, voici ce qu’on trouve
+حين يبحث عنك أحد، هذا ما يجده
+
+When someone looks you up, this is what they find.
+Quand on vous cherche, voici ce qu’on trouve.
+حين يبحث عنك أحد، هذا ما يجده.
+
+A site with your experience, your certificates and your languages, so people can check your work and then call you.
+Un site avec votre parcours, vos certificats et vos langues, pour que l’on vérifie votre travail, puis que l’on vous appelle.
+موقع يضم مسارك وشهاداتك ولغاتك، ليطّلع الناس على عملك ثم يتصلوا بك.
+
+Start my portfolio
+Démarrer mon portfolio
+ابدأ موقعي
+
+Open a certificate
+Ouvrir un certificat
+افتح شهادة
+
+Profession
+Profession
+المهنة
+
+Doctor
+Médecin
+طبيبة
+
+Lawyer
+Avocat
+محامٍ
+
+Architect
+Architecte
+مهندسة معمارية
+
+Researcher
+Chercheur
+باحث
+
+Language of the sample site
+Langue du site d’exemple
+لغة الموقع النموذجي
+
+Français
+=
+=
+
+English
+=
+=
+
+A certificate in 3D. Drag to turn it.
+Un certificat en 3D. Faites glisser pour le tourner.
+شهادة ثلاثية الأبعاد. اسحب لتديرها.
+
+Certificates that people can open.
+Des certificats que l’on peut ouvrir.
+شهادات يمكن فتحها.
+
+Each one opens full size, says who issued it and downloads as a PDF. Try any of these four.
+Chacun s’ouvre en grand, dit qui l’a délivré et se télécharge en PDF. Essayez l’un de ces quatre.
+كل شهادة تُفتح بحجمها الكامل، وتذكر الجهة التي أصدرتها، وتُحمّل بصيغة PDF. جرّب أيًا من هذه الأربع.
+
+Issued by
+Délivré par
+الجهة المصدرة
+
+Date
+Date
+التاريخ
+
+Number
+Numéro
+الرقم
+
+Close
+Fermer
+إغلاق
+
+A sample. The people and institutes are fictional.
+Un exemple. Les personnes et les instituts sont fictifs.
+نموذج. الأشخاص والمعاهد من نسج الخيال.
+
+Papers, with the citation ready.
+Des articles, citation prête.
+أبحاث، ومعها صيغة الاستشهاد.
+
+For researchers and lecturers: publications, talks and teaching, kept in order. A reader copies the citation in one tap.
+Pour chercheurs et enseignants : publications, conférences et cours, bien rangés. Le lecteur copie la citation d’un geste.
+للباحثين والأساتذة: منشورات ومحاضرات ودروس، كلها مرتبة. ينسخ القارئ صيغة الاستشهاد بنقرة واحدة.
+
+Citation style
+Style de citation
+أسلوب الاستشهاد
+
+APA
+=
+=
+
+MLA
+=
+=
+
+BibTeX
+=
+=
+
+One career, three readers.
+Un parcours, trois lecteurs.
+مسار واحد، وثلاثة قرّاء.
+
+A recruiter, a client and a university look for different things. Your site can greet each of them with the right part first.
+Un recruteur, un client et une université ne cherchent pas la même chose. Votre site peut montrer d’abord à chacun la partie qui l’intéresse.
+مسؤول التوظيف والعميل والجامعة لا يبحثون عن الشيء نفسه. يستطيع موقعك أن يعرض لكل منهم ما يهمه أولًا.
+
+Who is reading
+Qui lit
+من يقرأ
+
+A recruiter
+Un recruteur
+مسؤول توظيف
+
+A client
+Un client
+عميل
+
+A university
+Une université
+جامعة
+
+Head of cardiology
+Cheffe de cardiologie
+رئيسة قسم القلب
+
+Atlas Clinic, since 2021
+Clinique Atlas, depuis 2021
+مصحة الأطلس، منذ 2021
+
+Team of fourteen
+Équipe de quatorze personnes
+فريق من أربعة عشر شخصًا
+
+Hired and trained nine of them
+En a recruté et formé neuf
+وظّفت ودرّبت تسعة منهم
+
+Book a consultation
+Prendre rendez-vous
+احجز موعدًا
+
+Next free time: Tuesday, 10:30
+Prochain créneau : mardi, 10:30
+أقرب موعد متاح: الثلاثاء، 10:30
+
+What patients say
+Ce que disent les patients
+ما يقوله المرضى
+
+Twenty-six letters, shared with permission
+Vingt-six lettres, partagées avec leur accord
+ست وعشرون رسالة، منشورة بإذن أصحابها
+
+Eleven publications
+Onze publications
+أحد عشر بحثًا منشورًا
+
+Four as first author
+Quatre en premier auteur
+أربعة منها كمؤلفة أولى
+
+Four, all open to check
+Quatre, toutes vérifiables
+أربع، كلها قابلة للتحقق
+
+Teaching
+Enseignement
+التدريس
+
+Second-year anatomy, two groups
+Anatomie de deuxième année, deux groupes
+التشريح للسنة الثانية، مجموعتان
+
+Build my site
+Créer mon site
+أنشئ موقعي
+
+Let’s put your name to work.
+Faisons travailler votre nom.
+لنجعل اسمك يعمل من أجلك.
+
+Six short questions, and you can answer most of them with one tap.
+Six courtes questions, dont la plupart se règlent d’un seul geste.
+ستة أسئلة قصيرة، تجيب عن أغلبها بنقرة واحدة.
+
+Certificates
+Certificats
+الشهادات
+
+## professionals professionals.js
+
+Download the PDF
+Télécharger le PDF
+حمّل ملف PDF
+
+## professionals.js
+
+Advanced Echocardiography
+Échocardiographie avancée
+تخطيط صدى القلب المتقدم
+
+International Arbitration
+Arbitrage international
+التحكيم الدولي
+
+Restoration of Historic Buildings
+Restauration du bâti ancien
+ترميم المباني التاريخية
+
+Field Hydrology, Distinction
+Hydrologie de terrain, mention très bien
+الهيدرولوجيا الميدانية، بميزة حسن جدًا
+
+Institute of Practice
+Institut de Pratique
+معهد الممارسة
+
+14 June 2025
+14 juin 2025
+14 يونيو 2025
+
+Medical French, Level C1
+Français médical, niveau C1
+الفرنسية الطبية، المستوى C1
+
+Lycée du Port
+=
+ثانوية الميناء
+
+2 March 2024
+2 mars 2024
+2 مارس 2024
+
+Teaching in Higher Education
+Enseigner dans le supérieur
+التدريس في التعليم العالي
+
+Open Faculty of Rabat
+Faculté ouverte de Rabat
+الكلية المفتوحة بالرباط
+
+30 September 2023
+30 septembre 2023
+30 شتنبر 2023
+
+First Aid Instructor
+Formatrice aux premiers secours
+مدرّبة إسعافات أولية
+
+Atlas Response
+Atlas Secours
+أطلس للإسعاف
+
+11 January 2023
+11 janvier 2023
+11 يناير 2023
+
+Downloaded
+Téléchargé
+تم التحميل
+
+How terraces hold water through a dry summer
+Comment les terrasses retiennent l’eau durant un été sec
+=
+
+Journal of Dryland Soils
+Revue des sols arides
+=
+
+Two years of readings from forty terraces show that stone walls slow evaporation more than shade does.
+Deux ans de relevés sur quarante terrasses montrent que les murs de pierre freinent l’évaporation plus que l’ombre.
+تبيّن قياسات سنتين على أربعين مدرّجًا أن الجدران الحجرية تبطئ التبخر أكثر من الظل.
+
+Reading soil moisture from the colour of the ground
+Lire l’humidité du sol à la couleur de la terre
+=
+
+Field Methods Quarterly
+Cahiers des méthodes de terrain
+=
+
+A phone camera and a printed card come within four percent of a laboratory sensor.
+Un téléphone et une carte imprimée s’approchent à quatre pour cent près d’un capteur de laboratoire.
+كاميرا هاتف وبطاقة مطبوعة تقتربان من دقة جهاز المختبر بفارق أربعة في المئة.
+
+What farmers already know about rain
+Ce que les agriculteurs savent déjà de la pluie
+=
+
+Water and Society
+Eau et société
+=
+
+Sixty interviews, compared with eleven years of weather records from the same valleys.
+Soixante entretiens, comparés à onze ans de relevés météo dans les mêmes vallées.
+ستون مقابلة، قورنت بسجلات الطقس لإحدى عشرة سنة في الأودية نفسها.
+
+Copy the citation
+Copier la citation
+انسخ صيغة الاستشهاد
+
+Copied
+Copié
+تم النسخ
+
+Selected, now copy it
+Sélectionné, copiez-le
+تم التحديد، انسخه الآن
+
+## professionals.js !code
+
+name: 'Salma Idrissi'
+name: 'Salma Idrissi'
+name: 'سلمى الإدريسي'
+
+`sample-${CT[cur].no.toLowerCase()}.pdf`
+`exemple-${CT[cur].no.toLowerCase()}.pdf`
+`sample-${CT[cur].no.toLowerCase()}.pdf`

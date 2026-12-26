@@ -1,4 +1,4 @@
-import { $, $$, on, still, press, flip, wait } from './lib/dom.js';
+import { $, $$, on, still, lang as HERE, face, press, flip, wait } from './lib/dom.js';
 import { canvasToPdf, save } from './lib/pdf.js';
 import { drawCertificate } from './lib/certificate.js';
 
@@ -22,7 +22,7 @@ const P = {
     ar: ['باحث في التربة والمياه', 'أدرس كيف تحتفظ الأراضي الجافة بمائها، وأشارك البيانات مع من يحتاجها.', 'اقرأ الأبحاث', 'احصل على البيانات', [['11 بحثًا', 'أربعة منها كمؤلف أول'], ['6 مجموعات بيانات', 'متاحة مجانًا'], ['مادتان', 'هذا الفصل']]] }
 };
 const NAV = { en: ['Work', 'Experience', 'Certificates', 'Contact'], fr: ['Travaux', 'Parcours', 'Certificats', 'Contact'], ar: ['الأعمال', 'المسار', 'الشهادات', 'اتصل بي'] };
-const ps = $('#ps'); let job = 'doctor', lang = 'en', dip = null;
+const ps = $('#ps'); let job = 'doctor', lang = HERE, dip = null; press($('#lang'), $(`#lang [data-k="${HERE}"]`));
 function paint(dir) {
   const p = P[job], [role, line, a, b, facts] = p[lang], html = `<div class="ps__p" lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--c:${p.c}"><p class="ps__n"><b>${p.n[lang]}</b>${NAV[lang].map((x) => `<span>${x}</span>`).join('')}</p><div class="ps__m"><p class="ps__h">${p.n[lang]}</p><p class="ps__r">${role}</p><p>${line}</p><p class="ps__b"><span>${a}</span><span>${b}</span></p></div><ul>${facts.map(([x, y]) => `<li><b>${x}</b>${y}</li>`).join('')}</ul></div>`;
   $('#dip').classList.toggle('is-rtl', lang === 'ar'); $('[data-u]').textContent = p.url + (lang === 'en' ? '' : `/${lang}`); const old = ps.firstElementChild; ps.insertAdjacentHTML('beforeend', html); const nu = ps.lastElementChild; if (!old) return; if (still) return old.remove();
@@ -35,7 +35,7 @@ on($('#lang'), 'click', (e) => { const b = e.target.closest('button'); if (b && 
 const COURSE = { doctor: 'Advanced Echocardiography', lawyer: 'International Arbitration', architect: 'Restoration of Historic Buildings', researcher: 'Field Hydrology, Distinction' };
 (async () => {
   const S = await import('./three/studio.js'), box = $('#dip'); if (!S.hasGL()) { dip = () => { $('.gl__still', box).hidden = job !== 'doctor'; }; return; } const { createDiploma } = await import('./three/diploma.js'), cv = $('canvas', box);
-  const st = new S.Studio(cv, { fov: 26, tone: '#c4c8d2', light: 1.5, front: 1.1 }), txt = () => ({ name: P[job].n.en, course: COURSE[job], left: 'Institute of Practice', right: '14 June 2025' }), d = createDiploma({ width: 1, text: txt() }); st.turntable.add(d.root); st.key(-3, 4, 5, 1.4); const spin = S.turnable(cv, { start: -.38, drift: 0, tilt: .4 }); let extra = 0;
+  const st = new S.Studio(cv, { fov: 26, tone: '#c4c8d2', light: 1.5, front: 1.1 }), txt = () => ({ name: P[job].n[HERE], course: COURSE[job], left: 'Institute of Practice', right: '14 June 2025' }), d = createDiploma({ width: 1, text: txt() }); st.turntable.add(d.root); st.key(-3, 4, 5, 1.4); const spin = S.turnable(cv, { start: -.38, drift: 0, tilt: .4 }); let extra = 0;
   dip = () => { extra = still ? 0 : Math.PI * 2; d.draw(txt()); }; st.onFit((w, h) => { st.camera.position.set(0, -.02, Math.max(2.35, 2.2 / Math.min(1, w / h))); st.camera.lookAt(0, -.02, 0); });
   st.onTick((dt, t) => { spin.update(dt); extra = S.damp(extra, 0, 3.4, dt); st.turntable.rotation.set(-.10 + spin.tilt, spin.angle + extra + (still ? 0 : Math.sin(t * .6) * .10), .05); st.turntable.position.y = still ? 0 : Math.sin(t * .9) * .015; if (!box.classList.contains('is-live')) { box.classList.add('is-live'); window.READY = 1; } });
 })();
@@ -47,7 +47,7 @@ const CT = [
 ];
 const g = $('#ct-g'), dlg = $('#dlg'), big = $('canvas', dlg); const text = (c) => ({ name: 'Salma Idrissi', course: c.course, left: c.by, right: c.d, tone: c.tone });
 g.innerHTML = CT.map((c, i) => `<li><button type="button" data-i="${i}"><canvas width="1000" height="720" aria-hidden="true"></canvas><b>${c.course}</b><span>${c.by}, ${c.d.split(' ').pop()}</span></button></li>`).join('');
-document.fonts.load('500 40px "Ysabeau"').then(() => $$('canvas', g).forEach((c, i) => drawCertificate(c, text(CT[i])))); let cur = 0;
+face('500 40px "Ysabeau"').then(() => $$('canvas', g).forEach((c, i) => drawCertificate(c, text(CT[i])))); let cur = 0;
 on(g, 'click', (e) => { const b = e.target.closest('button'); if (!b) return; cur = +b.dataset.i; const c = CT[cur]; drawCertificate(big, text(c)); $('#dlg-h').textContent = c.course; $('[data-by]', dlg).textContent = c.by; $('[data-on]', dlg).textContent = c.d; $('[data-no]', dlg).textContent = c.no; dlg.style.setProperty('--tone', c.tone); dlg.showModal(); if (!still) { const a = $('canvas', b).getBoundingClientRect(), z = big.getBoundingClientRect(); big.animate([{ transformOrigin: '0 0', transform: `translate(${a.left - z.left}px,${a.top - z.top}px) scale(${a.width / z.width})` }, { transformOrigin: '0 0', transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.2,.8,.2,1)' }); } });
 on($('[data-x]', dlg), 'click', () => dlg.close()); on(dlg, 'click', (e) => e.target === dlg && dlg.close());
 on($('[data-dl]', dlg), 'click', async (e) => { const b = e.currentTarget; b.disabled = true; save(await canvasToPdf(big, 842, 606), `sample-${CT[cur].no.toLowerCase()}.pdf`); b.disabled = false; b.textContent = 'Downloaded'; await wait(2000); b.textContent = 'Download the PDF'; });
@@ -59,7 +59,7 @@ const PA = [
   { t: 'What farmers already know about rain', j: 'Water and Society', y: 2023, v: '8(1)', p: '12–33', a: 'Sixty interviews, compared with eleven years of weather records from the same valleys.' }
 ];
 let style = 'apa'; const cite = (p) => (style === 'apa' ? `Okafor, D. (${p.y}). ${p.t}. ${p.j}, ${p.v}, ${p.p}.` : style === 'mla' ? `Okafor, Daniel. “${p.t}.” ${p.j}, vol. ${p.v.split('(')[0]}, no. ${p.v.match(/\((\d+)/)[1]}, ${p.y}, pp. ${p.p}.` : `@article{okafor${p.y},\n  author = {Okafor, Daniel},\n  title = {${p.t}},\n  journal = {${p.j}},\n  year = {${p.y}},\n  volume = {${p.v.split('(')[0]}},\n  number = {${p.v.match(/\((\d+)/)[1]}},\n  pages = {${p.p.replace('–', '--')}}\n}`);
-const pl = $('#pa-l'); pl.innerHTML = PA.map((p, i) => `<li><details name="pa" ${i ? '' : 'open'}><summary><b>${p.t}</b><span>${p.j}, ${p.y}</span></summary><p>${p.a}</p><pre data-i="${i}"></pre><button class="btn btn--sm btn--ink" type="button" data-c="${i}">Copy the citation</button></details></li>`).join('');
+const pl = $('#pa-l'); pl.innerHTML = PA.map((p, i) => `<li><details name="pa" ${i ? '' : 'open'}><summary dir="auto"><b>${p.t}</b><span>${p.j}, ${p.y}</span></summary><p>${p.a}</p><pre data-i="${i}" dir="auto"></pre><button class="btn btn--sm btn--ink" type="button" data-c="${i}">Copy the citation</button></details></li>`).join('');
 const cites = () => $$('pre', pl).forEach((x) => { x.textContent = cite(PA[x.dataset.i]); x.classList.toggle('is-code', style === 'bib'); }); cites();
 on($('#pa-k'), 'click', (e) => { const b = e.target.closest('button'); if (b) { style = b.dataset.k; press($('#pa-k'), b); cites(); } });
 on(pl, 'click', async (e) => { const b = e.target.closest('[data-c]'); if (!b) return; try { await navigator.clipboard.writeText(cite(PA[b.dataset.c])); b.textContent = 'Copied'; } catch { const r = document.createRange(); r.selectNodeContents(b.previousElementSibling); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, now copy it'; } setTimeout(() => { b.textContent = 'Copy the citation'; }, 2200); });

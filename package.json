@@ -9,6 +9,7 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
+    "rtlcss": "4.6.0",
     "three": "0.188.0"
   }
 }

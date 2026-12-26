@@ -1,10 +1,11 @@
 /* A certificate on heavy paper with a foil seal and ribbon. The paper is a drawing, so any name can go on it. */
 import { Group, Mesh, PlaneGeometry, MeshPhysicalMaterial, CanvasTexture, SRGBColorSpace, DoubleSide, Shape, Path, ExtrudeGeometry, TorusGeometry, CylinderGeometry, BufferAttribute } from 'three';
+import { face } from '../lib/dom.js';
 import { drawCertificate } from '../lib/certificate.js';
 
 export function createDiploma({ width = 1.0, ratio = .72, bend = .10, tone = '#16307a', ribbon = '#a3082f', text = {} } = {}) {
   const root = new Group(), h = width * ratio, c = document.createElement('canvas'); c.width = 1600; c.height = Math.round(1600 * ratio); const tex = new CanvasTexture(c); tex.colorSpace = SRGBColorSpace; tex.anisotropy = 8;
-  const draw = (t) => { drawCertificate(c, { tone, ...text, ...t }); tex.needsUpdate = true; }; draw(); document.fonts?.load('500 40px "Ysabeau"').then(() => draw());
+  const draw = (t) => { drawCertificate(c, { tone, ...text, ...t }); tex.needsUpdate = true; }; draw(); face('500 40px "Ysabeau"').then(() => draw());
   const curve = (x, y) => bend * Math.pow(x / (width / 2), 2) * .5 + bend * .35 * Math.pow(Math.max(0, (x / width + y / h) - .55), 2) * 3;
   const g = new PlaneGeometry(width, h, 48, 36), p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, curve(p.getX(i), p.getY(i))); g.computeVertexNormals();
   const paper = new Mesh(g, new MeshPhysicalMaterial({ map: tex, roughness: .72, side: DoubleSide, sheen: .2 })); paper.castShadow = true; root.add(paper);

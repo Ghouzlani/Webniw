@@ -1,0 +1,188 @@
+// Words on every page: header, menu, footer.
+// Three lines each: English, French, Arabic. Then an empty line.
+
+## all
+
+Skip to content
+Aller au contenu
+انتقل إلى المحتوى
+
+Webniw, home
+Webniw, accueil
+Webniw، الصفحة الرئيسية
+
+Main
+Navigation principale
+القائمة الرئيسية
+
+Menu
+Menu
+القائمة
+
+Open menu
+Ouvrir le menu
+افتح القائمة
+
+Close menu
+Fermer le menu
+أغلق القائمة
+
+Language
+Langue
+اللغة
+
+Academies
+Académies
+الأكاديميات
+
+Models
+Mannequins
+عارضو الأزياء
+
+Professionals
+Professionnels
+المهنيون
+
+Stores
+Boutiques
+المتاجر
+
+Landing pages
+Landing pages
+صفحات الهبوط
+
+Apps
+Applications
+التطبيقات
+
+Start a project
+Démarrer un projet
+ابدأ مشروعك
+
+We reply within one working day.
+Nous répondons sous un jour ouvré.
+نرد خلال يوم عمل واحد.
+
+Webniw is part of
+Webniw fait partie de
+Webniw جزء من
+
+Billquiry
+=
+=
+
+, which takes care of everything else a business needs online.
+, qui s’occupe de tout le reste en ligne pour les entreprises.
+، التي تهتم بباقي ما تحتاجه الشركات على الإنترنت.
+
+BillQuiry LLC. People, brands and results in our sample sites are fictional.
+BillQuiry LLC. Les personnes, les marques et les résultats de nos sites d’exemple sont fictifs.
+BillQuiry LLC. الأشخاص والعلامات والنتائج في مواقعنا النموذجية من نسج الخيال.
+
+Privacy
+Confidentialité
+الخصوصية
+
+I need something else
+J’ai besoin d’autre chose
+أحتاج شيئًا آخر
+
+## 404
+
+Page not found. Webniw
+Page introuvable. Webniw
+الصفحة غير موجودة. Webniw
+
+This page does not exist.
+Cette page n’existe pas.
+هذه الصفحة غير موجودة.
+
+Nothing lives at this address yet.
+Personne n’habite encore à cette adresse.
+لا أحد يسكن هذا العنوان بعد.
+
+The link may be old or mistyped. The home page is still where you left it.
+Le lien est peut-être ancien ou mal écrit. La page d’accueil, elle, n’a pas bougé.
+قد يكون الرابط قديمًا أو مكتوبًا بشكل خاطئ. أما الصفحة الرئيسية فما زالت في مكانها.
+
+Go to the home page
+Aller à l’accueil
+إلى الصفحة الرئيسية
+
+## privacy
+
+Privacy. Webniw
+Confidentialité. Webniw
+الخصوصية. Webniw
+
+What this website knows about you: the letter you send us, and nothing that follows you around.
+Ce que ce site sait de vous : la lettre que vous nous envoyez, et rien qui vous suive ailleurs.
+ما يعرفه هذا الموقع عنك: الرسالة التي ترسلها إلينا، ولا شيء يتعقبك خارجه.
+
+Privacy at Webniw
+La confidentialité chez Webniw
+الخصوصية لدى Webniw
+
+What this website knows about you.
+Ce que ce site sait de vous.
+ما يعرفه هذا الموقع عنك.
+
+Very little. It reads your letter when you send us one. It has no adverts, sets no cookies and does not follow you to other sites.
+Très peu de choses. Il lit votre lettre quand vous nous en envoyez une. Il n’a pas de publicité, ne dépose aucun cookie et ne vous suit pas sur d’autres sites.
+القليل جدًا. يقرأ رسالتك حين ترسلها إلينا. لا إعلانات فيه، ولا يضع ملفات تعريف الارتباط، ولا يتعقبك في مواقع أخرى.
+
+When you start a project
+Quand vous démarrez un projet
+حين تبدأ مشروعًا
+
+We receive what you wrote: your name, your email address, a link if you gave one, and your answers. It reaches us as an email. The website itself keeps no copy.
+Nous recevons ce que vous avez écrit : votre nom, votre adresse email, un lien si vous en avez donné un, et vos réponses. Tout cela nous arrive par email. Le site lui-même n’en garde aucune copie.
+يصلنا ما كتبته: اسمك، وبريدك الإلكتروني، والرابط إن أضفته، وإجاباتك. يصلنا ذلك عبر البريد الإلكتروني، ولا يحتفظ الموقع نفسه بأي نسخة.
+
+Before you send it
+Avant l’envoi
+قبل الإرسال
+
+Your answers stay in your own browser tab, so you can go back and change them. They are cleared when you send the letter or close the tab.
+Vos réponses restent dans l’onglet de votre navigateur, pour que vous puissiez revenir les modifier. Elles sont effacées quand vous envoyez la lettre ou fermez l’onglet.
+تبقى إجاباتك في صفحة متصفحك، لتتمكن من العودة إليها وتعديلها. وتُمحى حين ترسل الرسالة أو تغلق الصفحة.
+
+What we use it for
+À quoi cela nous sert
+فيم نستعملها
+
+To reply to you and to plan your project. We do not sell it or add you to a mailing list.
+À vous répondre et à préparer votre projet. Nous ne vendons rien et ne vous ajoutons à aucune liste de diffusion.
+للرد عليك والتحضير لمشروعك. لا نبيعها، ولا نضيفك إلى أي قائمة بريدية.
+
+Names you try on the samples
+Les noms que vous essayez dans les exemples
+الأسماء التي تجربها في النماذج
+
+The name you type to see it on a page or a certificate never leaves your browser.
+Le nom que vous tapez pour le voir sur une page ou un certificat ne quitte jamais votre navigateur.
+الاسم الذي تكتبه لتراه على صفحة أو شهادة لا يغادر متصفحك أبدًا.
+
+Who helps us run the site
+Qui nous aide à faire tourner le site
+من يساعدنا في تشغيل الموقع
+
+Cloudflare serves the pages, delivers your letter and counts visits without cookies. To do that it handles your IP address, which also lets us stop anyone from sending the form too many times.
+Cloudflare affiche les pages, achemine votre lettre et compte les visites sans cookies. Pour cela, il traite votre adresse IP, ce qui nous permet aussi d’empêcher les envois répétés du formulaire.
+تتولى Cloudflare عرض الصفحات وإيصال رسالتك وعدّ الزيارات دون ملفات تعريف الارتباط. ولهذا تعالج عنوان IP الخاص بك، وهو ما يسمح لنا أيضًا بمنع إرسال الاستمارة مرات كثيرة.
+
+Your choice
+Vos droits
+حقوقك
+
+Ask us for a copy of what you sent, a correction or its deletion. Write to
+Demandez-nous une copie de ce que vous avez envoyé, une correction ou sa suppression. Écrivez à
+اطلب منا نسخة مما أرسلته أو تصحيحه أو حذفه. راسلنا على
+
+Who we are
+Qui nous sommes
+من نحن
+
+Webniw is part of Billquiry and is run by BillQuiry LLC.
+Webniw fait partie de Billquiry et est géré par BillQuiry LLC.
+Webniw جزء من Billquiry وتديره شركة BillQuiry LLC.

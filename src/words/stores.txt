@@ -1,0 +1,433 @@
+// The page for stores.
+
+## stores
+
+Online stores with products customers can turn around. Webniw
+Boutiques en ligne avec des produits à faire tourner. Webniw
+متاجر إلكترونية بمنتجات يديرها الزبون. Webniw
+
+An online store with 3D products, a one-minute checkout, card or cash on delivery, and a simple desk for your orders and stock. Designed and built by Webniw.
+Une boutique en ligne avec des produits en 3D, un paiement en une minute, par carte ou à la livraison, et un bureau simple pour vos commandes et votre stock. Conçue et réalisée par Webniw.
+متجر إلكتروني بمنتجات ثلاثية الأبعاد، وشراء في دقيقة، بالبطاقة أو الدفع عند التسليم، ومكتب بسيط لطلباتك ومخزونك. تصميم وتنفيذ Webniw.
+
+Let customers pick it up
+Laissez vos clients le prendre en main
+دع زبائنك يمسكونه بأيديهم
+
+Let customers pick it up.
+Laissez vos clients le prendre en main.
+دع زبائنك يمسكونه بأيديهم.
+
+A leather bag in 3D. Drag, or use the left and right arrow keys, to turn it.
+Un sac en cuir en 3D. Faites glisser, ou utilisez les flèches gauche et droite, pour le tourner.
+حقيبة جلدية ثلاثية الأبعاد. اسحب أو استعمل سهمي اليمين واليسار لتدويرها.
+
+They turn it round, look at the stitching and choose a colour. Then they buy it, in about a minute.
+Ils le tournent, regardent les coutures et choisissent une couleur. Puis ils l’achètent, en une minute environ.
+يديرونه، ويتأملون الخياطة، ويختارون اللون. ثم يشترونه في نحو دقيقة.
+
+Open my store
+Ouvrir ma boutique
+افتح متجري
+
+Follow an order
+Suivre une commande
+تابع طلبًا
+
+Full-grain leather, 28 by 20 by 11 cm
+Cuir pleine fleur, 28 × 20 × 11 cm
+جلد طبيعي كامل، ⟦28 × 20 × 11⟧ سم
+
+Colour
+Couleur
+اللون
+
+2,400 MAD
+2 400 MAD
+2 400 درهم
+
+One order, seen from both sides.
+Une commande, vue des deux côtés.
+طلب واحد، من الجهتين.
+
+Buy the bag on the phone and watch what happens on your desk. Then send it, and look at the phone again.
+Achetez le sac sur le téléphone et regardez ce qui se passe sur votre bureau. Expédiez-le, puis revenez au téléphone.
+اشترِ الحقيبة من الهاتف وراقب ما يحدث في مكتبك. ثم أرسلها، وانظر إلى الهاتف من جديد.
+
+Your customer
+Votre client
+زبونك
+
+You
+Vous
+أنت
+
+What do you sell?
+Que vendez-vous ?
+ماذا تبيع؟
+
+Kind of product
+Type de produit
+نوع المنتج
+
+Fashion
+Mode
+أزياء
+
+Food
+Alimentation
+أطعمة
+
+Files and courses
+Fichiers et cours
+ملفات ودورات
+
+Made to order
+Sur mesure
+حسب الطلب
+
+Ready on the first day.
+Prêt dès le premier jour.
+جاهز من اليوم الأول.
+
+Ways to pay
+Moyens de paiement
+طرق الدفع
+
+Card, bank transfer and cash on delivery. You choose which ones to offer.
+Carte, virement et paiement à la livraison. Vous choisissez ceux que vous proposez.
+البطاقة والتحويل البنكي والدفع عند التسليم. أنت تختار ما تعرضه منها.
+
+Delivery
+Livraison
+التوصيل
+
+Prices by city or weight, free from the amount you set, and a tracking message for the customer.
+Des tarifs par ville ou par poids, gratuite à partir du montant que vous fixez, avec un message de suivi pour le client.
+أسعار حسب المدينة أو الوزن، ومجاني ابتداءً من المبلغ الذي تحدده، مع رسالة تتبع للزبون.
+
+Stock
+Stock
+المخزون
+
+It goes down with every order and tells you before something runs out.
+Il baisse à chaque commande et vous prévient avant une rupture.
+ينقص مع كل طلب، وينبهك قبل أن ينفد أي منتج.
+
+Your photographs
+Vos photos
+صورك
+
+We tell you exactly which ones to take, then cut them out and match the light.
+Nous vous disons exactement lesquelles prendre, puis nous les détourons et harmonisons la lumière.
+نخبرك بالضبط أي صور تلتقط، ثم نقصّها ونوحّد إضاءتها.
+
+3D when it helps
+La 3D quand elle est utile
+ثلاثي الأبعاد حين يفيد
+
+We build your best sellers so people can turn them. The rest get great photographs.
+Nous modélisons vos meilleures ventes pour qu’on puisse les tourner. Les autres ont de belles photos.
+نجسّم منتجاتك الأكثر مبيعًا ليديرها الناس، والباقي يحظى بصور رائعة.
+
+Codes and gifts
+Codes et cadeaux
+رموز وهدايا
+
+Discount codes, gift cards and bundles, without asking us each time.
+Codes promo, cartes cadeaux et lots, sans nous solliciter à chaque fois.
+رموز تخفيض وبطاقات هدايا وعروض مجمعة، دون الرجوع إلينا كل مرة.
+
+What are you going to sell?
+Qu’allez-vous vendre ?
+ماذا ستبيع؟
+
+Tell us in six short questions. We come back with a plan and a fixed price.
+Dites-le-nous en six courtes questions. Nous revenons avec un plan et un prix fixe.
+أخبرنا في ستة أسئلة قصيرة، ونعود إليك بخطة وسعر ثابت.
+
+yourstore.com/desk
+votreboutique.com/bureau
+yourstore.com/desk
+
+## stores stores.js
+
+The Medina bag
+Le sac Médina
+حقيبة المدينة
+
+Add to bag
+Ajouter au panier
+أضف إلى السلة
+
+## stores.js
+
+Saffron
+Safran
+زعفراني
+
+Ruby
+Rubis
+ياقوتي
+
+Bottle
+Vert bouteille
+أخضر داكن
+
+Ink
+Encre
+أسود
+
+Bone
+Ivoire
+عاجي
+
+Added
+Ajouté
+أُضيفت
+
+Go to the checkout
+Passer au paiement
+انتقل إلى الدفع
+
+Card
+Carte
+بطاقة بنكية
+
+Cash on delivery
+À la livraison
+عند التسليم
+
+Your store
+Votre boutique
+متجرك
+
+, 2,400 MAD
+, 2 400 MAD
+، 2 400 درهم
+
+Checkout
+Paiement
+إتمام الطلب
+
+2,400
+2 400
+2 400
+
+Delivery to Rabat
+Livraison à Rabat
+التوصيل إلى الرباط
+
+Tomorrow, 9:00 to 13:00
+Demain, de 9:00 à 13:00
+غدًا، من 9:00 إلى 13:00
+
+Free
+Gratuite
+مجاني
+
+Pay with
+Payer par
+الدفع
+
+Order for 2,400 MAD
+Commander, 2 400 MAD
+اطلب، 2 400 درهم
+
+Thank you, Sara
+Merci, Sara
+شكرًا، سارة
+
+On its way
+En route
+في الطريق
+
+Order
+Commande
+الطلب
+
+Ordered
+Commandé
+تم الطلب
+
+Packed
+Emballé
+تم التغليف
+
+With the courier
+Chez le livreur
+مع الموزع
+
+Order another
+Commander encore
+اطلب مرة أخرى
+
+Today
+Aujourd’hui
+اليوم
+
+MAD
+MAD
+درهم
+
+Medina bags left
+Sacs Médina restants
+حقائب المدينة المتبقية
+
+Sara Naciri, Rabat
+=
+سارة الناصري، الرباط
+
+Sent
+Expédié
+أُرسل
+
+Send it
+Expédier
+أرسله
+
+Order 1040
+Commande 1040
+الطلب 1040
+
+Omar Benjelloun, Fes
+Omar Benjelloun, Fès
+عمر بنجلون، فاس
+
+Order 1039
+Commande 1039
+الطلب 1039
+
+Claire Morel, Lyon
+=
+كلير موريل، ليون
+
+Delivered
+Livré
+وصل
+
+Waiting for the next order.
+En attente de la prochaine commande.
+في انتظار الطلب التالي.
+
+Linen cape
+Cape en lin
+كاب من الكتان
+
+890 MAD
+890 MAD
+890 درهم
+
+It fits, or it comes back
+Il va, ou il revient
+يناسبك أو يعود
+
+Sizes with real measurements, the height of the person in the photo, and an exchange in two taps.
+Des tailles avec de vraies mesures, la taille de la personne en photo, et un échange en deux gestes.
+مقاسات بقياسات حقيقية، وطول الشخص الذي في الصورة، واستبدال بنقرتين.
+
+She is 176 cm and wears an M.
+Elle mesure 176 cm et porte du M.
+طولها 176 سم وتلبس المقاس M.
+
+Sunday basket
+Panier du dimanche
+سلة الأحد
+
+180 MAD
+180 MAD
+180 درهم
+
+Fresh, on the right day
+Frais, le bon jour
+طازج، في اليوم المناسب
+
+Delivery slots, what is in it, and a repeat order for people who want it every week.
+Des créneaux de livraison, la composition, et une commande répétée pour ceux qui le veulent chaque semaine.
+أوقات توصيل، ومحتوى السلة، وطلب متكرر لمن يريدها كل أسبوع.
+
+Fri 18:00
+Ven. 18:00
+الجمعة 18:00
+
+Sat 09:00
+Sam. 09:00
+السبت 09:00
+
+Sat 11:00
+Sam. 11:00
+السبت 11:00
+
+Contains gluten and sesame. Repeat it every week.
+Contient du gluten et du sésame. À répéter chaque semaine.
+تحتوي على الغلوتين والسمسم. كررها كل أسبوع.
+
+Pattern book, volume 2
+Livre de motifs, tome 2
+كتاب الزخارف، الجزء 2
+
+120 MAD
+120 MAD
+120 درهم
+
+Paid, then downloaded
+Payé, puis téléchargé
+يُدفع، ثم يُحمّل
+
+A look inside before buying, the file straight after, and a link that works only for the buyer.
+Un aperçu avant l’achat, le fichier juste après, et un lien qui ne marche que pour l’acheteur.
+نظرة إلى الداخل قبل الشراء، والملف بعده مباشرة، ورابط لا يعمل إلا للمشتري.
+
+Look inside
+Feuilleter
+تصفح
+
+PDF, 64 pages
+PDF, 64 pages
+⟦PDF⟧، 64 صفحة
+
+Three downloads, on any of your devices.
+Trois téléchargements, sur tous vos appareils.
+ثلاثة تحميلات، على أي من أجهزتك.
+
+Oak table
+Table en chêne
+طاولة من خشب البلوط
+
+from 6,200 MAD
+à partir de 6 200 MAD
+ابتداءً من 6 200 درهم
+
+Made for one room
+Faite pour une seule pièce
+مصنوعة لغرفة واحدة
+
+Customers choose the size and the wood, see the price change, and pay a deposit to start.
+Le client choisit la taille et le bois, voit le prix changer, et verse un acompte pour commencer.
+يختار الزبون المقاس والخشب، ويرى السعر يتغير، ويدفع عربونًا للبدء.
+
+Length
+Longueur
+الطول
+
+7,200 MAD, ready in five weeks.
+7 200 MAD, prête en cinq semaines.
+7 200 درهم، جاهزة في خمسة أسابيع.
+
+MAD, ready in five weeks.
+MAD, prête en cinq semaines.
+درهم، جاهزة في خمسة أسابيع.
+
+180 cm
+180 cm
+180 سم
+
+## stores.js !code
+
+`One bag in ${C[color][0].toLowerCase()}.
+`Un sac, ${C[color][0].toLowerCase()}.
+`حقيبة واحدة، ${C[color][0]}.
+
+r.value + ' cm'
+r.value + ' cm'
+r.value + ' سم'

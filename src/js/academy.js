@@ -1,4 +1,4 @@
-import { $, $$, on, still, press, seen, fill, html, wait } from './lib/dom.js';
+import { $, $$, on, still, rtl, flow, face, press, seen, fill, html, day, wait } from './lib/dom.js';
 import { canvasToPdf, save } from './lib/pdf.js';
 import { drawCertificate } from './lib/certificate.js';
 
@@ -17,9 +17,9 @@ const box = $('#stack'), apart = $('#apart'), parts = $('#parts'), say = $('#par
   const pool = S.shade(46, 38, .62, '#01110d'); pool.position.y = -bk.height / 2 - .1; g.add(pool);
   const spin = S.turnable(cv, { start: -.42, drift: 0, tilt: .22 }); let e = 0, goal = 0, d = 80, wide = true, pick = null, near = 0, page = 1;
   /* the free space: right of the words and the card on wide screens, the whole width on narrow ones */
-  const words = () => { const r = document.createRange(); return Math.max($('.ac-try').getBoundingClientRect().right, ...$$('.ac-hero h1, .ac-hero .lead').map((o) => { r.selectNodeContents(o); return r.getBoundingClientRect().right; })) - box.getBoundingClientRect().left; };
+  const words = () => { const r = document.createRange(), side = rtl ? 'left' : 'right', all = [$('.ac-try').getBoundingClientRect()[side], ...$$('.ac-hero h1, .ac-hero .lead').map((o) => { r.selectNodeContents(o); return r.getBoundingClientRect()[side]; })]; return (rtl ? Math.min(...all) : Math.max(...all)) - box.getBoundingClientRect().left; };
   st.onFit((w, h) => {
-    wide = matchMedia('(min-width:62.01rem)').matches; const from = wide ? words() + 26 : 0, to = wide ? w - 14 - Math.max(0, (w - 1600) / 2) : w, a = (to - from) / h;
+    wide = matchMedia('(min-width:62.01rem)').matches; const near = wide ? words() + 26 * flow : rtl ? w : 0, far = 14 + Math.max(0, (w - 1600) / 2), from = rtl ? (wide ? far : 0) : near, to = rtl ? near : wide ? w - far : w, a = (to - from) / h;
     d = Math.max(76, 79 / Math.min(1, a)); page = Math.max(88, (wide ? 40 : 38.5) / (.4617 * a * .97)); st.camera.setViewOffset(w, h, w / 2 - (from + to) / 2, wide ? -h * .025 : 0, w, h);
   });
   document.fonts.ready.then(() => st.size());
@@ -68,22 +68,22 @@ const QS = [
 const CARDS = [['Since', 'The moment something started. Since Monday, since 2020.'], ['For', 'How long it has lasted. For two days, for ten years.'], ['Yet', 'Up to now, in questions. Have you finished yet?']];
 const main = $('#play-m'), rail = $$('#play-r li'); let score = 0;
 const go = (i) => rail.forEach((r, k) => { r.classList.toggle('is-on', k === i); r.classList.toggle('is-ok', k < i); if (k === i) r.setAttribute('aria-current', 'step'); else r.removeAttribute('aria-current'); });
-const enter = () => { if (!still) main.animate([{ opacity: 0, transform: 'translateX(2.5rem)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }); };
+const enter = () => { if (!still) main.animate([{ opacity: 0, transform: `translateX(${2.5 * flow}rem)` }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }); };
 function ask(i, focus = true) {
-  const Q = QS[i]; go(0); main.innerHTML = `<div class="pq"><p class="pq__n">Question ${i + 1} of ${QS.length}</p><h3 tabindex="-1">${Q.q}</h3><div class="pq__o">${Q.a.map((a) => `<button type="button">${a}</button>`).join('')}</div><p class="pq__s" role="status"></p><button class="btn btn--tone" type="button" hidden>${i + 1 < QS.length ? 'Next question' : 'Go to the cards'}</button></div>`;
+  const Q = QS[i]; go(0); main.innerHTML = `<div class="pq"><p class="pq__n">Question ${i + 1} of ${QS.length}</p><h3 tabindex="-1" dir="auto">${Q.q}</h3><div class="pq__o">${Q.a.map((a) => `<button type="button" lang="en" dir="ltr">${a}</button>`).join('')}</div><p class="pq__s" role="status"></p><button class="btn btn--tone" type="button" hidden>${i + 1 < QS.length ? 'Next question' : 'Go to the cards'}</button></div>`;
   const s = $('.pq__s', main), next = $('.btn', main); let tries = 0;
   $$('.pq__o button', main).forEach((b, k) => on(b, 'click', () => { tries++; s.textContent = Q.why[k]; if (k === Q.ok) { if (tries === 1) score++; $$('.pq__o button', main).forEach((o) => { o.disabled = true; }); b.classList.add('ok'); next.hidden = false; next.focus({ preventScroll: true }); } else { b.classList.add('no'); b.disabled = true; } }));
   on(next, 'click', () => (i + 1 < QS.length ? ask(i + 1) : card(0))); enter(); if (focus) $('h3', main).focus({ preventScroll: true });
 }
 function card(i) {
-  go(1); const [a, b] = CARDS[i]; main.innerHTML = `<div class="pc"><button class="pc__c" type="button" aria-label="${a}. Turn the card."><span class="pc__f"><b>${a}</b><small>Tap to turn</small></span><span class="pc__k" aria-hidden="true"><b>${b}</b></span></button><p class="sr" role="status"></p><div class="row" hidden><button class="btn btn--white" type="button" data-a>Show me again</button><button class="btn btn--tone" type="button" data-k>${i + 1 < CARDS.length ? 'I know it' : 'Get my certificate'}</button></div><p class="pq__n">Card ${i + 1} of ${CARDS.length}</p></div>`;
+  go(1); const [a, b] = CARDS[i]; main.innerHTML = `<div class="pc"><button class="pc__c" type="button" aria-label="${a}. Turn the card."><span class="pc__f"><b lang="en" dir="ltr">${a}</b><small>Tap to turn</small></span><span class="pc__k" aria-hidden="true"><b>${b}</b></span></button><p class="sr" role="status"></p><div class="row" hidden><button class="btn btn--white" type="button" data-a>Show me again</button><button class="btn btn--tone" type="button" data-k>${i + 1 < CARDS.length ? 'I know it' : 'Get my certificate'}</button></div><p class="pq__n">Card ${i + 1} of ${CARDS.length}</p></div>`;
   const c = $('.pc__c', main); on(c, 'click', () => { const t = c.classList.toggle('is-t'); $('.sr', main).textContent = t ? b : a; $('.row', main).hidden = false; });
   on($('[data-a]', main), 'click', () => { c.classList.remove('is-t'); c.focus(); }); on($('[data-k]', main), 'click', () => (i + 1 < CARDS.length ? card(i + 1) : cert())); enter(); c.focus({ preventScroll: true });
 }
 function cert() {
   go(2); main.innerHTML = `<div class="pf"><div class="pf__c"><canvas width="1600" height="1152" role="img" aria-label="Your sample certificate"></canvas><i class="pf__seal" aria-hidden="true"></i></div><div class="pf__t"><h3 tabindex="-1">Lesson finished.</h3><label for="pf-n">Your name, for the certificate</label><input class="in" id="pf-n" maxlength="34" autocomplete="name" placeholder="First and last name"><button class="btn btn--tone" type="button" data-d>Download it as a PDF</button><button class="btn btn--white" type="button" data-r>Start again</button><p class="fine">A sample, for fun. Your academy would add its own design, signature and number.</p></div></div>`;
-  const c = $('canvas', main), n = $('#pf-n'), draw = () => drawCertificate(c, { name: n.value.trim() || 'Your name', line: `finished the lesson with ${score} of ${QS.length} right first time`, course: 'The present perfect', left: 'Your Academy', right: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), tone: '#0a4a40' });
-  document.fonts.load('500 40px "Ysabeau"').then(draw); on(n, 'input', draw); on($('[data-r]', main), 'click', () => { score = 0; ask(0); });
+  const c = $('canvas', main), n = $('#pf-n'), draw = () => drawCertificate(c, { name: n.value.trim() || 'Your name', line: `finished the lesson with ${score} of ${QS.length} right first time`, course: 'The present perfect', left: 'Your Academy', right: day(new Date()), tone: '#0a4a40' });
+  face('500 40px "Ysabeau"').then(draw); on(n, 'input', draw); on($('[data-r]', main), 'click', () => { score = 0; ask(0); });
   on($('[data-d]', main), 'click', async (e) => { const b = e.currentTarget; b.disabled = true; save(await canvasToPdf(c, 842, 606), 'sample-certificate.pdf'); b.disabled = false; b.textContent = 'Downloaded'; await wait(2200); b.textContent = 'Download it as a PDF'; });
   enter(); $('h3', main).focus({ preventScroll: true }); setTimeout(() => $('.pf__seal', main)?.classList.add('is-on'), still ? 0 : 500);
 }
@@ -98,7 +98,7 @@ const ST = [
   { n: 'Adam Tazi', p: 64, c: '#4b2a78', w: 'Away since Thursday', d: [78, 70, 66, 0], t: 'Adam has not opened the app since Thursday.', act: 'Send a friendly reminder' }
 ];
 const HW = [['Salma', 'Ten irregular verbs', 'All ten are right, and so is the spelling.'], ['Lina', 'My last holiday', 'A clear story. Every past simple is correct.'], ['Youssef', 'For or since?', 'Good reasoning. Number four should be “since”.']];
-const dl = $('#dk-l'), ds = $('#dk-s'), dh = $('#dk-h'); let sel = 0, hw = 0; const sent = new Set(), ini = (n) => n.split(' ').map((x) => x[0]).slice(0, 2).join('');
+const dl = $('#dk-l'), ds = $('#dk-s'), dh = $('#dk-h'); let sel = 0, hw = 0; const sent = new Set(), ini = (n) => n.replace(/(^| )ال/g, '$1').split(' ').map((x) => x[0]).slice(0, 2).join(rtl ? ' ' : '');
 function desk() {
   dl.innerHTML = ST.map((s, i) => `<li><button type="button" aria-pressed="${i === sel}" data-i="${i}"><i style="--h:${s.c}">${ini(s.n)}</i><span><b>${s.n}</b><small class="${s.act && !sent.has(i) && i !== 1 ? 'w' : ''}">${sent.has(i) ? 'Message sent' : s.w}</small></span><em>${s.p}%</em></button></li>`).join('');
   const s = ST[sel]; ds.innerHTML = `<h3>${s.n}</h3><p>${s.t}</p><div class="dk__b">${s.d.map((v, i) => `<span style="--v:${v}%"><i></i><small>Lesson ${i + 1}</small></span>`).join('')}</div>${s.act ? (sent.has(sel) ? '<p class="dk__ok">Done. You will hear when it has been opened.</p>' : `<button class="btn btn--tone" type="button">${s.act}</button>`) : '<p class="dk__ok">Nothing to do here.</p>'}`;
