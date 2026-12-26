@@ -36,13 +36,13 @@ const TWO = {
 };
 const two = (A) => (A.teach === 'Something else' ? (A.kind === 'store' ? 'Je vous dis ce que je vends plus bas.' : 'Je vous parle de mon travail plus bas.') : TWO[A.teach]);
 const three = (A) => { const n = A.need; if (A.kind === 'landing') return `Ce serait pour ${list(n.map(small))}.`; if (A.kind === 'app') return `Elle serait utilisée par ${list(n.map((x) => (x === 'Only me' ? 'moi' : small(x))))}.`; if (A.kind === 'unsure') return n.includes('Not much yet') ? 'Je n’ai pas encore grand-chose à montrer.' : `Je peux montrer ${list(n.map((x) => (x === 'Certificates' ? 'des certificats' : small(x))))}.`; return `J’aimerais y trouver : ${list(n.map(small))}.`; };
-const when = (A) => ({ 'As soon as possible': 'Je le voudrais dès que possible.', 'In a month or two': 'Je le voudrais dans un mois ou deux.', 'For a date': A.date ? `J’en ai besoin pour le ${new Date(A.date + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'J’en ai besoin pour une date précise.', 'I’m only exploring': 'Rien ne presse, je me renseigne seulement.' }[A.when]);
+const when = (A) => ({ 'As soon as possible': 'J’en aurais besoin dès que possible.', 'In a month or two': 'J’en aurais besoin dans un mois ou deux.', 'For a date': A.date ? `J’en aurais besoin pour le ${new Date(A.date + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'J’en aurais besoin pour une date précise.', 'I’m only exploring': 'Rien ne presse, je me renseigne seulement.' }[A.when]);
 export function letter(A, u = (s) => s, gap = () => '') {
   const L = [], put = (ok, s, w) => L.push(ok ? s() : gap(w));
   L.push(A.kind === 'unsure' ? `Bonjour, je voudrais un site, mais ${u('je ne sais pas encore')} lequel.` : `Bonjour, je voudrais ${A.kind ? u(low(say(KIND[A.kind][0]))) : gap(9)}.`);
   if (A.kind) { put(A.teach, () => u(two(A)), 12); put(A.need.length, () => u(nb(three(A))), 14); }
   put(A.have.length, () => (A.have.includes('Nothing yet') ? u('Je pars de zéro.') : `J’ai déjà ${u(list(A.have.map((x) => (x === 'A website already' ? 'un site' : small(x)))))}.`), 10);
-  put(A.lang.length, () => `Le site devrait parler ${u(list(A.lang.map((x) => (x === 'Another one' ? 'une autre langue' : small(x)))))}.`, 8); put(A.when, () => u(when(A)), 9);
+  put(A.lang.length, () => `${{ app: 'L’application', landing: 'La page' }[A.kind] || 'Le site'} devrait parler ${u(list(A.lang.map((x) => (x === 'Another one' ? 'une autre langue' : small(x)))))}.`, 8); put(A.when, () => u(when(A)), 9);
   return { text: L.filter(Boolean).join(' '), more: [A.note.trim() && u(A.note.trim()), A.link.trim() && `${nb('Voici un lien :')} ${u(A.link.trim())}`].filter(Boolean), sig: [A.name.trim() ? u(A.name.trim()) : gap(8), A.email.trim() ? u(A.email.trim()) : gap(10)].filter(Boolean) };
 }
 export const subject = (A) => nb(`Nouveau projet : ${!A.kind || A.kind === 'unsure' ? 'un site' : low(say(KIND[A.kind][0]))}, pour ${A.name.trim()}`);

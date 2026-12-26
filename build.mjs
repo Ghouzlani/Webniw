@@ -16,7 +16,7 @@ const FONTS = { en: ['ysabeau', 'mona'], fr: ['ysabeau', 'mona'], ar: ['alexandr
 const own = (s, base) => (base ? s.replace(/(href=")\/(?!assets\/|favicon|apple-|fr\/|ar\/)/g, `$1${base}/`) : s);
 
 /* Arabic letters reach higher and lower than Latin ones: lines set tighter than 1.32 are opened up. The wordmark stays as it is */
-const roomy = (css) => css.replace(/([^{}]+)\{([^{}]*)\}/g, (rule, sel, body) => (/\.mark|foot__mark|fan__art/.test(sel) ? rule : `${sel}{${body.replace(/(line-height:|\/)(\d*\.?\d+)(?=;|$|\s*var\(--(?:display|body)\))/g, (x, k, n) => (n < 1.32 ? `${k}1.32` : x))}}`));
+const roomy = (css) => css.replace(/([^{}]+)\{([^{}]*)\}/g, (rule, sel, body) => (/\.mark|foot__mark|fan__art/.test(sel) ? rule : `${sel}{${body.replace(/(^|;)((?:line-height|font):[^;]*)/g, (x, a, d) => a + d.replace(/(line-height:|\/)(\d*\.?\d+)(?=$|\s)/, (y, k, n) => (n < 1.32 ? `${k}1.32` : y)))}}`));
 
 async function styles() {
   const [made, arabic] = await Promise.all(['site', 'arabic'].map((n) => build({ entryPoints: [`src/styles/${n}.css`], bundle: true, minify: true, write: false, target: ['safari16', 'chrome111', 'firefox113'], external: ['/assets/*'], legalComments: 'none' })));
@@ -32,7 +32,9 @@ async function scripts(lang, t) {
     b.onResolve({ filter: /^\.\.?\/.*\.js$/ }, (a) => { const f = join(a.resolveDir, a.path).replace(/\.js$/, `.${lang}.js`); return existsSync(f) ? { path: f } : undefined; });
     b.onLoad({ filter: /\/src\/js\/.*\.js$/ }, (a) => { const name = relative('src/js', a.path); return { contents: own(name.endsWith(`.${lang}.js`) ? read(a.path) : t.script(read(a.path), name), base), loader: 'js' }; });
   } };
-  const r = await build({ entryPoints: entries, bundle: true, splitting: true, format: 'esm', minify: true, target: ['es2022', 'safari16'], charset: 'utf8', outdir: `${OUT}/assets/js`, entryNames: '[name]-[hash]', chunkNames: 'c-[hash]', metafile: true, legalComments: 'none', plugins: [plugin] });
+  /* the pictures with words in them that exist in this language: name.fr.webp, name.ar.webp */
+  const pics = readdirSync(`${IMAGES}/assets/img`).filter((f) => f.endsWith(`.${lang}.webp`)).map((f) => f.replace(`.${lang}.webp`, ''));
+  const r = await build({ entryPoints: entries, bundle: true, splitting: true, format: 'esm', minify: true, target: ['es2022', 'safari16'], charset: 'utf8', define: { TRANSLATED: JSON.stringify(pics) }, outdir: `${OUT}/assets/js`, entryNames: '[name]-[hash]', chunkNames: 'c-[hash]', metafile: true, legalComments: 'none', plugins: [plugin] });
   const js = {}, deps = {}, web = (f) => '/' + relative(OUT, f);
   for (const [f, o] of Object.entries(r.metafile.outputs)) if (o.entryPoint) { const n = o.entryPoint.split('/').pop().replace('.js', ''); js[n] = web(f); deps[n] = o.imports.filter((i) => i.kind === 'import-statement').map((i) => web(i.path)); }
   return { js, deps };
@@ -55,7 +57,7 @@ async function run() {
         scripts: pre.slice(use.length).map((s) => `<link rel="modulepreload" href="${s}">`).join('') + use.map((s) => `<script type="module" src="${js[s]}"></script>`).join(''), ld: ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : '' };
       html = html.replace(/\{\{(\w+)\}\}/g, (_, k) => { if (k === 'langs' || k === 'others') return _; if (!(k in v)) throw new Error(`${f}: unknown {{${k}}}`); return v[k]; });
       if (t) { html = own(t.page(html, slug), L.base); html = html.replace(/\/assets\/(img|share)\/([\w-]+)\.(webp|jpg)/g, (s, k, n, x) => (existsSync(`${IMAGES}/assets/${k}/${n}.${lang}.${x}`) ? `/assets/${k}/${n}.${lang}.${x}` : s)); }
-      html = html.replaceAll('{{langs}}', Object.entries(LANGS).map(([k, x]) => `<li><a href="${x.base}${path}" lang="${k}" hreflang="${k}" data-lang${k === lang ? ' aria-current="true"' : ''}>${x.name}</a></li>`).join(''))
+      html = html.replaceAll('{{langs}}', Object.entries(LANGS).map(([k, x]) => `<li><a href="${x.base}${path}" lang="${k}" hreflang="${k}" data-lang data-ask="${x.ask}" data-shut="${x.shut}"${k === lang ? ' aria-current="true"' : ''}>${x.name}</a></li>`).join(''))
         .replaceAll('{{others}}', d.robots ? '' : [...Object.keys(LANGS).map((k) => [k, k]), ['x-default', 'en']].map(([h, k]) => `<link rel="alternate" hreflang="${h}" href="${at(k)}">`).join('\n'));
       writeFileSync(`${dir}/${f}`, html); if (!d.robots) urls.push(v.url);
     }

@@ -23,3 +23,11 @@ h1{line-height:1.22;font-weight:600}h2{line-height:1.28;font-weight:600}h3{line-
 .hero{--fs:clamp(2.9rem,min(5.4vw,10vh),6.4rem)}.ac-hero{--fs:clamp(2.9rem,min(5.8vw,10.4vh),6.6rem)}
 .so h1{font-size:clamp(2.9rem,min(5.8vw,10.4vh),6.6rem)}.mo h1{font-size:clamp(2.6rem,min(4.7vw,7.8vh),5.4rem)}.pr h1{font-size:clamp(2.7rem,4.9vw,5.6rem)}
 @media (max-width:62rem){.hero h1,.ac-hero h1,.so h1,.mo h1,.pr h1{font-size:clamp(2.6rem,11.6vw,5rem)}}
+/* the stand-in pictures: --tw is the width of the words, --sr the part of the picture that is not shadow */
+@media (min-width:62.01rem){.hero .gl__still{--tw:max(25rem,6.67*var(--fs),min(30.4rem,14.2rem + 15.8vw));--sr:.7482;--dx:-12.52%;--ws:min(.958*(100% - 2*var(--g) - var(--pad) - var(--tw) - 2.7rem),1.11*clamp(44rem,100svh,66rem));--x:calc(100% - var(--g) - .75rem - var(--ws)/2)}
+.ac-hero .gl__still{--tw:max(31rem,4.77*var(--fs),min(34.1rem,16rem + 17.4vw));--dx:-.4%;--x:calc(var(--l) + var(--free)/2 - .45rem)}}
+.so .gl__still{--dx:-1.1%}.mo .gl__still{--dx:-12.8%}.pr .gl__still{--x:47.7%}
+@media (max-width:62rem){.hero .gl__still{--x:49.5%;--dx:-.8%}.ac-hero .gl__still{--x:49.2%;--dx:-.5%}.mo .gl__still{--x:60.1%}.so .gl__still{--x:50.4%}}
+/* the wordmark is still read from the left */
+.foot__mark{text-align:left;margin-left:-.045em;margin-right:0}
+@media (max-width:62rem){.ps__p:lang(ar) .ps__h{font-size:9.4cqw}}@media (max-width:34rem){.da__b small{font-size:.78rem}}

@@ -395,7 +395,7 @@ You do. The address is registered to you, and everything we design for you is yo
 أنت. العنوان مسجل باسمك، وكل ما نصممه لك ملكك.
 
 Can I change it myself later?
-Pourrai-je le modifier moi-même ?
+Est-ce que je pourrai le modifier ?
 هل يمكنني تعديله بنفسي لاحقًا؟
 
 Yes, if you want to. We show you how to update it. If you would rather not, send us a note and we make the change.
@@ -403,7 +403,7 @@ Oui, si vous le souhaitez. Nous vous montrons comment faire. Sinon, envoyez-nous
 نعم، إن أردت. نريك كيف تحدّثه. وإن كنت لا تفضل ذلك، أرسل لنا رسالة ونجري التعديل.
 
 What shall we build?
-Que construisons-nous ?
+Que vous faut-il ?
 ماذا نبني لك؟
 
 Choose one. Six short questions later, we have what we need to reply with real ideas.
@@ -469,3 +469,7 @@ yourname
 value="Yasmine Alaoui"
 value="Yasmine Alaoui"
 value="ياسمين العلوي"
+
+<span data-name>Yasmine Alaoui</span> Academy
+Académie <span data-name>Yasmine Alaoui</span>
+أكاديمية <span data-name>ياسمين العلوي</span>

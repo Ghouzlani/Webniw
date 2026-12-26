@@ -2,6 +2,8 @@ export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* the language of the page, and the way it is read: 1 to the right, -1 to the left */
+/* a picture with words in it has its own copy in each language (build.mjs lists them) */
+export const pic = (n) => `/assets/img/${n}${TRANSLATED.includes(n) ? `.${lang}` : ''}.webp`;
 export const lang = document.documentElement.lang || 'en', rtl = document.documentElement.dir === 'rtl', flow = rtl ? -1 : 1;
 /* wait for a font before drawing with it; Arabic letters come from Alexandria */
 export const face = (f) => Promise.all([document.fonts.load(f), rtl && document.fonts.load(f.replace(/"[^"]+"/, '"Alexandria"'), 'ع')]);

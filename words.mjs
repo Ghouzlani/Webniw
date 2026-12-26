@@ -4,7 +4,11 @@
    exact pieces of code instead of sentences. The build stops when a page has a sentence without a translation. */
 import { readFileSync, readdirSync } from 'fs';
 
-export const LANGS = { en: { name: 'English', dir: 'ltr', base: '', og: 'en_GB' }, fr: { name: 'Français', dir: 'ltr', base: '/fr', og: 'fr_FR' }, ar: { name: 'العربية', dir: 'rtl', base: '/ar', og: 'ar_MA' } };
+export const LANGS = {
+  en: { name: 'English', dir: 'ltr', base: '', og: 'en_GB', ask: 'Read in English', shut: 'Close' },
+  fr: { name: 'Français', dir: 'ltr', base: '/fr', og: 'fr_FR', ask: 'Lire en français', shut: 'Fermer' },
+  ar: { name: 'العربية', dir: 'rtl', base: '/ar', og: 'ar_MA', ask: 'اقرأ بالعربية', shut: 'إغلاق' }
+};
 const COL = { fr: 1, ar: 2 }, DIR = 'src/words';
 
 /* French wants a thin space before ; ? ! and a hard one before a colon. ⟦…⟧ keeps left-to-right text whole inside Arabic */

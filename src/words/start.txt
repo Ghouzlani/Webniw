@@ -53,7 +53,7 @@ To Webniw
 ## start start.js
 
 What shall we build?
-Que construisons-nous ?
+Que vous faut-il ?
 ماذا نبني لك؟
 
 Next
@@ -79,19 +79,19 @@ Si la réponse est « rien », ce n’est pas grave. Nous pouvons tout faire.
 إن كان الجواب لا شيء، فلا بأس. يمكننا إنجاز كل ذلك.
 
 Which languages should it speak?
-Quelles langues doit-il parler ?
-بأي لغات تريده؟
+Dans quelles langues ?
+بأي لغات؟
 
 When would you like it?
-Pour quand le voulez-vous ?
-متى تريده؟
+Pour quand ?
+ما الموعد المناسب لك؟
 
 Which date?
 Quelle date ?
 أي تاريخ؟
 
 Last one. Who are we writing back to?
-Dernière question. À qui répondons-nous ?
+Dernière question. À qui répondons-nous ?
 السؤال الأخير. لمن نرد؟
 
 Your name

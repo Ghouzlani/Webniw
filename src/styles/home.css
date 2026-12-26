@@ -1,5 +1,7 @@
 .hero{position:relative;height:100svh;min-height:44rem;max-height:66rem;background:linear-gradient(#eceef2 0,#dfe2e8 58%,#d4d8e0 74%,#dfe2e8 100%);overflow:hidden;isolation:isolate}
-.hero__gl{position:absolute!important;inset:0;z-index:0}.hero__gl canvas{touch-action:pan-y}.hero{--fs:clamp(3.4rem,min(6.9vw,12.6vh),8rem)}.hero .gl__still{--g:max(0px,(100% - 100rem)/2);--ws:min(100% - 2*var(--g) - var(--pad) - max(27.1rem,4.9*var(--fs)) - 1.2rem,1.11*clamp(44rem,100svh,66rem));--w:calc(var(--ws)/.8711);--x:calc(100% - var(--g) - .8rem - var(--ws)/2);--y:53%;--dx:6.4%}
+.hero__gl{position:absolute!important;inset:0;z-index:0}.hero__gl canvas{touch-action:pan-y}.hero{--fs:clamp(3.4rem,min(6.9vw,12.6vh),8rem)}.hero .gl__still{--g:max(0px,(100% - 100rem)/2);--tw:max(27.1rem,4.9*var(--fs));--sr:.8711;--ws:min(100% - 2*var(--g) - var(--pad) - var(--tw) - 1.2rem,1.11*clamp(44rem,100svh,66rem));--w:calc(var(--ws)/var(--sr));--x:calc(100% - var(--g) - .8rem - var(--ws)/2);--y:53%;--dx:6.4%}
+/* --tw is the width of the words and --sr the part of the picture that is not shadow: both differ from one language to the next */
+@media (min-width:62.01rem){[lang=fr] .hero .gl__still{--tw:max(31rem,5.7*var(--fs));--sr:.927;--dx:3.57%}[lang=fr] .hero .lead{margin-top:clamp(1.7rem,3.4vh,2.4rem)}}
 .hero__t{position:relative;z-index:2;pointer-events:none;padding-top:clamp(7.5rem,17vh,12rem)}.hero__t a{pointer-events:auto}
 .hero h1{max-width:7.2em;font-size:var(--fs)}
 .hero .lead{max-width:22em;margin:clamp(1.2rem,2.6vh,2rem) 0 clamp(1.6rem,3.4vh,2.6rem)}
@@ -11,7 +13,7 @@
 .name__top{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem 4rem;flex-wrap:wrap;margin-bottom:clamp(2rem,3.4vw,3.2rem)}
 .name__f{flex:1 1 24rem;max-width:38rem}.name__f label{display:block;font-weight:560;margin-bottom:.7rem}
 .name__f input{width:100%;min-height:clamp(4.2rem,6vw,5.4rem);padding:.4rem 2rem;border:0;border-radius:4rem;background:#fff;color:var(--ink);font:560 clamp(1.7rem,2.7vw,2.6rem)/1.1 var(--display);letter-spacing:-.03em}
-.name__k{margin-bottom:1.5rem;background:#7d0523;box-shadow:none}.name__k button:hover{background:#ffffff1f}
+.name__k{margin-bottom:1.5rem;background:#7d0523;box-shadow:none}.name__k button:not([aria-pressed=true]):hover{background:#ffffff1f}
 .name__v{position:relative;aspect-ratio:16/8.4;overflow:hidden;background:#eee}
 .name__n{color:#ffd9e1;margin-top:1.4rem}
 .ms{position:absolute;inset:0;container-type:size;overflow:hidden}.ms[hidden]{display:none}

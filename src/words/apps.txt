@@ -404,31 +404,31 @@ Cette semaine
 
 Mon
 Lun
-الاثنين
+اثنين
 
 Tue
 Mar
-الثلاثاء
+ثلاثاء
 
 Wed
 Mer
-الأربعاء
+أربعاء
 
 Thu
 Jeu
-الخميس
+خميس
 
 Fri
 Ven
-الجمعة
+جمعة
 
 Sat
 Sam
-السبت
+سبت
 
 Sun
 Dim
-الأحد
+أحد
 
 MAD
 MAD

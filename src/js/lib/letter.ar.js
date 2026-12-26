@@ -34,13 +34,13 @@ const TWO = {
   'More clients': 'أهم شيء بالنسبة لي هو عملاء أكثر.', 'Teaching online': 'أهم شيء بالنسبة لي هو التدريس عن بعد.', 'Selling online': 'أهم شيء بالنسبة لي هو البيع على الإنترنت.', 'Looking more professional': 'أهم شيء بالنسبة لي هو صورة أكثر مهنية.', 'Less time on admin': 'أهم شيء بالنسبة لي هو وقت أقل في الأعمال الإدارية.'
 };
 const two = (A) => (A.teach === 'Something else' ? (A.kind === 'store' ? 'سأخبركم بما أبيعه أدناه.' : 'سأحدثكم عن عملي أدناه.') : TWO[A.teach]);
-const three = (A) => { const n = A.need; if (A.kind === 'landing') return `الغرض منها: ${all(n)}.`; if (A.kind === 'app') return `سيستعمله ${list(n.map((x) => (x === 'Only me' ? 'أنا' : say(x))))}.`; if (A.kind === 'unsure') return n.includes('Not much yet') ? 'ليس لدي الكثير لأعرضه بعد.' : `لدي ما أعرضه: ${all(n)}.`; return `أريد فيه: ${all(n)}.`.replace('فيه', ['academy', 'model'].includes(A.kind) ? 'فيها' : 'فيه'); };
-const when = (A) => ({ 'As soon as possible': 'أريده في أقرب وقت ممكن.', 'In a month or two': 'أريده خلال شهر أو شهرين.', 'For a date': A.date ? `أحتاجه بحلول ${new Date(A.date + 'T12:00').toLocaleDateString('ar-MA', { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'أحتاجه في موعد محدد.', 'I’m only exploring': 'لست في عجلة، أستكشف فقط.' }[A.when]);
+const three = (A) => { const n = A.need; if (A.kind === 'landing') return `الغرض منها: ${all(n)}.`; if (A.kind === 'app') { const rest = n.filter((x) => x !== 'Only me').map(say); return n.length === rest.length ? `سيستعمله ${list(rest)}.` : rest.length ? `سأستعمله أنا و${list(rest)}.` : 'سأستعمله وحدي.'; } if (A.kind === 'unsure') return n.includes('Not much yet') ? 'ليس لدي الكثير لأعرضه بعد.' : `لدي ما أعرضه: ${all(n)}.`; return `أريد فيه: ${all(n)}.`.replace('فيه', ['academy', 'model'].includes(A.kind) ? 'فيها' : 'فيه'); };
+const when = (A) => ({ 'As soon as possible': 'الموعد: في أقرب وقت ممكن.', 'In a month or two': 'الموعد: خلال شهر أو شهرين.', 'For a date': A.date ? `الموعد: ${new Date(A.date + 'T12:00').toLocaleDateString('ar-MA', { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'الموعد: تاريخ محدد.', 'I’m only exploring': 'لست في عجلة، أستكشف فقط.' }[A.when]);
 export function letter(A, u = (s) => s, gap = () => '') {
   const L = [], put = (ok, s, w) => L.push(ok ? s() : gap(w));
   L.push(A.kind === 'unsure' ? `مرحبًا، أريد موقعًا، و${u('لست متأكدًا بعد')} من نوعه.` : `مرحبًا، أريد إنشاء ${A.kind ? u(say(KIND[A.kind][0])) : gap(9)}.`);
   if (A.kind) { put(A.teach, () => u(two(A)), 12); put(A.need.length, () => u(three(A)), 14); }
-  put(A.have.length, () => (A.have.includes('Nothing yet') ? u('سأبدأ من الصفر.') : `لدي منذ الآن: ${u(all(A.have))}.`), 10);
+  put(A.have.length, () => (A.have.includes('Nothing yet') ? u('سأبدأ من الصفر.') : `لدي بالفعل: ${u(all(A.have))}.`), 10);
   put(A.lang.length, () => `لغات الموقع: ${u(all(A.lang))}.`, 8); put(A.when, () => u(when(A)), 9);
   return { text: L.filter(Boolean).join(' '), more: [A.note.trim() && u(A.note.trim()), A.link.trim() && `هذا رابط: ${u(A.link.trim())}`].filter(Boolean), sig: [A.name.trim() ? u(A.name.trim()) : gap(8), A.email.trim() ? u(A.email.trim()) : gap(10)].filter(Boolean) };
 }

@@ -20,7 +20,7 @@ const box = $('#hero-gl');
   const arrange = (wide) => { const [px, fx, bx, bz] = wide ? [-.34, .66, 1.27, .5] : [-.22, .60, 1.0, .72]; pile.position.x = s0.position.x = px; fig.root.position.x = s1.position.x = fx; bag.root.position.set(bx, 0, bz); s2.position.set(bx, .002, bz); wide ? spot.set(1.38, 1.64, .1) : spot.set(.86, 2.3, -.1); };
   st.onFit((w, h) => {
     const wide = matchMedia('(min-width:62.01rem)').matches, a = w / h; let d; arrange(wide);
-    if (wide) { const side = Math.max(0, (w - 1600) / 2), edge = rtl ? side : w - side; d = Math.max(6.7, (RIGHT - LEFT) * w / (2 * TAN * a * (Math.abs(edge - words()) - 30))); st.camera.position.set(0, 1.3, d); st.camera.lookAt(0, 1.02, 0); set.position.x = TAN * d * a * (2 * edge / w - 1) - (rtl ? LEFT : RIGHT); }
+    if (wide) { const side = Math.max(0, (w - 1600) / 2), edge = rtl ? side + 24 : w - side; d = Math.max(6.7, (RIGHT - LEFT) * w / (2 * TAN * a * (Math.abs(edge - words()) - 30))); st.camera.position.set(0, 1.3, d); st.camera.lookAt(0, 1.02, 0); set.position.x = TAN * d * a * (2 * edge / w - 1) - (rtl ? LEFT : RIGHT); }
     else { d = Math.max(2.8 / a, 2.95) / (2 * TAN); st.camera.position.set(0, 1.55, d); st.camera.lookAt(0, 1.3, 0); set.position.x = -.13; }
   });
   document.fonts.ready.then(() => st.size());
