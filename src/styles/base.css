@@ -114,6 +114,9 @@ p{text-wrap:pretty}
 .foot__legal{font-size:.9375rem;color:#ffd4dd}
 @media (max-width:52rem){.foot__cols{grid-template-columns:1fr}}
 
+/* privacy */
+.law__s{padding-top:clamp(8rem,17vh,12rem)}.law__s h1{max-width:11em;font-size:clamp(2.8rem,6vw,6rem)}.law__s .lead{max-width:36em;margin-top:1.6rem}.law__s dl{margin-top:clamp(2.5rem,5vw,4.5rem);max-width:68rem}.law__s dl>div{display:grid;grid-template-columns:minmax(0,19rem) 1fr;gap:.4rem 2.5rem;padding-block:1.5rem;border-top:1px solid var(--line)}.law__s dt{font:560 1.45rem/1.2 var(--display);letter-spacing:-.02em}.law__s dd{max-width:56ch;color:var(--soft)}@media (max-width:52rem){.law__s dl>div{grid-template-columns:minmax(0,1fr)}}
+
 /* arrivals: a wipe on large pictures only, never on text blocks */
 .js [data-wipe]{clip-path:inset(0 0 100% 0 round 1.5rem);transition:clip-path 1.1s cubic-bezier(.65,0,.15,1)}.js [data-wipe].is-in{clip-path:inset(-20% -20% -30% -20% round 1.5rem)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}.js [data-wipe]{clip-path:none}@view-transition{navigation:none}}
