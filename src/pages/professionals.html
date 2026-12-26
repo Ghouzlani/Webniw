@@ -1,0 +1,39 @@
+<!--{"title":"Portfolio websites for professionals and academics. Webniw","description":"A personal website for doctors, lawyers, architects and researchers, with certificates people can open and download, papers with one-tap citations, and pages in French, English and Arabic.","og":"When someone looks you up, this is what they find","body":"on-tone pro","theme":"#16307a","scripts":["professionals"],"ld":{"@context":"https://schema.org","@type":"Service","name":"Professional and academic portfolio websites","serviceType":"Portfolio website design","url":"https://webniw.com/professionals","provider":{"@type":"Organization","name":"Webniw","url":"https://webniw.com/"}}}-->
+<section class="stage pr" aria-labelledby="h">
+  <div class="wrap pr__in">
+    <div class="pr__t"><h1 id="h">When someone looks you up, this is what they find.</h1><div><p class="lead">A site with your experience, your certificates and your languages, so people can check your work and then call you.</p><div class="row"><a class="btn btn--white" href="/start?for=professional">Start my portfolio</a><a class="btn btn--ink" href="#certificates">Open a certificate</a></div></div></div>
+    <div class="pr__c"><div class="seg seg--on" id="job" role="group" aria-label="Profession"><button type="button" aria-pressed="true" data-k="doctor">Doctor</button><button type="button" aria-pressed="false" data-k="lawyer">Lawyer</button><button type="button" aria-pressed="false" data-k="architect">Architect</button><button type="button" aria-pressed="false" data-k="researcher">Researcher</button></div><div class="seg seg--on" id="lang" role="group" aria-label="Language of the sample site"><button type="button" aria-pressed="false" data-k="fr" lang="fr">Français</button><button type="button" aria-pressed="true" data-k="en">English</button><button type="button" aria-pressed="false" data-k="ar" lang="ar">العربية</button></div></div>
+    <div class="pr__s"><div class="win" id="site"><div class="win__bar"><span class="win__url" data-u></span></div><div class="ps" id="ps" aria-live="polite"></div></div><div class="pr__gl gl" id="dip"><canvas tabindex="0" role="img" aria-label="A certificate in 3D. Drag to turn it."></canvas></div></div>
+  </div>
+</section>
+
+<section class="sec ct" id="certificates" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div class="head"><h2 id="ct-h">Certificates that people can open.</h2><p class="lead">Each one opens full size, says who issued it and downloads as a PDF. Try any of these four.</p></div>
+    <ul class="ct__g" id="ct-g"></ul>
+  </div>
+  <dialog class="dlg" id="dlg" aria-labelledby="dlg-h"><div class="dlg__in"><canvas width="1600" height="1152"></canvas><div class="dlg__t"><h3 id="dlg-h"></h3><dl><div><dt>Issued by</dt><dd data-by></dd></div><div><dt>Date</dt><dd data-on></dd></div><div><dt>Number</dt><dd data-no></dd></div></dl><button class="btn btn--tone" type="button" data-dl>Download the PDF</button><button class="btn btn--white" type="button" data-x>Close</button><p class="fine">A sample. The people and institutes are fictional.</p></div></div></dialog>
+</section>
+
+<section class="sec pa" aria-labelledby="pa-h">
+  <div class="wrap pa__g">
+    <div><h2 id="pa-h">Papers, with the citation ready.</h2><p class="lead">For researchers and lecturers: publications, talks and teaching, kept in order. A reader copies the citation in one tap.</p><div class="seg" id="pa-k" role="group" aria-label="Citation style"><button type="button" aria-pressed="true" data-k="apa">APA</button><button type="button" aria-pressed="false" data-k="mla">MLA</button><button type="button" aria-pressed="false" data-k="bib">BibTeX</button></div></div>
+    <ul class="pa__l" id="pa-l"></ul>
+  </div>
+</section>
+
+<section class="stage au" aria-labelledby="au-h">
+  <div class="wrap au__g">
+    <div><h2 id="au-h">One career, three readers.</h2><p class="lead">A recruiter, a client and a university look for different things. Your site can greet each of them with the right part first.</p><div class="seg seg--on" id="au-k" role="group" aria-label="Who is reading"><button type="button" aria-pressed="true" data-k="0">A recruiter</button><button type="button" aria-pressed="false" data-k="1">A client</button><button type="button" aria-pressed="false" data-k="2">A university</button></div></div>
+    <ol class="au__l" id="au-l">
+      <li data-o="0,3,3"><b>Head of cardiology</b><span>Atlas Clinic, since 2021</span></li>
+      <li data-o="1,5,5"><b>Team of fourteen</b><span>Hired and trained nine of them</span></li>
+      <li data-o="5,0,4"><b>Book a consultation</b><span>Next free time: Tuesday, 10:30</span></li>
+      <li data-o="4,1,6"><b>What patients say</b><span>Twenty-six letters, shared with permission</span></li>
+      <li data-o="3,4,0"><b>Eleven publications</b><span>Four as first author</span></li>
+      <li data-o="2,2,2"><b>Certificates</b><span>Four, all open to check</span></li>
+      <li data-o="6,6,1"><b>Teaching</b><span>Second-year anatomy, two groups</span></li>
+    </ol>
+  </div>
+</section>
+{{>ask title=Let’s put your name to work.|text=Six short questions, and you can answer most of them with one tap.}}

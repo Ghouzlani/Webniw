@@ -1,0 +1,14 @@
+export const $ = (s, r = document) => r.querySelector(s);
+export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+export const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+export const on = (el, ev, fn, o) => (el && el.addEventListener(ev, fn, o), el);
+export const seen = (el, fn, o = { threshold: .25 }) => { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); fn(); } }, o); io.observe(el); };
+export const press = (group, b) => $$('button', group).forEach((o) => o.setAttribute(o.hasAttribute('aria-selected') ? 'aria-selected' : 'aria-pressed', o === b));
+export const fill = (r) => r.style.setProperty('--v', ((r.value - r.min) / (r.max - r.min)) * 100 + '%');
+export const html = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+export const wait = (ms) => new Promise((r) => setTimeout(r, still ? 0 : ms));
+/* small FLIP helper: measure, change, glide */
+export function flip(els, change, { duration = 650, easing = 'cubic-bezier(.2,.8,.2,1)', stagger = 0 } = {}) {
+  const a = els.map((e) => e.getBoundingClientRect()); change(); if (still) return;
+  els.forEach((e, i) => { const b = e.getBoundingClientRect(); if (!a[i].width || !b.width) return; e.animate([{ transformOrigin: '0 0', transform: `translate(${a[i].left - b.left}px,${a[i].top - b.top}px) scale(${a[i].width / b.width},${a[i].height / b.height})` }, { transformOrigin: '0 0', transform: 'none' }], { duration, easing, delay: i * stagger, fill: 'backwards' }); });
+}
