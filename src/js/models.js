@@ -35,10 +35,10 @@ build(); sync();
   await api.swap(); let wide = true, base = 1;
   st.onFit((w, h) => { wide = innerWidth > 992; const need = wide ? 2.42 : 2.2, d = Math.max(need / (2 * Math.tan(11 * Math.PI / 180)), wide ? 0 : 1.5 / (2 * Math.tan(11 * Math.PI / 180) * (w / h))); base = d; st.camera.position.set(0, wide ? 1.08 : 1.0, d); st.camera.lookAt(0, wide ? 1.03 : .97, 0); st.camera.setViewOffset(w, h, wide ? -w * .20 : w * .10, 0, w, h); });
   const v = new T.Vector3(), scr = (p) => { v.copy(p); holder.localToWorld(v); v.project(st.camera); return [(v.x * .5 + .5) * st.w, (-v.y * .5 + .5) * st.h]; }, w3 = (x, y, z) => { v.set(x, y, z).project(st.camera); return [(v.x * .5 + .5) * st.w, (-v.y * .5 + .5) * st.h]; };
-  const tags = Object.fromEntries($$('.mo__tag', box).map((t) => [t.dataset.t, t])), p = new T.Vector3(); let t0 = null;
+  const tags = Object.fromEntries($$('.mo__tag', box).map((t) => [t.dataset.t, t])), p = new T.Vector3(); let t0 = null, calm = still;
   const put = (k, x, y, ax = 0) => { const t = tags[k]; t.style.transform = `translate(${(x - t.offsetWidth * ax).toFixed(1)}px,${(y - t.offsetHeight / 2).toFixed(1)}px)`; t.classList.toggle('is-on', active === k); };
   st.onTick((dt, t) => {
-    if (t0 === null) t0 = t; const i = still ? 1 : 1 - Math.pow(1 - X.clamp((t - t0 - .1) / 1.8, 0, 1), 4); holder.rotation.y = spin.update(dt) + (1 - i) * -3; holder.updateMatrixWorld(); st.camera.updateMatrixWorld();
+    if (t0 === null) { t0 = t; calm ||= X.waited(box); } const i = calm ? 1 : 1 - Math.pow(1 - X.clamp((t - t0 - .1) / 1.8, 0, 1), 4); holder.rotation.y = spin.update(dt) + (1 - i) * -3; holder.updateMatrixWorld(); st.camera.updateMatrixWorld();
     const k = S[sex].height / START[sex].height, crown = w3(0, fig.crown() + .022, 0), foot = w3(0, 0, 0), mid = foot[0], pxm = (foot[1] - crown[1]) / (fig.crown() + .022), L = [], off = wide ? 1 : .86;
     const line = (a, b, c, d, on) => L.push(`<path d="M${a.toFixed(1)} ${b.toFixed(1)}L${c.toFixed(1)} ${d.toFixed(1)}" class="${on ? 'on' : ''}"/>`);
     const hx = mid - pxm * .50 * off; line(hx, crown[1], hx, foot[1], active === 'height'); line(hx - 9, crown[1], hx + 9, crown[1], active === 'height'); line(hx - 9, foot[1], hx + 9, foot[1], active === 'height'); put('height', Math.max(hx, tags.height.offsetWidth / 2 + 8), crown[1] + (foot[1] - crown[1]) * .56, .5);

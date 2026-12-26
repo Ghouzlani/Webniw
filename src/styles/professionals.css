@@ -19,3 +19,4 @@
 
 .au{--tone:var(--emerald);padding-block:var(--gap)}.au__g{display:grid;grid-template-columns:1fr 1fr;gap:3rem var(--pad);align-items:center}.au .lead{margin:1.5rem 0 2rem;color:#dcefe9}.au__l{display:grid;gap:.5rem}.au__l li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.6rem;border-radius:1.5rem;background:#ffffff1c;transition:background-color .5s,color .5s}.au__l b{font-weight:620}.au__l span{text-align:right}.au__l .is-top{background:#fff;color:var(--ink);padding-block:1.35rem}.au__l .is-top b{font:560 1.6rem/1.05 var(--display);letter-spacing:-.025em}
 @media (max-width:62rem){.au__g{grid-template-columns:minmax(0,1fr)}}@media (max-width:34rem){.au__l li{flex-direction:column;align-items:flex-start;gap:.2rem}.au__l span{text-align:left}}
+.pr .gl__still{--x:52.3%;--y:48.2%;--w:77.2%}

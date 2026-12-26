@@ -34,7 +34,7 @@ on($('#lang'), 'click', (e) => { const b = e.target.closest('button'); if (b && 
 /* ---------- the certificate in front of it ---------- */
 const COURSE = { doctor: 'Advanced Echocardiography', lawyer: 'International Arbitration', architect: 'Restoration of Historic Buildings', researcher: 'Field Hydrology, Distinction' };
 (async () => {
-  const S = await import('./three/studio.js'), box = $('#dip'); if (!S.hasGL()) return; const { createDiploma } = await import('./three/diploma.js'), cv = $('canvas', box);
+  const S = await import('./three/studio.js'), box = $('#dip'); if (!S.hasGL()) { dip = () => { $('.gl__still', box).hidden = job !== 'doctor'; }; return; } const { createDiploma } = await import('./three/diploma.js'), cv = $('canvas', box);
   const st = new S.Studio(cv, { fov: 26, tone: '#c4c8d2', light: 1.5, front: 1.1 }), txt = () => ({ name: P[job].n.en, course: COURSE[job], left: 'Institute of Practice', right: '14 June 2025' }), d = createDiploma({ width: 1, text: txt() }); st.turntable.add(d.root); st.key(-3, 4, 5, 1.4); const spin = S.turnable(cv, { start: -.38, drift: 0, tilt: .4 }); let extra = 0;
   dip = () => { extra = still ? 0 : Math.PI * 2; d.draw(txt()); }; st.onFit((w, h) => { st.camera.position.set(0, -.02, Math.max(2.35, 2.2 / Math.min(1, w / h))); st.camera.lookAt(0, -.02, 0); });
   st.onTick((dt, t) => { spin.update(dt); extra = S.damp(extra, 0, 3.4, dt); st.turntable.rotation.set(-.10 + spin.tilt, spin.angle + extra + (still ? 0 : Math.sin(t * .6) * .10), .05); st.turntable.position.y = still ? 0 : Math.sin(t * .9) * .015; if (!box.classList.contains('is-live')) { box.classList.add('is-live'); window.READY = 1; } });

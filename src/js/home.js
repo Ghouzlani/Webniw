@@ -4,7 +4,7 @@ import { drawCertificate } from './lib/certificate.js';
 /* ---------- the still life ---------- */
 const box = $('#hero-gl');
 (async () => {
-  const S = await import('./three/studio.js'); if (!S.hasGL()) { box.insertAdjacentHTML('afterbegin', '<img class="gl__still" src="/assets/img/hero.webp" alt="" width="1600" height="1100">'); return; }
+  const S = await import('./three/studio.js'); if (!S.hasGL()) return;
   const [{ createBooks }, { createFigure, SKIN }, { createBag }, { createDiploma }, T] = await Promise.all([import('./three/books.js'), import('./three/figure.js'), import('./three/bag.js'), import('./three/diploma.js'), import('three')]);
   const [fig, bag] = await Promise.all([createFigure('female', { skin: SKIN.bronze, suit: '#8f0a2b' }), createBag({ color: 'saffron' })]);
   const cv = $('canvas', box), st = new S.Studio(cv, { fov: 24, tone: '#b9bdc6', light: 1.55, front: 1, shadow: true }), set = new T.Group(); st.scene.add(set);
@@ -29,9 +29,9 @@ const box = $('#hero-gl');
   st.onFit(() => base.copy(st.camera.position));
   const tags = $$('[data-at]', box), v = new T.Vector3(), at = { academy: () => v.set(pile.position.x - .6, 1.8, -.4), model: () => v.set(fig.root.position.x - (spot.y > 2 ? .1 : 0), .52, .4), professional: () => v.set(spot.x, spot.y - .36, spot.z), store: () => v.set(bag.root.position.x, .93, .5) };
   tags.forEach((t) => { const k = t.dataset.at; ['pointerenter', 'focus'].forEach((e) => on(t, e, () => { want[k] = 1; })); ['pointerleave', 'blur'].forEach((e) => on(t, e, () => { want[k] = 0; })); });
-  let t0 = null, live = false; const ease = (x) => 1 - Math.pow(1 - S.clamp(x, 0, 1), 4);
+  let t0 = null, live = false, calm = still; const ease = (x) => 1 - Math.pow(1 - S.clamp(x, 0, 1), 4);
   st.onTick((dt, t) => {
-    if (t0 === null) t0 = t; const p = still ? 9 : t - t0; for (const k in hov) hov[k] = S.damp(hov[k], want[k], 6, dt);
+    if (t0 === null) { t0 = t; calm ||= S.waited(box); } const p = calm ? 9 : t - t0; for (const k in hov) hov[k] = S.damp(hov[k], want[k], 6, dt);
     cx = S.damp(cx, mx, 3, dt); cy = S.damp(cy, my, 3, dt); st.camera.position.set(base.x + cx * .55, base.y - cy * .22, base.z); st.camera.lookAt(0, base.y - (base.y > 1.4 ? .25 : .28), 0);
     const a = ease(p / 1.9), b = ease((p - .35) / 1.5), c = ease((p - .6) / 1.4), d = ease((p - .8) / 1.3);
     bk.root.rotation.y = -.34 + (1 - a) * -2 + cx * .22 + hov.academy * .2; bk.update(dt, { spread: (1 - a) * 1.6 + hov.academy * .32, angle: bk.root.rotation.y, still, t }); s0.material.opacity = .5 * a;
@@ -40,7 +40,7 @@ const box = $('#hero-gl');
     bag.root.rotation.y = -.45 + hov.store * 1.5 + (1 - d) * 2.4; bag.root.scale.setScalar(2.5 * (.001 + .999 * d)); s1.material.opacity = .5 * b; s2.material.opacity = .55 * d;
     st.camera.updateMatrixWorld(); set.updateMatrixWorld();
     tags.forEach((el) => { at[el.dataset.at]().add(set.position).project(st.camera); const x = S.clamp((v.x * .5 + .5) * st.w - el.offsetWidth / 2, 10, st.w - el.offsetWidth - 10), y = (-v.y * .5 + .5) * st.h - el.offsetHeight / 2; el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; });
-    if (!live) { live = true; requestAnimationFrame(() => { cv.style.transition = 'none'; box.classList.add('is-live'); window.READY = 1; }); }
+    if (!live) { live = true; requestAnimationFrame(() => { if (!calm) cv.style.transition = 'none'; box.classList.add('is-live'); window.READY = 1; }); }
   });
 })();
 

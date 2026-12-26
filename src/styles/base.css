@@ -47,7 +47,7 @@ p{text-wrap:pretty}
 .btn svg{width:1.2rem;height:1.2rem;flex:none}
 
 /* segmented choice */
-.seg{display:inline-flex;gap:.3rem;padding:.35rem;border-radius:3rem;background:#fff;box-shadow:0 .7rem 1.8rem -1rem #2b081466;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.seg{display:inline-flex;gap:.3rem;padding:.35rem;border-radius:3rem;background:#fff;box-shadow:0 .7rem 1.8rem -1rem #2b081466;max-width:100%;overflow-x:auto;scrollbar-width:none}@media (max-width:34rem){.seg:has(>:nth-child(3)){display:flex;flex-wrap:wrap;border-radius:1.9rem}.seg:has(>:nth-child(3))>button{flex:1 0 auto;padding-inline:.9rem}.seg:has(>:nth-child(4):last-child){display:grid;grid-template-columns:1fr 1fr}}
 .seg button{min-height:2.75rem;padding:.3rem 1.25rem;border-radius:2rem;font-weight:580;font-size:1rem;white-space:nowrap;transition:background-color .25s,color .25s}
 .seg button:hover{background:#2b08140f}.seg [aria-pressed=true],.seg [aria-selected=true]{background:var(--tone);color:var(--on)}
 .seg--on{background:#ffffff24;box-shadow:none}.seg--on button:hover{background:#ffffff1f}.seg--on [aria-pressed=true],.seg--on [aria-selected=true]{background:#fff;color:var(--ink)}
@@ -83,7 +83,7 @@ p{text-wrap:pretty}
 /* a stage in the page's colour */
 .stage{position:relative;background:var(--tone);color:var(--on);--focus:#fff;isolation:isolate}
 .stage canvas{width:100%;height:100%;outline-offset:-6px;cursor:grab}.stage canvas.is-held{cursor:grabbing}
-.gl{position:relative}.gl canvas{position:absolute;inset:0;opacity:0;transition:opacity .8s}.gl.is-live canvas{opacity:1}.gl .gl__still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.gl.is-live .gl__still{display:none}
+.gl{position:relative}.gl canvas{position:absolute;inset:0;opacity:0;transition:opacity .4s}.gl.is-live canvas{opacity:1}/* the picture that stands in until the 3D is ready, or for good without WebGL: a capture of that same scene, so shoot it again if the scene changes */.gl .gl__still{position:absolute;left:var(--x,50%);top:var(--y,50%);width:var(--w,auto);height:var(--h,auto);max-width:none;transform:translate(calc(-50% + var(--dx,0%)),calc(-50% + var(--dy,0%)));animation:still-in .6s .7s both;pointer-events:none}.gl.is-live .gl__still{opacity:0;visibility:hidden;animation:none;transition:opacity .4s,visibility 0s .4s}@keyframes still-in{from{opacity:0}}
 
 /* a browser window */
 .win{border-radius:clamp(.8rem,1.4vw,1.35rem);background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 0 0 1px #2b081412,0 3.5rem 6rem -2.5rem #2b081470,0 1.2rem 2.2rem -1.4rem #2b081455}
@@ -102,14 +102,13 @@ p{text-wrap:pretty}
 /* the closing question */
 .ask{background:#fff;padding-block:clamp(5rem,9vw,9rem);border-radius:clamp(2rem,4vw,4rem) clamp(2rem,4vw,4rem) 0 0}
 .ask h2{max-width:14em}.ask .lead{color:var(--soft);margin-top:1.4rem}
-.ask__opts{display:flex;flex-wrap:wrap;gap:1rem;margin-top:clamp(2rem,4vw,3.5rem)}
+.ask--one .row{margin-top:clamp(2rem,3.4vw,3rem)}.ask--one a:not(.btn){font-weight:600;text-underline-offset:.25em;min-height:3rem;display:inline-flex;align-items:center}.ask__opts{display:flex;flex-wrap:wrap;gap:1rem;margin-top:clamp(2rem,4vw,3.5rem)}
 .opt{display:inline-flex;align-items:center;min-height:clamp(4rem,5.4vw,5.4rem);padding:.6rem clamp(1.6rem,2.8vw,2.8rem);border-radius:5rem;background:var(--c);color:var(--ot,#fff);font:560 clamp(1.45rem,2.3vw,2.3rem)/1.05 var(--display);letter-spacing:-.025em;text-decoration:none;transition:transform .35s var(--spring),background-color .2s}
 .opt:hover{transform:translateY(-.3rem) rotate(-.8deg)}.opt:active{transform:scale(.97)}.opt--plain{background:var(--silver);color:var(--ink)}
 
 /* footer */
 .foot{background:var(--ruby);color:#fff;padding-block:clamp(4rem,8vw,8rem) 2rem;overflow:hidden;--focus:#fff}
-.foot__top{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap}.foot__say{font:560 clamp(2rem,4vw,4rem)/1.02 var(--display);letter-spacing:-.035em}
-.foot__cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem;margin-top:clamp(3rem,6vw,6rem);padding-top:2rem;border-top:1px solid #ffffff3d}
+.foot__cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem}
 .foot__cols ul{columns:2;max-width:26rem}.foot__cols li a,.foot__cols div>a{display:inline-block;padding:.35rem 0;font-weight:560;text-decoration:none}.foot__cols a:hover{text-decoration:underline;text-underline-offset:.25em}.foot__cols p{max-width:34ch;color:#ffe3e9}
 .foot__mark{font:620 clamp(6rem,31.5vw,33rem)/.78 var(--display);letter-spacing:-.06em;margin:clamp(2rem,4vw,4rem) 0 clamp(1.5rem,3vw,3rem) -.045em;white-space:nowrap;user-select:none}
 .foot__legal{font-size:.9375rem;color:#ffd4dd}

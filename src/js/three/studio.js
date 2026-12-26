@@ -15,6 +15,9 @@ export function hasGL() {
   try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2')); } catch { return false; }
 }
 
+/* true when the stand-in picture is already on screen: the 3D then takes its place quietly, without its entrance */
+export function waited(box) { const i = box.querySelector('.gl__still'); return !!i && i.complete && i.naturalWidth > 0 && +getComputedStyle(i).opacity > .1; }
+
 /* softboxes on a dark cyclorama: this is what gives metal and leather something to reflect */
 function softboxes(tone, level, front) {
   const s = new Scene();

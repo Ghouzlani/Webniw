@@ -11,7 +11,7 @@ const PARTS = {
 };
 const box = $('#stack'), apart = $('#apart'), parts = $('#parts'), say = $('#part-say'), HINT = say.textContent;
 (async () => {
-  const S = await import('./three/studio.js'); if (!S.hasGL()) { box.insertAdjacentHTML('beforeend', '<img class="gl__still" src="/assets/img/books.webp" alt="" width="1100" height="1092">'); return; }
+  const S = await import('./three/studio.js'); if (!S.hasGL()) return;
   const [{ createBooks }, T] = await Promise.all([import('./three/books.js'), import('three')]), cv = $('canvas', box);
   const st = new S.Studio(cv, { fov: 26, tone: '#8fa8a2', light: 1.2, front: 1, shadow: true }), bk = createBooks(), g = new T.Group(), hold = new T.Object3D(); g.add(bk.root); bk.root.position.y = -bk.height / 2; st.scene.add(g, hold); st.key(-16, 34, 30, 1.7, 30);
   const pool = S.shade(46, 38, .62, '#01110d'); pool.position.y = -bk.height / 2 - .1; g.add(pool);
@@ -26,8 +26,8 @@ const box = $('#stack'), apart = $('#apart'), parts = $('#parts'), say = $('#par
   on(apart, 'input', () => { goal = apart.value / 100; if (goal > .02 && pick) choose(null); });
   const choose = (k) => { pick = k; $$('button', parts).forEach((o) => o.setAttribute('aria-pressed', o.dataset.p === k)); say.textContent = k ? PARTS[k] : HINT; if (k && goal) { goal = 0; apart.value = 0; fill(apart); } };
   on(parts, 'click', (ev) => { const b = ev.target.closest('button'); if (b) choose(b.getAttribute('aria-pressed') === 'true' ? null : b.dataset.p); });
-  let t0 = null; st.onTick((dt, t) => {
-    if (t0 === null) t0 = t; const i = still ? 1 : 1 - Math.pow(1 - S.clamp((t - t0) / 1.9, 0, 1), 4); e = still ? goal : S.damp(e, goal, 4.5, dt); near = still ? +!!pick : S.damp(near, pick ? 1 : 0, 3.4, dt); spin.update(dt);
+  let t0 = null, calm = still; st.onTick((dt, t) => {
+    if (t0 === null) { t0 = t; calm ||= S.waited(box); } const i = calm ? 1 : 1 - Math.pow(1 - S.clamp((t - t0) / 1.9, 0, 1), 4); e = still ? goal : S.damp(e, goal, 4.5, dt); near = still ? +!!pick : S.damp(near, pick ? 1 : 0, 3.4, dt); spin.update(dt);
     const yaw = spin.angle + (still ? 0 : Math.sin(t * .3) * .07) + (1 - i) * -2.2, tip = .34 + spin.tilt - e * .1, far = S.lerp(d * (1 + e * .62), page + 24, near) + (1 - i) * 24; g.rotation.y = yaw; g.position.y = near * 5.5;
     const up = e * 7.6 * (1 - near); st.camera.position.set(0, Math.sin(tip) * far + up, Math.cos(tip) * far); st.camera.lookAt(0, up, 0); st.camera.updateMatrixWorld();
     hold.position.set(0, wide ? -1.2 : -2.4, -page).applyMatrix4(st.camera.matrixWorld); hold.quaternion.copy(st.camera.quaternion); hold.rotateY(still ? 0 : Math.sin(t * .5) * .03); pool.material.opacity = .62 * i * (1 - e * .55);
