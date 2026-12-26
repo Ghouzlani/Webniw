@@ -1,6 +1,6 @@
 # Webniw
 
-The website of Webniw: online academies, portfolios for models and professionals, stores, landing pages and apps.
+The website of Webniw: online academies, portfolios for models and professionals, stores, landing pages and apps. In English, French (`/fr`) and Arabic (`/ar`).
 
 ## Put it online with Cloudflare
 
@@ -27,6 +27,7 @@ Commit `public/` together with your change.
 | `src/pages` | One file per page: the text and structure |
 | `src/partials` | Header, footer and the closing question, shared by every page |
 | `src/styles` | `base.css` holds the colours, type and buttons. The others belong to one page each |
+| `src/words` | The French and Arabic wording |
 | `src/js` | One script per page. `site.js` runs everywhere |
 | `src/js/lib/brief.js` | The quiz: its questions, answers and the letter they write |
 | `worker` | The endpoint that emails the letter |
@@ -34,6 +35,23 @@ Commit `public/` together with your change.
 | `tools` | Python and Blender scripts that made the figure, the bag and the photographs |
 
 The contact address is set at the top of `build.mjs`, `src/js/start.js` and `worker/index.js`.
+
+## French and Arabic
+
+The English in `src/` is the original. When the site is built, every sentence is looked up in `src/words/*.txt`, which hold three lines for each one: English, French, Arabic.
+
+```
+Let customers pick it up.
+Laissez vos clients le prendre en main.
+دع زبائنك يمسكونه بأيديهم.
+```
+
+- To change a translation, edit its line and run `npm run build`.
+- After changing an English sentence, change its first line here too and translate it again. The build stops and names any sentence without a translation, or any translation nobody uses. `node build.mjs --draft` builds anyway.
+- `=` on a line repeats the English. `⟦…⟧` keeps English words or measurements in order inside an Arabic sentence. Use `’` and `« »`, not straight quotes.
+- The quiz and its letter are in `src/js/lib/letter.fr.js` and `letter.ar.js`. The email you receive is always in English and says which language the visitor was reading.
+- A picture with words in it can have its own copy: `books.fr.webp` is used in place of `books.webp` on the French pages.
+- Arabic pages use a mirrored copy of the styles, made by the build. What only Arabic needs is in `src/styles/arabic.css`.
 
 ## The project quiz
 
