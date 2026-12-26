@@ -1,35 +1,39 @@
 import { $, $$, on, still, press, seen, fill, html, wait } from './lib/dom.js';
 import { canvasToPdf, save } from './lib/pdf.js';
+import { drawCertificate } from './lib/certificate.js';
 
-/* ---------- the lesson: a movement you can take apart ---------- */
+/* ---------- the stack: four books you can open ---------- */
 const PARTS = {
-  barrel: 'The mainspring is wound tight inside this drum. As it uncoils, it pushes everything else.',
-  train: 'The gears pass that push along. Each wheel turns faster than the one before it.',
-  escapement: 'The escapement holds the train, lets go for an instant and catches it again. That is the tick.',
-  balance: 'The balance swings back and forth at a steady rate. It decides when the next tick happens.'
+  lessons: 'Video, 3D, notes and voice. Students pick up exactly where they stopped.',
+  practice: 'Questions and cards after every lesson, with a reason for each answer.',
+  exams: 'Timed, shuffled and marked for you, with the pass mark you choose.',
+  certificates: 'Issued the moment someone passes, with a number that anyone can check.'
 };
-const box = $('#watch'), apart = $('#apart'), parts = $('#parts'), say = $('#part-say');
+const box = $('#stack'), apart = $('#apart'), parts = $('#parts'), say = $('#part-say'), HINT = say.textContent;
 (async () => {
-  const S = await import('./three/studio.js'); if (!S.hasGL()) { box.insertAdjacentHTML('beforeend', '<img class="gl__still" src="/assets/img/movement.webp" alt="" width="1200" height="1100">'); return; }
-  const [{ createMovement }, T] = await Promise.all([import('./three/movement.js'), import('three')]), cv = $('canvas', box);
-  const st = new S.Studio(cv, { fov: 26, tone: '#0b3d35', light: 1.35, front: 1.05 }), mv = createMovement(), g = new T.Group(); g.add(mv.root); st.turntable.add(g); st.key(-12, 22, 30, .9);
-  const ghost = new T.MeshBasicMaterial({ color: '#7fb5a6', transparent: true, opacity: .13, depthWrite: false }), own = new Map(); Object.entries(mv.parts).forEach(([n, p]) => p.traverse((o) => { if (o.isMesh) own.set(o, [n, o.material]); }));
-  const spin = S.turnable(cv, { start: -.25, drift: 0, tilt: .5 }); let e = 0, goal = 0, d = 80, wide = true, pick = null, zoom = 0; const aim = new T.Vector3(), eye = new T.Vector3(), bb = new T.Box3(), NEAR = { barrel: .78, train: .72, escapement: .46, balance: .62 };
-  st.onFit((w, h) => { wide = matchMedia('(min-width:62.01rem)').matches; d = wide ? Math.max(74, 74 * (1.0 / Math.min(1, (w / h) / 1.45))) : 76 / Math.min(1, w / h); st.camera.setViewOffset(w, h, wide ? -w * .225 : 0, wide ? h * .005 : 0, w, h); });
-  on(apart, 'input', () => { goal = apart.value / 100; });
-  on(parts, 'click', (ev) => {
-    const b = ev.target.closest('button'); if (!b) return; const off = b.getAttribute('aria-pressed') === 'true', k = off ? null : b.dataset.p; $$('button', parts).forEach((o) => o.setAttribute('aria-pressed', !off && o === b));
-    pick = k; own.forEach(([n, m], o) => { o.material = !k || mv.groups[k].includes(n) ? m : ghost; }); say.textContent = k ? PARTS[k] : 'Drag the watch to turn it, or choose a part to see what it does.';
-    if (k && goal < .55) { goal = .62; apart.value = 62; fill(apart); }
+  const S = await import('./three/studio.js'); if (!S.hasGL()) { box.insertAdjacentHTML('beforeend', '<img class="gl__still" src="/assets/img/books.webp" alt="" width="1100" height="1092">'); return; }
+  const [{ createBooks }, T] = await Promise.all([import('./three/books.js'), import('three')]), cv = $('canvas', box);
+  const st = new S.Studio(cv, { fov: 26, tone: '#8fa8a2', light: 1.2, front: 1, shadow: true }), bk = createBooks(), g = new T.Group(), hold = new T.Object3D(); g.add(bk.root); bk.root.position.y = -bk.height / 2; st.scene.add(g, hold); st.key(-16, 34, 30, 1.7, 30);
+  const pool = S.shade(46, 38, .62, '#01110d'); pool.position.y = -bk.height / 2 - .1; g.add(pool);
+  const spin = S.turnable(cv, { start: -.42, drift: 0, tilt: .22 }); let e = 0, goal = 0, d = 80, wide = true, pick = null, near = 0, page = 1;
+  /* the free space: right of the words and the card on wide screens, the whole width on narrow ones */
+  const words = () => { const r = document.createRange(); return Math.max($('.ac-try').getBoundingClientRect().right, ...$$('.ac-hero h1, .ac-hero .lead').map((o) => { r.selectNodeContents(o); return r.getBoundingClientRect().right; })) - box.getBoundingClientRect().left; };
+  st.onFit((w, h) => {
+    wide = matchMedia('(min-width:62.01rem)').matches; const from = wide ? words() + 26 : 0, to = wide ? w - 14 - Math.max(0, (w - 1600) / 2) : w, a = (to - from) / h;
+    d = Math.max(76, 79 / Math.min(1, a)); page = Math.max(88, (wide ? 40 : 38.5) / (.4617 * a * .97)); st.camera.setViewOffset(w, h, w / 2 - (from + to) / 2, wide ? -h * .025 : 0, w, h);
   });
+  document.fonts.ready.then(() => st.size());
+  on(apart, 'input', () => { goal = apart.value / 100; if (goal > .02 && pick) choose(null); });
+  const choose = (k) => { pick = k; $$('button', parts).forEach((o) => o.setAttribute('aria-pressed', o.dataset.p === k)); say.textContent = k ? PARTS[k] : HINT; if (k && goal) { goal = 0; apart.value = 0; fill(apart); } };
+  on(parts, 'click', (ev) => { const b = ev.target.closest('button'); if (b) choose(b.getAttribute('aria-pressed') === 'true' ? null : b.dataset.p); });
   let t0 = null; st.onTick((dt, t) => {
-    if (t0 === null) t0 = t; const i = still ? 1 : 1 - Math.pow(1 - S.clamp((t - t0) / 2, 0, 1), 4); e = S.damp(e, goal, 4.5, dt); mv.update(dt, still); mv.explode(e); mv.root.position.z = -e * 13.4;
-    spin.update(dt); const a = spin.angle + (still ? 0 : Math.sin(t * .3) * .06); st.turntable.rotation.set(-.62 - e * .56 + spin.tilt, 0, 0); g.rotation.set(0, a * (1 - e * .0), 0); mv.root.rotation.z = (1 - i) * -4 + e * .5;
-    st.scene.environmentRotation.set(st.turntable.rotation.x * .55, 0, 0); zoom = S.damp(zoom, pick ? 1 : 0, 3, dt); st.turntable.updateMatrixWorld(true);
-    if (pick) { bb.makeEmpty(); mv.groups[pick].forEach((n) => bb.expandByObject(mv.parts[n])); bb.getCenter(aim); } eye.lerp(pick ? aim : aim.set(0, 0, 0), Math.min(1, dt * 3.2));
-    const z = S.lerp(d * (1 + e * .22), d * (pick ? NEAR[pick] : NEAR.k || 1), zoom) + (1 - i) * 60; if (pick) NEAR.k = NEAR[pick]; st.camera.position.set(eye.x * zoom, eye.y * zoom, z + eye.z * zoom); if (!box.classList.contains('is-live')) { box.classList.add('is-live'); window.READY = 1; }
+    if (t0 === null) t0 = t; const i = still ? 1 : 1 - Math.pow(1 - S.clamp((t - t0) / 1.9, 0, 1), 4); e = still ? goal : S.damp(e, goal, 4.5, dt); near = still ? +!!pick : S.damp(near, pick ? 1 : 0, 3.4, dt); spin.update(dt);
+    const yaw = spin.angle + (still ? 0 : Math.sin(t * .3) * .07) + (1 - i) * -2.2, tip = .34 + spin.tilt - e * .1, far = S.lerp(d * (1 + e * .62), page + 24, near) + (1 - i) * 24; g.rotation.y = yaw; g.position.y = near * 5.5;
+    const up = e * 7.6 * (1 - near); st.camera.position.set(0, Math.sin(tip) * far + up, Math.cos(tip) * far); st.camera.lookAt(0, up, 0); st.camera.updateMatrixWorld();
+    hold.position.set(0, wide ? -1.2 : -2.4, -page).applyMatrix4(st.camera.matrixWorld); hold.quaternion.copy(st.camera.quaternion); hold.rotateY(still ? 0 : Math.sin(t * .5) * .03); pool.material.opacity = .62 * i * (1 - e * .55);
+    bk.update(dt, { spread: e + (1 - i) * 1.1, pick, hold, angle: yaw, still, t }); if (!box.classList.contains('is-live')) { box.classList.add('is-live'); window.READY = 1; }
   });
-  if (!still) { let done = false; const demo = () => { if (done || goal) return; goal = .34; apart.value = 34; fill(apart); setTimeout(() => { if (!done) { goal = 0; apart.value = 0; fill(apart); } }, 2400); }; on(apart, 'pointerdown', () => { done = true; }); on(parts, 'click', () => { done = true; }); on(cv, 'pointerdown', () => { done = true; }); setTimeout(demo, 3200); }
+  if (!still) { let done = false; const demo = () => { if (done || goal || pick) return; goal = .4; apart.value = 40; fill(apart); setTimeout(() => { if (!done) { goal = 0; apart.value = 0; fill(apart); } }, 2400); }; on(apart, 'pointerdown', () => { done = true; }); on(apart, 'keydown', () => { done = true; }); on(parts, 'click', () => { done = true; }); on(cv, 'pointerdown', () => { done = true; }); setTimeout(demo, 3200); }
 })();
 
 /* ---------- the academy, taken apart by scrolling ---------- */
@@ -58,10 +62,10 @@ if (!still) {
 
 /* ---------- the sample lesson ---------- */
 const QS = [
-  { q: 'What pushes the gears round?', a: ['The balance wheel', 'The mainspring', 'The winding crown'], ok: 1, why: ['The balance sets the rhythm, but it does not push. Think about what stores the energy.', 'Right. The mainspring uncoils inside its drum and drives everything else.', 'The crown only winds it. What does it wind?'] },
-  { q: 'A watch ticks because the escapement does what?', a: ['Stops and frees the gears', 'Hits the case', 'Tightens the spring'], ok: 0, why: ['Right. It holds the train, lets it go, and catches it again.', 'You would hear it, but it would not last long. Look at the part that touches the last gear.', 'That is the crown’s job. The escapement works at the other end.'] }
+  { q: 'Which sentence is right?', a: ['I have seen her yesterday', 'I saw her yesterday', 'I have saw her yesterday'], ok: 1, why: ['Close. “Yesterday” is finished, so this tense does not fit. Which one is only about the past?', 'Right. Yesterday is over, so the past simple does the job.', 'Two things to fix here. “Saw” never follows “have”.'] },
+  { q: 'She ____ here since 2020.', a: ['works', 'is working', 'has worked'], ok: 2, why: ['That says what she does in general. Which one links 2020 to today?', 'That is only about now. Which one links 2020 to today?', 'Right. It started in 2020 and it is still true.'] }
 ];
-const CARDS = [['Mainspring', 'Stores the energy. You wind it, and it uncoils for about two days.'], ['Escapement', 'Lets the energy out in equal steps, one tick at a time.'], ['Balance', 'Swings at a steady rate and keeps the beat.']];
+const CARDS = [['Since', 'The moment something started. Since Monday, since 2020.'], ['For', 'How long it has lasted. For two days, for ten years.'], ['Yet', 'Up to now, in questions. Have you finished yet?']];
 const main = $('#play-m'), rail = $$('#play-r li'); let score = 0;
 const go = (i) => rail.forEach((r, k) => { r.classList.toggle('is-on', k === i); r.classList.toggle('is-ok', k < i); if (k === i) r.setAttribute('aria-current', 'step'); else r.removeAttribute('aria-current'); });
 const enter = () => { if (!still) main.animate([{ opacity: 0, transform: 'translateX(2.5rem)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }); };
@@ -76,9 +80,9 @@ function card(i) {
   const c = $('.pc__c', main); on(c, 'click', () => { const t = c.classList.toggle('is-t'); $('.sr', main).textContent = t ? b : a; $('.row', main).hidden = false; });
   on($('[data-a]', main), 'click', () => { c.classList.remove('is-t'); c.focus(); }); on($('[data-k]', main), 'click', () => (i + 1 < CARDS.length ? card(i + 1) : cert())); enter(); c.focus({ preventScroll: true });
 }
-async function cert() {
-  go(2); const { drawCertificate } = await import('./three/diploma.js'); main.innerHTML = `<div class="pf"><div class="pf__c"><canvas width="1600" height="1152" role="img" aria-label="Your sample certificate"></canvas><i class="pf__seal" aria-hidden="true"></i></div><div class="pf__t"><h3 tabindex="-1">Lesson finished.</h3><label for="pf-n">Your name, for the certificate</label><input class="in" id="pf-n" maxlength="34" autocomplete="name" placeholder="First and last name"><button class="btn btn--tone" type="button" data-d>Download it as a PDF</button><button class="btn btn--white" type="button" data-r>Start again</button><p class="fine">A sample, for fun. Your academy would add its own design, signature and number.</p></div></div>`;
-  const c = $('canvas', main), n = $('#pf-n'), draw = () => drawCertificate(c, { name: n.value.trim() || 'Your name', line: `finished the lesson with ${score} of ${QS.length} right first time`, course: 'How a watch keeps time', left: 'Your Academy', right: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), tone: '#0a4a40' });
+function cert() {
+  go(2); main.innerHTML = `<div class="pf"><div class="pf__c"><canvas width="1600" height="1152" role="img" aria-label="Your sample certificate"></canvas><i class="pf__seal" aria-hidden="true"></i></div><div class="pf__t"><h3 tabindex="-1">Lesson finished.</h3><label for="pf-n">Your name, for the certificate</label><input class="in" id="pf-n" maxlength="34" autocomplete="name" placeholder="First and last name"><button class="btn btn--tone" type="button" data-d>Download it as a PDF</button><button class="btn btn--white" type="button" data-r>Start again</button><p class="fine">A sample, for fun. Your academy would add its own design, signature and number.</p></div></div>`;
+  const c = $('canvas', main), n = $('#pf-n'), draw = () => drawCertificate(c, { name: n.value.trim() || 'Your name', line: `finished the lesson with ${score} of ${QS.length} right first time`, course: 'The present perfect', left: 'Your Academy', right: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), tone: '#0a4a40' });
   document.fonts.load('500 40px "Ysabeau"').then(draw); on(n, 'input', draw); on($('[data-r]', main), 'click', () => { score = 0; ask(0); });
   on($('[data-d]', main), 'click', async (e) => { const b = e.currentTarget; b.disabled = true; save(await canvasToPdf(c, 842, 606), 'sample-certificate.pdf'); b.disabled = false; b.textContent = 'Downloaded'; await wait(2200); b.textContent = 'Download it as a PDF'; });
   enter(); $('h3', main).focus({ preventScroll: true }); setTimeout(() => $('.pf__seal', main)?.classList.add('is-on'), still ? 0 : 500);
@@ -93,7 +97,7 @@ const ST = [
   { n: 'Lina Berrada', p: 93, c: '#0a4a40', w: 'On track', d: [90, 95, 92, 95], t: 'Lina answered every question right this week.' },
   { n: 'Adam Tazi', p: 64, c: '#4b2a78', w: 'Away since Thursday', d: [78, 70, 66, 0], t: 'Adam has not opened the app since Thursday.', act: 'Send a friendly reminder' }
 ];
-const HW = [['Salma', 'Name the five parts', 'All five are right, and so is the order.'], ['Lina', 'Draw the gear train', 'The drawing shows the ratios correctly.'], ['Youssef', 'Why does it tick?', 'Good reasoning. The pallet fork is missing.']];
+const HW = [['Salma', 'Ten irregular verbs', 'All ten are right, and so is the spelling.'], ['Lina', 'My last holiday', 'A clear story. Every past simple is correct.'], ['Youssef', 'For or since?', 'Good reasoning. Number four should be “since”.']];
 const dl = $('#dk-l'), ds = $('#dk-s'), dh = $('#dk-h'); let sel = 0, hw = 0; const sent = new Set(), ini = (n) => n.split(' ').map((x) => x[0]).slice(0, 2).join('');
 function desk() {
   dl.innerHTML = ST.map((s, i) => `<li><button type="button" aria-pressed="${i === sel}" data-i="${i}"><i style="--h:${s.c}">${ini(s.n)}</i><span><b>${s.n}</b><small class="${s.act && !sent.has(i) && i !== 1 ? 'w' : ''}">${sent.has(i) ? 'Message sent' : s.w}</small></span><em>${s.p}%</em></button></li>`).join('');

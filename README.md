@@ -27,7 +27,7 @@ Commit `public/` together with your change.
 | `src/partials` | Header, footer and the closing question, shared by every page |
 | `src/styles` | `base.css` holds the colours, type and buttons. The others belong to one page each |
 | `src/js` | One script per page. `site.js` runs everywhere |
-| `src/js/three` | The 3D pieces: studio light, figure, watch movement, bag, certificate |
+| `src/js/three` | The 3D pieces: studio light, figure, books and cap, bag, certificate |
 | `tools` | Python and Blender scripts that made the figure, the bag and the photographs |
 
 The contact address is set once, at the top of `build.mjs` and of `src/js/start.js`.

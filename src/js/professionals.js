@@ -1,6 +1,6 @@
 import { $, $$, on, still, press, flip, wait } from './lib/dom.js';
 import { canvasToPdf, save } from './lib/pdf.js';
-import { drawCertificate } from './three/diploma.js';
+import { drawCertificate } from './lib/certificate.js';
 
 /* ---------- one site, four professions, three languages ---------- */
 const P = {

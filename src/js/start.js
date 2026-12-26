@@ -2,7 +2,7 @@
 import { $, $$, on, still, html, wait } from './lib/dom.js';
 const TO = 'contact@webniw.com', list = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`), low = (s) => s.charAt(0).toLowerCase() + s.slice(1);
 const KIND = {
-  academy: ['An academy', 'emerald', 'movement'], model: ['A model portfolio', 'ruby', 'figure'], professional: ['A professional portfolio', 'sapphire', 'diploma'], store: ['A store', 'amber', 'bag'], landing: ['A landing page', 'coral', ''], app: ['An app', 'amethyst', ''], unsure: ['I’m not sure yet', 'ink', '']
+  academy: ['An academy', 'emerald', 'books'], model: ['A model portfolio', 'ruby', 'figure'], professional: ['A professional portfolio', 'sapphire', 'diploma'], store: ['A store', 'amber', 'bag'], landing: ['A landing page', 'coral', ''], app: ['An app', 'amethyst', ''], unsure: ['I’m not sure yet', 'ink', '']
 };
 const Q2 = {
   academy: ['What do you teach?', 'teach', ['Languages', 'School subjects', 'University', 'A craft or trade', 'Professional training'], (v) => `I teach ${{ University: 'at university level', 'School subjects': 'school subjects', 'Professional training': 'professionals' }[v] || low(v)}.`],
