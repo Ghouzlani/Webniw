@@ -1,25 +1,27 @@
 <!--{"title":"Online academies for schools and learning centres. Webniw","description":"Your own learning platform: video lessons, quizzes, exams, live classes, certificates and AI tutors. We can even film the lessons from your notes.","og":"Open your own online academy","scripts":["academy"],"theme":"#12050b","body":"over","preload":[]}-->
-<section class="big big--slim" id="deck">
-  {{>chalk}}
+<section class="big big--slim" id="deck" data-tone="dark">
   <p class="sr">Four moments in an online academy: a live class, a quiz, an AI tutor and a certificate.</p>
-  <div class="big__s" aria-hidden="true" data-live>
+  <div class="scenes" aria-hidden="true" data-live>
     <div class="scene scene--hall is-on" data-panel>{{>pic pic=hall|when=fetchpriority="high"}}
-      <div class="scene__ui"><div class="lv"><span class="uc__dot">Live</span><b>Maths with Mr Karim</b><small>28 students are here</small></div><p class="lv__q"><b>Salma</b>Is it true for every triangle?</p></div></div>
-    <div class="scene scene--sky" data-panel>{{>pic pic=planet|when=loading="lazy" fetchpriority="low"}}
-      <div class="scene__ui"><p class="adr">{{i:lock}}atlas-academy.com</p><div class="ask"><small>Quick quiz</small><b>Which planet is this?</b><p class="ask__o"><span>Saturn</span><span class="is-right">Jupiter{{i:check}}</span><span>Mars</span></p></div><p class="ask ask__w">The red spot is a storm. It is wider than the Earth.</p></div></div>
-    <div class="scene scene--tutor" data-panel>{{>pic pic=books|when=loading="lazy" fetchpriority="low"}}
-      <div class="scene__ui"><p class="adr">{{i:sparkles}}AI tutor</p><div class="tut"><p class="ask__q">I don’t understand fractions.</p><p class="ask__a">Cut a pizza into 4. You eat one slice. That is ¼.</p><p class="ask__q">So two slices is ½?</p><p class="ask__a">Exactly.</p></div></div></div>
-    <div class="scene scene--grad" data-panel>{{>pic pic=grad|when=loading="lazy" fetchpriority="low"}}
-      <div class="scene__ui"><div class="cert"><p class="cert__l">{{i:graduation-cap}}Atlas Academy</p><small>This certifies that</small><b>Salma Idrissi</b><small>has passed Maths, Level 2</small><p class="cert__f"><span>12 June 2026</span><span>No. 0418</span></p>{{>seal}}</div></div></div>
+      <div class="scene__ui"><p class="ui__live">Live, 28 students are here</p><p class="ui__q"><small>Salma asks</small>Why is it as high as it is wide?</p></div></div>
+    <div class="scene scene--ui" data-panel>{{>pic pic=planet|when=loading="lazy"}}
+      <div class="scene__ui"><p class="ui__k">Astronomy, quiz 2</p><p class="ui__n">Which planet is this?</p><ul class="ui__a"><li>Saturn</li><li class="is-right">Jupiter{{i:check}}</li><li>Mars</li></ul><p class="ui__k">The red spot is a storm. It is wider than the Earth.</p></div></div>
+    <div class="scene scene--ui" data-panel>{{>pic pic=busts|when=loading="lazy"}}
+      <div class="scene__ui scene__ui--talk"><p class="ui__k">AI tutor, 21:40</p><p class="t1">Did Socrates write any books?</p><p class="t2">None. We know him through Plato, his student.</p><p class="t1">So how do we know what he said?</p><p class="t2">We don’t, for certain. What do you think?</p></div></div>
+    <div class="scene scene--grad" data-panel>{{>pic pic=grad|when=loading="lazy"}}
+      <div class="scene__ui"><div class="cert"><p class="cert__l">Atlas Academy</p><small>This certifies that</small><b>Salma Idrissi</b><small>has passed History of architecture</small><p class="cert__f"><span>12 June 2026</span><span>No. 0418</span></p>{{>seal}}</div></div></div>
   </div>
   <div class="big__in">
-    <div class="big__t"><h1>Open your own online academy.</h1><p class="lead">For schools and learning centres.</p><div class="row"><a class="btn" href="/start?for=academy">Talk to us</a><a class="btn btn--glass" href="#lesson">Take a lesson</a></div></div>
-    <div class="big__tabs" role="group" aria-label="Parts of the academy"><button type="button" data-turn aria-pressed="true">Live class</button><button type="button" data-turn aria-pressed="false">Quiz</button><button type="button" data-turn aria-pressed="false">AI tutor</button><button type="button" data-turn aria-pressed="false">Certificate</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
+    <div class="big__t"><h1 class="rise">Open your own online academy.</h1><p class="lead">For schools and learning centres.</p><div class="row"><a class="btn" href="/start?for=academy">Start a project</a><a class="lnk" href="#lesson"><span>Take a lesson</span></a></div></div>
+    <div class="big__tabs" role="group" aria-label="Parts of the academy"><button type="button" data-turn aria-pressed="true">Live class</button><button type="button" data-turn aria-pressed="false">Quiz</button><button type="button" data-turn aria-pressed="false">AI tutor</button><button type="button" data-turn aria-pressed="false">Certificate</button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
   </div>
 </section>
 
-<section class="les" id="lesson" aria-labelledby="les-h" data-step="0">
-  <picture class="les__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-chalk-s.webp"><img src="/assets/img/big-chalk.webp" alt="" loading="lazy" width="2200" height="1287"></picture>
+<section class="calm"><p>A school that stays open long after the last bell.</p></section>
+
+<section class="les" id="lesson" data-tone="dark" aria-labelledby="les-h" data-step="0">
+  {{>chalk}}
+  {{>pic pic=chalk|when=loading="lazy"}}
   <div class="les__in">
     <div class="les__h"><h2 id="les-h">Take a one-minute lesson</h2>{{>sound}}</div>
     <div class="les__c" id="les-c" tabindex="-1"><p>This is what your students get.</p></div>
@@ -28,35 +30,39 @@
       {{>pythagoras look=py--les}}
       <svg class="les__s les__l" viewBox="-66 -134 212 238"><g><path pathLength="1" d="M-34 70H136"/><path pathLength="1" d="M0 70V-118"/><path pathLength="1" d="M0 -50L90 70M9.6 -57.200L99.600 62.800"/><path pathLength="1" d="M7.2 -40.4l9.6 -7.2 M19.8 -23.6l9.6 -7.2 M32.4 -6.8l9.6 -7.2 M45.0 10.0l9.6 -7.2 M57.6 26.8l9.6 -7.2 M70.2 43.6l9.6 -7.2 M82.8 60.4l9.6 -7.2"/></g><text x="42" y="94">3</text><text x="-17" y="18">4</text><text class="q" x="70" y="-14">5</text></svg>
       <svg class="les__s les__q" viewBox="-66 -146 212 232"><g><path pathLength="1" d="M-20 -78V42H140Z"/><path pathLength="1" d="M-20 26H-4V42"/></g><text x="-38" y="-10">6</text><text x="58" y="68">8</text><text class="q" x="76" y="-34">?</text><text class="r" x="80" y="-34">10</text></svg>
-      <div class="cert les__cert"><p class="cert__l">{{i:graduation-cap}}Atlas Academy</p><small>This certifies that</small><b>You</b><small>passed Pythagoras in one minute</small><p class="cert__f"><span data-today></span><span>No. 0419</span></p>{{>seal}}</div>
+      <div class="cert les__cert"><p class="cert__l">Atlas Academy</p><small>This certifies that</small><b>You</b><small>passed Pythagoras in one minute</small><p class="cert__f"><span data-today></span><span>No. 0419</span></p>{{>seal}}</div>
     </div>
     <ol class="les__n"><li class="is-on">Watch</li><li>Ask</li><li>Answer</li><li>Certificate</li></ol>
   </div>
 </section>
 
-<section class="cls" id="school" aria-labelledby="cls-h" data-s="0">
-  <div class="cls__in">
-    <div class="cls__t"><h2 id="cls-h">Your whole school on one screen</h2>
-      <ul class="cls__l"><li class="is-on">28 students. You see every one.</li><li>Nadia is stuck on lesson 4.</li><li>The AI tutor helps her the same evening.</li><li>By morning, she is back on track.</li></ul>
-      <p class="cls__p">Also possible: online payments, a parents’ view, groups and several languages.</p></div>
-    <div class="cls__v" aria-hidden="true"><ul class="cls__g"><li data-n="S" style="--p:0.63;--h:#ffc46b;--k:0"></li><li data-n="A" style="--p:0.57;--h:#a9d2ff;--k:1"></li><li data-n="L" style="--p:0.7;--h:#ffd9a0;--k:2"></li><li data-n="M" style="--p:0.59;--h:#c9b7ff;--k:3"></li><li data-n="A" style="--p:0.55;--h:#9fd8c4;--k:4"></li><li data-n="Y" style="--p:0.7;--h:#ff9fb2;--k:5"></li><li data-n="K" style="--p:0.93;--h:#ffc46b;--k:6"></li><li data-n="H" style="--p:0.88;--h:#ffc46b;--k:7"></li><li data-n="R" style="--p:0.86;--h:#a9d2ff;--k:8"></li><li data-n="I" style="--p:0.62;--h:#ffd9a0;--k:9"></li><li class="is-n" data-n="N" style="--p:0.24;--h:#c9b7ff;--k:10"></li><li data-n="O" style="--p:0.76;--h:#9fd8c4;--k:11"></li><li data-n="T" style="--p:0.64;--h:#ff9fb2;--k:12"></li><li data-n="E" style="--p:0.6;--h:#ffc46b;--k:13"></li><li data-n="D" style="--p:0.57;--h:#ffc46b;--k:14"></li><li data-n="J" style="--p:0.62;--h:#a9d2ff;--k:15"></li><li data-n="F" style="--p:0.94;--h:#ffd9a0;--k:16"></li><li data-n="B" style="--p:0.89;--h:#c9b7ff;--k:17"></li><li data-n="C" style="--p:0.88;--h:#9fd8c4;--k:18"></li><li data-n="G" style="--p:0.88;--h:#ff9fb2;--k:19"></li><li data-n="U" style="--p:0.61;--h:#ffc46b;--k:20"></li><li data-n="Z" style="--p:0.66;--h:#ffc46b;--k:21"></li><li data-n="P" style="--p:0.8;--h:#a9d2ff;--k:22"></li><li data-n="W" style="--p:0.85;--h:#ffd9a0;--k:23"></li><li data-n="H" style="--p:0.9;--h:#c9b7ff;--k:24"></li><li data-n="L" style="--p:0.92;--h:#9fd8c4;--k:25"></li><li data-n="K" style="--p:0.56;--h:#ff9fb2;--k:26"></li><li data-n="M" style="--p:0.79;--h:#ffc46b;--k:27"></li></ul>
-      <div class="cls__m"><p class="ask__q">I don’t get why it is squared.</p><p class="ask__a">Picture a tile on each side. The two small ones fill the big one.</p><p class="ask__q">Oh! Now I see it.</p></div>
-      <p class="cls__n">{{i:bell}}<span><b>Nadia passed lesson 4</b><small>Her parents got the news too</small></span></p></div>
-    <div class="big__tabs" role="group" aria-label="Your whole school on one screen"><button type="button" data-turn aria-pressed="true">Everyone</button><button type="button" data-turn aria-pressed="false">Stuck</button><button type="button" data-turn aria-pressed="false">Helped</button><button type="button" data-turn aria-pressed="false">On track</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
-  </div>
+<section class="reg" id="school" aria-labelledby="reg-h" data-s="0">
+  <div class="reg__t"><h2 id="reg-h">Your whole school on one screen</h2>
+    <ul class="reg__l"><li class="is-on" data-panel>28 students. You see every one.</li><li data-panel>Nadia is stuck on lesson 4.</li><li data-panel>The AI tutor helps her the same evening.</li><li data-panel>By morning, she is back on track.</li></ul>
+    <div class="reg__f">{{>steps label=Your whole school on one screen}}<p class="fine">Also possible: online payments, a parents’ view, groups and several languages.</p></div></div>
+  <div class="reg__v" aria-hidden="true"><p class="reg__h"><span>History of architecture</span><span>Lesson</span><span></span><span>Mark</span></p><ul id="reg"></ul></div>
 </section>
+
+{{>demo pic=meet|href=/example-academy|title=Walk through a finished academy.|go=Open Atlas Academy}}
 
 <section class="prem" aria-labelledby="pr-h">
-  <div class="wrap prem__t"><div data-in><p class="prem__b">{{i:sparkles}}Premium</p><h2 id="pr-h">Send us your notes. We make the lessons.</h2></div><a class="btn" href="/start?for=academy" data-in>Ask about Premium{{i:arrow-right}}</a></div>
-  <div class="cmp" id="cmp">
+  <div class="prem__t"><h2 id="pr-h" class="rise">Send us your notes. We make the lessons.</h2><p class="lead" data-in>With Premium you teach, and we do the filming, the quizzes and the summaries.</p></div>
+  <div class="cmp" id="cmp" data-cue="Drag" data-in>
     <div class="cmp__a" aria-hidden="true"><p class="pen pen--1">Pythagoras</p><p class="pen pen--2">a² + b² = c²</p><p class="pen pen--3">why squares??<br>→ show the tiles</p>{{>pythagoras look=py--pen}}</div>
-    <div class="cmp__b" aria-hidden="true" data-live><img src="/assets/img/big-chalk.webp" alt="" loading="lazy" width="2200" height="1287">{{>pythagoras look=py--film}}
-      <div class="cmp__o"><p>{{i:video}}Video lesson</p><p>{{i:list-checks}}10 questions</p><p>{{i:layers}}24 flashcards</p><p>{{i:download}}Summary to print</p></div>
+    <div class="cmp__b" aria-hidden="true" data-live><img src="/assets/img/big-chalk.avif" alt="" loading="lazy" width="2000" height="1170">{{>pythagoras look=py--film}}
+      <ul class="cmp__o"><li>Video lesson</li><li>10 questions</li><li>24 flashcards</li><li>Summary to print</li></ul>
       <p class="cmp__p">{{i:pause}}<span><i></i></span><b>06:24</b></p></div>
     <p class="cmp__1" aria-hidden="true">Your notes</p><p class="cmp__2" aria-hidden="true">Our lesson</p>
-    <span class="cmp__h" aria-hidden="true">{{i:move-horizontal}}</span><input class="cmp__r" id="cmp-r" type="range" min="0" max="100" value="46" aria-label="Your notes, then our lesson">
+    <i class="ba__l" aria-hidden="true"></i><input id="cmp-r" type="range" min="4" max="96" value="46" aria-label="Your notes, then our lesson">
   </div>
-  <ol class="wrap prem__s"><li data-in style="--i:0"><h3>You send</h3><p>Notes, slides, a textbook chapter or a voice message.</p></li><li data-in style="--i:1"><h3>We create</h3><p>Videos, quizzes, exams and summaries, in your style.</p></li><li data-in style="--i:2"><h3>You approve</h3><p>Nothing reaches a student before you say yes.</p></li></ol>
+  <ol class="prem__s"><li data-in style="--i:0"><h3>You send</h3><p>Notes, slides, a textbook chapter or a voice message.</p></li><li data-in style="--i:1"><h3>We create</h3><p>Videos, quizzes, exams and summaries, in your style.</p></li><li data-in style="--i:2"><h3>You approve</h3><p>Nothing reaches a student before you say yes.</p></li></ol>
 </section>
 
-{{>cta pic=books|for=academy|title=What will your students learn?|x1=We are a private school|x2=We are a tutoring centre|x3=We teach languages|text=Teaching on your own? <a href="/professionals">See professionals</a>}}
+<section class="end end--academy" data-tone="dark" aria-labelledby="end-h">
+  {{>pic pic=books|when=loading="lazy"}}
+  <div class="end__in">
+    <h2 id="end-h" class="rise">What will your students learn?</h2>
+    {{>say for=academy|x1=We are a private school|x2=We are a tutoring centre|x3=We teach languages}}
+    <p class="end__p">Teaching on your own? <a href="/professionals">See professionals</a></p>
+  </div>
+</section>

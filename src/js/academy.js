@@ -2,8 +2,12 @@ import { $, $$, on, still, lang, wait } from './lib/dom.js';
 import { turner } from './lib/turns.js';
 import { speak, hush, words, loudly, isLoud } from './lib/voice.js';
 
-turner($('#deck'), { every: 6000 });
-const cls = $('#school'); turner(cls, { every: 5200, change: (i) => { cls.dataset.s = i; $$('.cls__l li', cls).forEach((l, k) => l.classList.toggle('is-on', k === i)); } });
+turner($('#deck'), { every: 7600 });
+
+/* ---------- the register: a class, one pupil who is stuck, and how she gets out ---------- */
+const ROWS = [['Adam', 6, 15.5], ['Aya', 7, 17], ['Bilal', 5, 13], ['Dounia', 6, 16], ['Elias', 5, 14.5], ['Hafsa', 7, 18], ['Nadia', 4, 0], ['Omar', 6, 15], ['Rim', 7, 16.5], ['Salma', 8, 19], ['Yanis', 5, 12]], reg = $('#school'), mark1 = (n) => (lang === 'fr' ? `${n}`.replace('.', ',') : `${n}`);
+$('#reg').innerHTML = ROWS.map(([n, l, m], i) => `<li class="${n === 'Nadia' ? 'is-n' : ''}" style="--i:${i};--p:${l / 9}"><b>${n}</b><span>${n === 'Nadia' ? '<i>4</i><i>5</i>' : l}</span><u></u><em>${n === 'Nadia' ? '<i>…</i><i>16</i>' : mark1(m)}</em>${n === 'Nadia' ? '<div><p>I don’t get why it doesn’t fall down.</p><p>Each stone leans on the next one. Take one out, and what happens?</p><p>Oh! Now I see it.</p></div>' : ''}</li>`).join('');
+turner(reg, { every: 6200, drape: false, change: (i) => { reg.dataset.s = i; } });
 
 /* ---------- a lesson in one minute: watch, ask, answer, certificate ---------- */
 const les = $('#lesson'), cap = $('#les-c'), acts = $('#les-a'), board = $('#les-b'), go = $('#les-go'); let run = 0, asked = new Set();

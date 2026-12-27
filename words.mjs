@@ -29,7 +29,7 @@ export function loadWords() {
 }
 
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), OPEN = '\u0001', SHUT = '\u0002';
-const ATTR = /\b(alt|aria-label|placeholder|title|content)="([^"]*)"/g;
+const ATTR = /\b(alt|aria-label|placeholder|title|content|data-cue)="([^"]*)"/g;
 /* things that read the same everywhere: addresses, the wordmark, codes */
 const SAME = /^(web|n|i|w|webniw|Webniw\.?|WhatsApp|[\w.+-]+@[\w.-]+|(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?|[A-Z]{2}-[\d-]+|website|summary_large_image|width=device-width.*|image\/\S+|#[0-9a-f]{6}|noindex|[a-z]{2}_[A-Z]{2}|\{\{\w+\}\})$/;
 

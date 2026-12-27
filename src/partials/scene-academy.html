@@ -1,6 +1,4 @@
-<div class="scene scene--board" data-panel>{{>pic pic=chalk|when=loading="lazy" fetchpriority="low"}}
-  {{>pythagoras look=py--scene}}
-  <div class="scene__ui"><p class="adr">{{i:lock}}atlas-academy.com</p>
-    <div class="ask"><small>Quick quiz</small><b>3² + 4² = ?</b><p><span>12</span><span class="is-right">25{{i:check}}</span><span>49</span></p></div>
-    <div class="ask ask--ai"><small>{{i:sparkles}}AI tutor</small><p class="ask__q">Why squares?</p><p class="ask__a">Picture a tile on each side. The two small ones fill the big one.</p></div></div>
+<div class="scene scene--ui {{on}}" data-panel>{{>pic pic={{pic}}|when=loading="lazy"}}
+  <div class="scene__ui"><p class="ui__k">{{lesson}}</p><p class="ui__n">{{q}}</p>
+    <ul class="ui__a"><li>{{a1}}</li><li class="is-right">{{a2}}{{i:check}}</li><li>{{a3}}</li></ul></div>
 </div>
