@@ -25,15 +25,17 @@ Commit `public/` together with your change.
 | Where | What |
 | --- | --- |
 | `src/pages` | One file per page: the text and structure |
-| `src/partials` | Logo, header, footer, the closing question, the example websites (`ui-*.html`), and the full-screen examples that open each page (`scene-*.html`) |
+| `src/partials` | Logo, header, footer, the closing scene of each page (`cta.html`), the full-screen examples that open a page (`scene-*.html`) and small pieces they share |
 | `src/icons` | The icons, from Lucide |
-| `src/styles` | `base.css` holds the colours, type and buttons. `ui.css` holds the example websites. The others belong to one page each |
+| `src/styles` | `base.css` holds the colours, type and buttons. `ui.css` holds the cards on the examples. The others belong to one page each |
 | `src/words` | The French wording |
 | `src/js` | One script per page. `site.js` runs everywhere |
+| `src/js/lib/turns.js` | Scenes that change by themselves until someone chooses one |
+| `src/js/lib/voice.js` | Sentences that arrive word by word, and are spoken once the visitor turns the sound on |
 | `src/js/lib/brief.js` | The project form: its answers and the letter they write |
 | `worker` | The endpoint that emails the letter |
 | `src/js/three` | The 3D pieces: studio light, figure and bag |
-| `tools` | Python and Blender scripts that made the figure, the bag and the photographs |
+| `tools` | Python and Blender scripts that made the figure, the bag, the model photographs and the voice |
 
 The contact address is set at the top of `build.mjs`, `src/js/start.js` and `worker/index.js`.
 
@@ -65,10 +67,17 @@ Do not turn on Email Routing for `webniw.com`. The mailbox is on Namecheap Priva
 
 Links can choose the kind of project in advance: `/start?for=academy`, `model`, `professional` or `store`.
 
+## The voice
+
+Some sections can speak: the chat and “Included with every website” on the home page, the lesson on the academies page and the English exercise on the professionals page. The sound is off until a visitor turns it on or starts the lesson. The recordings are in `public/assets/voice`, one for each sentence and language.
+
+After changing a spoken sentence, change it in `tools/voice.json` too and record it again with `tools/voice.py`, or put your own recording in its place under the same name.
+
 ## Credits
 
 - The body shape comes from the MakeHuman base mesh and targets, released under CC0.
 - Fonts: Mona Sans, Bodoni Moda and Caveat, under the SIL Open Font License. See `public/assets/fonts/LICENSE.txt`.
 - 3D in the browser uses three.js (MIT).
 - Icons: Lucide (ISC). See `src/icons/LICENSE`.
+- The voice is computer made with Kokoro (Apache 2.0). Its French voice was trained on the SIWIS recordings (CC BY 4.0).
 - Photographs of rooms, desks, food, jewellery, buildings, libraries and classrooms: Unsplash, under the Unsplash License. The model photographs and the bag are our own 3D pictures.

@@ -4,10 +4,10 @@ import { speak, words, loudly, isLoud, hush } from './lib/voice.js';
 turner($('#deck'), { every: 5000 });
 
 /* ---------- one day with the website. The visitor can drag through it; until then the hours pass by themselves ---------- */
-const day = $('#does'), scenes = $$('.day__p', day), lines = $$('.cls__l li', day), clock = $('#day-c'), range = $('#day-r'), pauseB = $('#day-p'), ask = $('#day-q'), HOURS = [450, 660, 920, 1365, 1890], HOLD = 4400, GO = 1500;
-let at = 0, now = -1, near = false, going = !still, goal = null, since = 0, last = 0, typed = 0;
+const day = $('#does'), scenes = $$('.day__p', day), lines = $$('.cls__l li', day), clock = $('#day-c'), range = $('#day-r'), pauseB = $('#day-p'), ask = $('#day-q'), HOURS = [450, 660, 920, 1365, 1890], HOLD = 4400, GO = 1500, SEARCH = ask.textContent;
+let at = 0, now = -1, near = false, going = !still, goal = null, since = 0, last = 0, typed = 0, from = 0, moving = false;
 const soft = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
-function type() { clearInterval(typed); const t = ask.dataset.text; if (still) return; let n = 0; ask.textContent = ''; typed = setInterval(() => { ask.textContent = t.slice(0, ++n); if (n >= t.length) clearInterval(typed); }, 55); }
+function type() { clearInterval(typed); const t = SEARCH; if (still) return; let n = 0; ask.textContent = ''; typed = setInterval(() => { ask.textContent = t.slice(0, ++n); if (n >= t.length) clearInterval(typed); }, 55); }
 function draw() {
   const i = Math.min(3, Math.floor(at)), f = at - i, m = Math.round(HOURS[i] + (HOURS[i + 1] - HOURS[i]) * f) % 1440, t = `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; clock.innerHTML = [...t].map((c) => `<i>${c}</i>`).join('');
   scenes.forEach((s, k) => { const o = k === i ? 1 : k === (i + 1) % 4 ? soft((f - .2) / .6) : 0; s.style.opacity = o; s.style.zIndex = k === i ? 1 : 2; s.style.visibility = o ? 'visible' : 'hidden'; });
@@ -17,13 +17,13 @@ function draw() {
 function frame(t) {
   const dt = Math.min(60, t - last); last = t; if (!near) return; requestAnimationFrame(frame);
   if (goal !== null) { const d = goal - at; at = Math.abs(d) < .004 ? goal : at + d * Math.min(1, dt / 130); if (at === goal) { goal = null; since = t; } draw(); }
-  else if (going && t - since > HOLD) { const from = Math.floor(at + .001), p = (t - since - HOLD) / GO; at = p >= 1 ? (from + 1) % 4 : from + soft(p); if (p >= 1) since = t; draw(); }
+  else if (going && t - since > HOLD) { const p = (t - since - HOLD) / GO; if (!moving) { moving = true; from = Math.round(at) % 4; } at = p >= 1 ? (from + 1) % 4 : from + soft(p); if (p >= 1) { since = t; moving = false; } draw(); }
 }
-const halt = (v) => { going = !v; pauseB.setAttribute('aria-pressed', v); pauseB.classList.toggle('is-paused', v); since = last; };
+const halt = (v) => { going = !v; pauseB.setAttribute('aria-pressed', v); pauseB.classList.toggle('is-paused', v); since = last; moving = false; };
 on(range, 'input', () => { goal = null; halt(true); at = +range.value; draw(); }); on(range, 'change', () => { goal = Math.round(at); if (still) { at = goal; goal = null; draw(); } });
 on(range, 'keydown', (e) => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (!d) return; e.preventDefault(); halt(true); const g = Math.max(0, Math.min(3, Math.round(goal ?? at) + d)); if (still) { at = g; draw(); } else goal = g; });
 if (still) pauseB.hidden = true; on(pauseB, 'click', () => { if (going) goal = Math.round(at) % 4 === 0 && at > 3 ? null : Math.round(at); halt(going); });
-new IntersectionObserver((es) => { const was = near; near = es[es.length - 1].isIntersecting; if (near && !was) { requestAnimationFrame((t) => { last = since = t; frame(t); }); if (now === 0) type(); } }, { threshold: .3 }).observe(day); draw();
+new IntersectionObserver((es) => { const was = near; near = es[es.length - 1].isIntersecting; if (near && !was) { requestAnimationFrame((t) => { last = since = t; if (moving) { at = from; moving = false; } frame(t); }); if (now === 0) type(); } }, { threshold: .3 }).observe(day); draw();
 
 /* ---------- reviews, word by word ---------- */
 const rev = $('#reviews'), quotes = $$('blockquote', rev).map((q) => [q, q.textContent]);

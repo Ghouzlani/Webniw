@@ -57,31 +57,7 @@ En direct
 Next
 Suivant
 
-S
-=
-
-A
-=
-
-Y
-=
-
-N
-=
-
 L
-=
-
-K
-=
-
-B
-=
-
-C
-=
-
-D
 =
 
 M
@@ -90,35 +66,11 @@ M
 a
 =
 
-b
-=
-
 c
 =
 
-B1
-=
-
-PDF
-=
-
-Home
-Accueil
-
 Academy
 Académie
-
-Lessons
-Leçons
-
-Quizzes
-Quiz
-
-Live classes
-Cours en direct
-
-Certificates
-Certificats
 
 Certificate
 Certificat
@@ -126,19 +78,7 @@ Certificat
 Salma
 =
 
-Adam
-=
-
 Nadia
-=
-
-Yassine
-=
-
-Mr Karim
-M. Karim
-
-Atlas
 =
 
 Atlas Academy
@@ -146,12 +86,6 @@ Académie Atlas
 
 Pythagoras
 Pythagore
-
-Pythagoras’ theorem
-Le théorème de Pythagore
-
-Maths, lesson 4 of 12
-Maths, leçon 4 sur 12
 
 Quick quiz
 Quiz rapide
@@ -165,49 +99,16 @@ Pourquoi des carrés ?
 Picture a tile on each side. The two small ones fill the big one.
 Imaginez un carreau sur chaque côté. Les deux petits remplissent le grand.
 
-Right angles
-Angles droits
-
-Triangles
-=
-
-Square numbers
-Nombres carrés
-
-Distance
-=
-
-Final exam
-Examen final
-
-8 lessons to go
-Encore 8 leçons
-
-a² + b²
-=
-
-= c²
-=
-
 a² + b² = c²
 =
 
 Imane Sefrioui
 =
 
-Book
-=
-
 Card
 Carte
 
-Work
-Parcours
-
 Book me
-Réserver
-
-Book now
 Réserver
 
 Height
@@ -217,7 +118,7 @@ Bust
 Poitrine
 
 Waist
-Ceinture
+Tour de taille
 
 Hips
 Hanches
@@ -230,12 +131,6 @@ Yeux
 
 Brown
 Marron
-
-Services
-=
-
-About
-À propos
 
 Reviews
 Avis
@@ -255,26 +150,17 @@ Lina Berrada
 Lawyer
 Avocate
 
-“She explained everything in plain words.”
-« Elle m’a tout expliqué simplement. »
-
 Omar T.
 =
 
 Architect
 Architecte
 
-Homes drawn around the way you live.
-Des maisons dessinées autour de votre vie.
-
 “He listened, then he drew.”
 « Il a écouté, puis il a dessiné. »
 
 Nadia E.
 =
-
-Shop now
-Voir la boutique
 
 Added to basket
 Ajouté au panier
@@ -284,18 +170,6 @@ Maison Safran
 
 Maison Nour
 =
-
-Bread
-Pain
-
-Cakes
-Gâteaux
-
-Coffee
-Café
-
-Baked this morning, at your door by noon
-Cuit ce matin, chez vous à midi
 
 Butter croissant
 Croissant au beurre
@@ -308,9 +182,6 @@ Six cupcakes
 
 House coffee
 Café maison
-
-Lamps
-Lampes
 
 Tilda chair
 Chaise Tilda
@@ -330,8 +201,23 @@ Payé
 New booking
 Nouvelle réservation
 
-Tell us what you do. We reply within one working day.
-Dites-nous ce que vous faites. Réponse sous un jour ouvré.
+Tell us about your project
+Parlez-nous de votre projet
 
-Got it, thank you!
-Compris, merci !
+Send
+Envoyer
+
+Examples
+Exemples
+
+We reply within one working day.
+Réponse sous un jour ouvré.
+
+Turn on the sound
+Activer le son
+
+Sound on
+Son activé
+
+Adam Tazi
+=

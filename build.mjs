@@ -12,7 +12,7 @@ const read = (f) => readFileSync(f, 'utf8');
 const NAV = [['academy', 'Academies'], ['models', 'Models'], ['professionals', 'Professionals'], ['stores', 'Stores']];
 const icon = (n) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${read(`src/icons/${n}.txt`)}</svg>`;
 /* links to our own pages stay in the language of the page */
-const own = (s, base) => (base ? s.replace(/(href=")\/(?!assets\/|favicon|apple-|fr\/)/g, `$1${base}/`) : s);
+const own = (s, base) => (base ? s.replace(/((?:href|action)=")\/(?!assets\/|favicon|apple-|fr\/)/g, `$1${base}/`) : s);
 
 async function styles() {
   const made = await build({ entryPoints: ['src/styles/site.css'], bundle: true, minify: true, write: false, target: ['safari16', 'chrome111', 'firefox113'], external: ['/assets/*'], legalComments: 'none' }), css = made.outputFiles[0].text;

@@ -60,35 +60,11 @@ Mode
 Home
 Maison
 
-Go ahead, buy something
-Essayez cette boutique
-
-This store works. Place an order and watch it reach the owner’s phone.
-Passez commande et regardez-la arriver chez le vendeur.
-
-Kind of product
-Type de produit
-
-All
-Tout
-
-Seats
-Assises
-
-Decor
-Déco
-
-Open the basket
-Ouvrir le panier
-
 Your store
 Votre boutique
 
 Sold today
 Vendu aujourd’hui
-
-Orders
-Commandes
 
 Cash on delivery
 À la livraison
@@ -105,56 +81,8 @@ Un sac à main en 3D. Faites-le glisser, ou utilisez les flèches, pour le tourn
 Let them turn it around
 À voir sous tous les angles
 
-We can show your products in 3D. Drag the bag and change its colour.
-Nous pouvons montrer vos produits en 3D. Tournez le sac et changez sa couleur.
-
 Colour
 Couleur
-
-What you can sell
-Ce que vous pouvez vendre
-
-Furniture
-Meubles
-
-Clothes
-Vêtements
-
-Flowers
-Fleurs
-
-Cosmetics
-Cosmétiques
-
-Ceramics
-Céramique
-
-Books
-Livres
-
-Toys
-Jouets
-
-Shall we open your store?
-On ouvre votre boutique ?
-
-Tell us what you sell. We reply within one working day.
-Dites-nous ce que vous vendez. Réponse sous un jour ouvré.
-
-Forest sofa
-Canapé forêt
-
-Little aloe
-Petit aloès
-
-Ash stool
-Tabouret en frêne
-
-Clay vases
-Vases en terre
-
-Add to basket:
-Ajouter au panier :
 
 In the basket:
 Dans le panier :
@@ -162,41 +90,14 @@ Dans le panier :
 Basket
 Panier
 
-Your basket is empty.
-Votre panier est vide.
-
-Keep looking
-Continuer
-
 Payment
 Paiement
-
-One less
-Un de moins
-
-One more
-Un de plus
 
 Order for
 Commander pour
 
 Order
-La commande
-
-is confirmed.
-est confirmée.
-
-Thank you!
-Merci !
-
-Ordered
-Commandé
-
-Packed
-Emballé
-
-On its way
-En route
+N°
 
 Ruby
 Rubis
@@ -204,11 +105,68 @@ Rubis
 Saffron
 Safran
 
-Bottle green
-Vert bouteille
-
 Ink
 Encre
 
-Bone
-Os
+A living room with a leather sofa, two white armchairs, an oak table, lamps and plants
+Un salon avec un canapé en cuir, deux fauteuils blancs, une table en chêne, des lampes et des plantes
+
+Leather sofa
+Canapé en cuir
+
+White armchair
+Fauteuil blanc
+
+Oak table
+Table en chêne
+
+Table lamp
+Lampe de table
+
+Fiddle-leaf fig
+Figuier lyre
+
+Wool cushion
+Coussin en laine
+
+Try a working store
+Essayez une vraie boutique
+
+Go ahead, buy something.
+Allez-y, achetez.
+
+Good taste. Now order it.
+Bon goût. Commandez.
+
+Sold! Your phone just rang.
+Vendu ! Votre téléphone sonne.
+
+Buy something else
+Acheter autre chose
+
+Order 1041
+N° 1041
+
+Take one out:
+En retirer un :
+
+Emerald
+Émeraude
+
+Ivory
+Ivoire
+
+Drag the bag
+Tournez le sac
+
+Open your store.
+Ouvrez votre boutique.
+
+I sell clothes
+Je vends des vêtements
+
+I have a bakery
+J’ai une boulangerie
+
+I make things by hand
+Je fabrique à la main

@@ -1,4 +1,4 @@
-## professionals
+## professionals professionals.js
 
 Websites for teachers, lawyers, architects and freelancers. Webniw
 Sites pour professeurs, avocats, architectes et indépendants. Webniw
@@ -36,9 +36,6 @@ Nadia El Amrani
 English teacher
 Professeur d’anglais
 
-“I passed my interview in English.”
-« J’ai réussi mon entretien en anglais. »
-
 Salma I.
 =
 
@@ -51,113 +48,122 @@ Prof
 Coach
 =
 
-It works while you work
-Votre site travaille pour vous
-
 Thursday, 10:30
 Jeudi, 10:30
-
-Reminder sent to your client
-Rappel envoyé à votre client
-
-Clients book you online
-Vos clients réservent en ligne
 
 Your reviews speak for you
 Vos avis parlent pour vous
 
-Are you free on Thursday?
-Vous êtes libre jeudi ?
-
-Yes, at 10:30.
-Oui, à 10:30.
-
-They write to you directly
-Ils vous écrivent directement
-
-First meeting
-Premier rendez-vous
-
-30 minutes
-=
-
-Consultation
-=
-
-1 hour
-1 heure
-
-Your services and prices
-Vos services et vos prix
-
-Payment online, if you want it
-Paiement en ligne, si vous voulez
-
 Do you teach? Teach from your website.
 Vous enseignez ? Faites cours sur votre site.
-
-Your students get their own space, with your name on it.
-Vos élèves ont leur espace, à votre nom.
 
 Live lessons
 Cours en direct
 
-Exercises and files
-Exercices et fichiers
-
-Progress for each student
-Progrès de chaque élève
-
 She
 =
 
-has lived
+yoga coach near me
+coach de yoga près de moi
+
+First meeting, 30 minutes
+Premier rendez-vous, 30 minutes
+
+Added to your calendar
+Ajouté à votre agenda
+
+See you tomorrow at 10:30. Can you still come?
+À demain, 10:30. Vous venez toujours ?
+
+Yes, thank you for the reminder!
+Oui, merci pour le rappel !
+
+New payment
+Nouveau paiement
+
+Consultation, one hour
+Consultation, une heure
+
+Paid by card
+Payé par carte
+
+Your website works all day
+Votre site travaille toute la journée
+
+Someone finds you.
+On vous trouve.
+
+Someone books you.
+On prend rendez-vous.
+
+Nobody forgets.
+Personne n’oublie.
+
+You sleep. It still sells.
+Vous dormez. Il vend encore.
+
+Time of day
+Heure de la journée
+
+She explained everything in plain words.
+Elle m’a tout expliqué simplement.
+
+Client of a lawyer
+Client d’une avocate
+
+He listened first. Then he drew our house.
+Il a d’abord écouté. Puis il a dessiné notre maison.
+
+Client of an architect
+Cliente d’un architecte
+
+I passed my interview in English.
+J’ai réussi mon entretien en anglais.
+
+Student of a teacher
+Élève d’un professeur
+
+Omar
 =
 
-here
+Listen
+Écouter
+
+has worked
 =
 
-since
+here since 2020.
 =
 
-Why not “lived”?
-Pourquoi pas “lived” ?
+Choose the missing word
+Choisissez le mot manquant
 
-Because she still lives here.
-Parce qu’elle y vit encore.
+Exercises
+Exercices
 
-Who it is for
-Pour qui
+Progress
+Progrès
 
-Teachers
-Professeurs
+Perfect!
+Parfait !
 
-Lawyers
-Avocats
+Yes, well done!
+Oui, bravo !
 
-Architects
-Architectes
+Bravo! See you Thursday.
+Bravo ! À jeudi.
 
-Doctors
-Médecins
+Almost. Listen, then try again.
+Presque. Écoutez, puis réessayez.
 
-Coaches
-Coachs
+Your next client is looking for you.
+Votre prochain client vous cherche.
 
-Consultants
-=
+I’m a teacher
+Je suis professeur
 
-Photographers
-Photographes
+I’m a lawyer
+Je suis avocat
 
-Therapists
-Thérapeutes
-
-Designers
-=
-
-Accountants
-Comptables
-
-Ready to welcome new clients?
-Envie de nouveaux clients ?
+I’m a coach
+Je suis coach

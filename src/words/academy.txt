@@ -1,134 +1,14 @@
 ## academy !code
 
-An example academy: courses, a live class, a lesson, a quiz, an AI tutor and the student’s progress.
-Un exemple d’académie : des cours, une classe en direct, une leçon, un quiz, un tuteur IA et les progrès de l’élève.
-
-<span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
-<span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span>
-
-chapter-3.pdf
-chapitre-3.pdf
-
 ## all
-
-12 days in a row
-12 jours de suite
-
-Physics with Mr Karim
-Physique avec M. Karim
 
 28 students are here
 28 élèves présents
 
-Join
-Rejoindre
-
-Maths
-=
-
-Level 2
-Niveau 2
-
-Level 1
-Niveau 1
-
-Physics
-Physique
-
 French
 Anglais
 
-Final exam, Maths
-Examen final, maths
-
-In 4 days
-Dans 4 jours
-
-Friday, 10:00
-Vendredi, 10:00
-
-Today
-Aujourd’hui
-
-This week
-Cette semaine
-
-Exam
-Examen
-
-Question 7
-=
-
-Which organ pumps blood around the body?
-Quel organe pompe le sang dans le corps ?
-
-The lungs
-Les poumons
-
-The liver
-Le foie
-
-The heart
-Le cœur
-
-The brain
-Le cerveau
-
-Correct!
-Bonne réponse !
-
-It beats about 100,000 times a day.
-Il bat environ 100 000 fois par jour.
-
-Biology
-Biologie
-
-Photosynthesis
-Photosynthèse
-
-Tap to turn
-Touchez pour retourner
-
-Answer
-Réponse
-
-How a plant makes its food from light.
-Comment une plante fabrique sa nourriture avec la lumière.
-
-Again
-À revoir
-
-Good
-Bien
-
-Easy
-Facile
-
-In 12 days
-Dans 12 jours
-
-Question 12 of 20
-Question 12 sur 20
-
-A square has a side of 9 cm. What is its area?
-Un carré a un côté de 9 cm. Quelle est son aire ?
-
-Your answers
-Vos réponses
-
-Hand in
-Rendre la copie
-
-maximum
-=
-
-Is it always a curve?
-C’est toujours une courbe ?
-
-Good question. Watch this.
-Bonne question. Regardez.
-
-## academy
+## academy academy.js
 
 Online academies for schools and learning centres. Webniw
 Académies en ligne pour écoles et centres de formation. Webniw
@@ -148,35 +28,8 @@ Pour les écoles et les centres de formation.
 Talk to us
 Parlons-en
 
-Look inside
-Voir l’intérieur
-
 Parts of the academy
 Les parties de l’académie
-
-Video, animation and notes
-Vidéo, animation et notes
-
-With a reason for every answer
-Chaque réponse est expliquée
-
-Flashcards
-Cartes mémo
-
-They come back before you forget
-Elles reviennent avant l’oubli
-
-Exams
-Examens
-
-Timed and marked for you
-Chronométrés et corrigés
-
-Teach everyone at once
-Tous vos élèves à la fois
-
-Built to run your whole school
-De quoi gérer toute votre école
 
 This certifies that
 Nous certifions que
@@ -193,53 +46,14 @@ a réussi Maths, niveau 2
 No. 0418
 N° 0418
 
-Issued when a student passes, with your logo and a number anyone can check.
-Remis à chaque réussite, avec votre logo et un numéro vérifiable.
-
-Nadia needs help with lesson 4
-Nadia a besoin d’aide pour la leçon 4
-
-Student tracking
-Suivi des élèves
-
-See who is ahead and who is stuck.
-Voyez qui avance et qui bloque.
-
 I don’t understand fractions.
 Je ne comprends pas les fractions.
 
 Cut a pizza into 4. You eat one slice. That is ¼.
 Coupe une pizza en 4. Tu manges une part. C’est ¼.
 
-Oh! So two slices is ½?
-Ah ! Donc deux parts font ½ ?
-
 Exactly.
 Exactement.
-
-AI tutors
-Tuteurs IA
-
-Trained on your lessons, ready to help day and night.
-Formés sur vos cours, prêts à aider jour et nuit.
-
-Also possible
-Aussi possible
-
-Online payments
-Paiement en ligne
-
-A parents’ view
-Espace parents
-
-Classes and groups
-Classes et groupes
-
-Several languages
-Plusieurs langues
-
-Works on every phone
-Sur tous les téléphones
 
 Premium
 =
@@ -247,20 +61,8 @@ Premium
 Send us your notes. We make the lessons.
 Envoyez vos notes. Nous créons les cours.
 
-We study them, film them and explain them. You only check the result.
-Nous les étudions, les filmons et les expliquons. Vous vérifiez le résultat.
-
 Ask about Premium
 Demander l’offre Premium
-
-We study
-On étudie
-
-We film
-On filme
-
-We explain
-On explique
 
 Video lesson
 Cours vidéo
@@ -292,29 +94,179 @@ Vous validez
 Nothing reaches a student before you say yes.
 Rien n’arrive aux élèves sans votre accord.
 
-Made for places that teach
-Pour ceux qui enseignent
-
-Private schools
-Écoles privées
-
-Tutoring centres
-Centres de soutien
-
-Language schools
-Écoles de langues
-
-Training companies
-Centres de formation
-
 Teaching on your own?
 Vous enseignez en solo ?
 
 See professionals
 Voir l’offre solo
 
-Shall we open your academy?
-On ouvre votre académie ?
+Four moments in an online academy: a live class, a quiz, an AI tutor and a certificate.
+Quatre moments d’une académie en ligne : un cours en direct, un quiz, un tuteur IA et un certificat.
 
-Tell us about your school or your centre. We reply within one working day.
-Parlez-nous de votre école ou de votre centre. Réponse sous un jour ouvré.
+Maths with Mr Karim
+Maths avec M. Karim
+
+Is it true for every triangle?
+C’est vrai pour tous les triangles ?
+
+Which planet is this?
+Quelle est cette planète ?
+
+Saturn
+Saturne
+
+Jupiter
+=
+
+Mars
+=
+
+The red spot is a storm. It is wider than the Earth.
+La tache rouge est une tempête. Elle est plus large que la Terre.
+
+So two slices is ½?
+Donc deux parts font ½ ?
+
+Take a lesson
+Suivre une leçon
+
+Live class
+En direct
+
+Quiz
+=
+
+Take a one-minute lesson
+Une leçon en une minute
+
+This is what your students get.
+Voilà ce que vivent vos élèves.
+
+Play the lesson
+Lancer la leçon
+
+You
+Vous
+
+passed Pythagoras in one minute
+avez réussi Pythagore en une minute
+
+No. 0419
+N° 0419
+
+Watch
+Regarder
+
+Answer
+Répondre
+
+Ask
+Demander
+
+Your whole school on one screen
+Toute votre école sur un écran
+
+28 students. You see every one.
+28 élèves. Vous voyez chacun.
+
+Nadia is stuck on lesson 4.
+Nadia bloque sur la leçon 4.
+
+The AI tutor helps her the same evening.
+Le tuteur IA l’aide le soir même.
+
+By morning, she is back on track.
+Au matin, elle a rattrapé la classe.
+
+Also possible: online payments, a parents’ view, groups and several languages.
+Aussi possible : paiement en ligne, espace parents, groupes et plusieurs langues.
+
+I don’t get why it is squared.
+Je ne vois pas pourquoi c’est au carré.
+
+Oh! Now I see it.
+Ah ! Là, je comprends.
+
+Nadia passed lesson 4
+Nadia a réussi la leçon 4
+
+Her parents got the news too
+Ses parents sont prévenus aussi
+
+Everyone
+Tous
+
+Stuck
+Bloquée
+
+Helped
+Aidée
+
+On track
+À jour
+
+why squares??
+pourquoi au carré ??
+
+→ show the tiles
+→ montrer les carreaux
+
+Your notes
+Vos notes
+
+Our lesson
+Notre leçon
+
+Your notes, then our lesson
+Vos notes, puis notre leçon
+
+What will your students learn?
+Qu’apprendront vos élèves ?
+
+We are a private school
+Nous sommes une école privée
+
+We are a tutoring centre
+Nous sommes un centre de soutien
+
+We teach languages
+Nous enseignons les langues
+
+Put a square on each side of the triangle.
+Posez un carré sur chaque côté du triangle.
+
+Nine small tiles here, sixteen there.
+Neuf carrés ici, seize carrés là.
+
+Together they fill the big one. Twenty-five.
+Ensemble, ils remplissent le grand. Vingt-cinq.
+
+What is it for?
+À quoi ça sert ?
+
+Test me
+Testez-moi
+
+Because each side is multiplied by itself. Three times three makes nine tiles.
+Parce que chaque côté est multiplié par lui-même. Trois fois trois font neuf carreaux.
+
+To find a distance you cannot measure. A ladder, a roof, a shortcut.
+Pour trouver une distance impossible à mesurer. Une échelle, un toit, un raccourci.
+
+Your turn. The short sides are six and eight. How long is the third?
+À vous. Les petits côtés mesurent six et huit. Combien mesure le troisième ?
+
+Almost. Thirty-six and sixty-four make a hundred. Which number times itself is a hundred?
+Presque. Trente-six plus soixante-quatre, cela fait cent. Quel nombre, multiplié par lui-même, donne cent ?
+
+Ten. Exactly right.
+Dix. Bravo, c’est la bonne réponse.
+
+You passed. Here is your certificate.
+C’est réussi. Voici votre certificat.
+
+Give your students this
+Je le veux pour mes élèves
+
+Take it again
+Recommencer

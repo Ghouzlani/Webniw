@@ -1,22 +1,10 @@
 ## index home.js !code
 
-a²
-=
-
-b²
-=
-
-c²
-=
-
 hello@yourname.com
 bonjour@votrenom.com
 
 yourname.com
 votrenom.com
-
-'yourname'
-'votrenom'
 
 ## index home.js
 
@@ -40,9 +28,6 @@ Académies en ligne, portfolios et boutiques.
 
 See what we build
 Découvrir
-
-Four example websites: an academy, a model, a lawyer and a store.
-Quatre exemples de sites : une académie, un mannequin, une avocate et une boutique.
 
 Model
 Mannequin
@@ -77,113 +62,20 @@ Panier
 Pay now
 Payer
 
-See your name on it
-Essayez avec votre nom
-
-Your name or your brand
-Votre nom ou votre marque
-
-Type your name
-Écrivez votre nom
-
-Kind of website
-Type de site
-
-Amina
-=
-
 It starts with a chat
 Tout commence par un échange
-
-Hi! I need a website for my school.
-Bonjour ! Je voudrais un site pour mon école.
-
-Great. How many students?
-Super. Combien d’élèves ?
-
-About 200.
-Environ 200.
-
-Or call us
-Ou par téléphone
-
-We talk
-On se parle
-
-By chat or by phone, whichever you prefer.
-Par message ou par téléphone, comme vous préférez.
-
-Love this one
-J’adore celui-ci
-
-We design
-On crée
-
-You see it first and change what you like.
-Vous voyez tout en premier et changez ce que vous voulez.
-
-New student
-Nouvel élève
-
-New order
-Nouvelle commande
-
-You go live
-Vous êtes en ligne
-
-We stay with you for updates and new ideas.
-Nous restons là pour les mises à jour et les nouvelles idées.
 
 Included with every website
 Inclus dans chaque site
 
-Your own address and email
-Votre adresse et votre email
-
-Made for every screen
-Parfait sur tous les écrans
-
-Fast and secure
-Rapide et sécurisé
-
 your name
 votre nom
-
-Your Name
-Votre Nom
-
-Found on Google
-Trouvé sur Google
-
-Hello
-=
-
-Bonjour
-=
-
-Hola
-=
-
-In your languages
-Dans vos langues
-
-Can you change the price?
-Vous pouvez changer le prix ?
 
 Done
 C’est fait
 
-Changes when you need them
-Des retouches quand il faut
-
 Good questions
 Bonnes questions
-
-Something else on your mind?
-Une autre question ?
-
-Ask us
-Écrivez-nous
 
 How much does it cost?
 Combien ça coûte ?
@@ -215,8 +107,215 @@ Who owns the website?
 You do. The address is in your name, and so is everything we design for you.
 À vous. L’adresse est à votre nom, comme tout ce que nous créons pour vous.
 
-Let’s talk about your project
-Parlons de votre projet
+Four example websites: a model, an academy, an architect and a store.
+Quatre exemples de sites : un mannequin, une académie, un architecte et une boutique.
 
-The examples now say
-Les exemples affichent maintenant
+Hi! What do you do?
+Bonjour ! Que faites-vous ?
+
+Your answer
+Votre réponse
+
+I live at your own address, with your own email.
+J’ai votre propre adresse et votre propre messagerie.
+
+I look right on every screen.
+Je suis beau sur tous les écrans.
+
+I open fast, and I keep your visitors safe.
+Je suis rapide et je protège vos visiteurs.
+
+When people look for you, they find me.
+Quand on vous cherche, on me trouve.
+
+I speak your clients’ languages.
+Je parle les langues de vos clients.
+
+Need a change? Just send a message.
+Un changement ? Envoyez un message.
+
+Welcome
+Bienvenue
+
+Bienvenue
+Welcome
+
+Bienvenidos
+=
+
+Order
+Commander
+
+New message
+Nouveau message
+
+The croissant is 14 MAD now.
+Le croissant est à 14 MAD.
+
+Address
+Adresse
+
+Screens
+Écrans
+
+Speed
+Vitesse
+
+Google
+=
+
+Languages
+Langues
+
+Changes
+Retouches
+
+Coffee is ready. Tell us your idea.
+Le café est prêt. Racontez-nous.
+
+I’m a model and I need a portfolio
+Je suis mannequin et je veux un portfolio
+
+We want to open an online school
+Nous ouvrons une école en ligne
+
+I want to sell what I make
+Je veux vendre mes créations
+
+I’m a model
+Je suis mannequin
+
+Lovely. Then your photos should fill the screen.
+Très bien. Alors vos photos doivent remplir l’écran.
+
+Model, Casablanca
+Mannequin, Casablanca
+
+See my photos
+Voir mes photos
+
+Call my agent
+Appeler mon agent
+
+I run a school
+Je dirige une école
+
+Great. Then the first lesson should be right there.
+Parfait. Alors la première leçon doit être juste là.
+
+Maths, physics, languages
+Maths, physique, langues
+
+Take a lesson
+Suivre une leçon
+
+Sign up
+S’inscrire
+
+Call the school
+Appeler l’école
+
+I offer a service
+Je propose un service
+
+Good. Then people must trust you at first sight.
+D’accord. Alors on doit vous faire confiance au premier regard.
+
+Family therapist
+Thérapeute familiale
+
+Read my reviews
+Lire mes avis
+
+Call me
+M’appeler
+
+I sell things
+Je vends des produits
+
+Nice. Then your product is the star.
+Super. Alors votre produit est la vedette.
+
+Furniture and lighting
+Meubles et luminaires
+
+Buy
+Acheter
+
+Find my shop
+Trouver ma boutique
+
+Write to me
+M’écrire
+
+Elegant
+Élégant
+
+Elegant. Good choice.
+Élégant. Bon choix.
+
+Bold
+Fort
+
+Bold. I like it.
+Un style fort. J’aime beaucoup.
+
+Soft
+Doux
+
+Soft and calm. Done.
+Tout en douceur. C’est fait.
+
+And how should it feel?
+Quel style vous ressemble ?
+
+What should people do on it?
+Que doivent y faire les visiteurs ?
+
+There. A first idea, in less than a minute.
+Voilà. Une première idée, en moins d’une minute.
+
+Shall we make the real one?
+On crée le vrai ensemble ?
+
+Yes, let’s start
+Oui, allons-y
+
+Try another one
+Essayer un autre
+
+Booked
+Réservé
+
+Call now
+Appeler
+
+Free until 18:00
+Disponible jusqu’à 18:00
+
+Lesson 1
+Leçon 1
+
+6 minutes
+=
+
+Join the class
+Rejoindre la classe
+
+Your name
+Votre nom
+
+You’re in
+C’est fait
+
+“I would come back tomorrow.”
+« Je reviendrais demain. »
+
+In your basket
+Dans votre panier
+
+12, rue des Orangers
+=
+
+Open until 20:00
+Ouvert jusqu’à 20:00

@@ -34,5 +34,6 @@ if (other && !asked() && matchMedia('(max-width:60rem)').matches) setTimeout(() 
   const o = document.createElement('div'); o.className = 'offer'; o.lang = mine;
   o.innerHTML = `<a class="btn" href="${other.pathname}">${other.dataset.ask}</a><button type="button" aria-label="${other.dataset.shut}"></button>`;
   on($('a', o), 'click', hush); on($('button', o), 'click', () => { hush(); o.hidden = true; });
+  const past = () => o.classList.toggle('is-past', scrollY > innerHeight * .35); addEventListener('scroll', past, { passive: true }); past();
   (nav || document.body.firstElementChild).after(o); if (!still) o.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400 });
 }, 2500);
