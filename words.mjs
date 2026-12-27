@@ -1,18 +1,16 @@
-/* Puts the site into French and Arabic while it is being built.
-   The English in src/ is the original. src/words/*.txt holds the translations: English, French and Arabic on three lines,
-   then an empty line. "=" repeats the English. A section starts with "## " and the files it is for; "## … !code" swaps
+/* Puts the site into French while it is being built.
+   The English in src/ is the original. src/words/*.txt holds the translations: English and French on two lines, then an empty line. "=" repeats the English. A section starts with "## " and the files it is for; "## … !code" swaps
    exact pieces of code instead of sentences. The build stops when a page has a sentence without a translation. */
 import { readFileSync, readdirSync } from 'fs';
 
 export const LANGS = {
-  en: { name: 'English', dir: 'ltr', base: '', og: 'en_GB', ask: 'Read in English', shut: 'Close' },
-  fr: { name: 'Français', dir: 'ltr', base: '/fr', og: 'fr_FR', ask: 'Lire en français', shut: 'Fermer' },
-  ar: { name: 'العربية', dir: 'rtl', base: '/ar', og: 'ar_MA', ask: 'اقرأ بالعربية', shut: 'إغلاق' }
+  en: { name: 'English', base: '', og: 'en_GB', ask: 'Read in English', shut: 'Close' },
+  fr: { name: 'Français', base: '/fr', og: 'fr_FR', ask: 'Lire en français', shut: 'Fermer' }
 };
-const COL = { fr: 1, ar: 2 }, DIR = 'src/words';
+const COL = { fr: 1 }, DIR = 'src/words';
 
-/* French wants a thin space before ; ? ! and a hard one before a colon. ⟦…⟧ keeps left-to-right text whole inside Arabic */
-const tidy = { fr: (s) => s.replace(/ ([;?!»])/g, '\u202f$1').replace(/« /g, '«\u202f').replace(/ :/g, '\u00a0:').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (MAD|cm|%)/g, '$1\u00a0$2'), ar: (s) => s.replace(/⟦/g, '\u2066').replace(/⟧/g, '\u2069').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0') };
+/* French wants a thin space before ; ? ! and a hard one before a colon */
+const tidy = { fr: (s) => s.replace(/ ([;?!»])/g, '\u202f$1').replace(/« /g, '«\u202f').replace(/ :/g, '\u00a0:').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (MAD|cm|%)/g, '$1\u00a0$2') };
 
 export function loadWords() {
   const files = {}, code = {};
@@ -21,7 +19,7 @@ export function loadWords() {
     for (const block of readFileSync(`${DIR}/${f}`, 'utf8').split(/\n\s*\n/)) {
       let rows = block.split('\n').filter((x) => x.trim() && !x.startsWith('//')); if (!rows.length) continue;
       if (rows[0].startsWith('## ')) { isCode = rows[0].endsWith('!code'); into = rows[0].slice(3).replace(' !code', '').trim().split(/\s+/); rows = rows.slice(1); if (!rows.length) continue; }
-      if (rows.length !== 3) throw new Error(`${f}: expected three lines, got ${rows.length}:\n${rows.join('\n')}`);
+      if (rows.length !== 2) throw new Error(`${f}: expected two lines, got ${rows.length}:\n${rows.join('\n')}`);
       const [en, ...rest] = rows.map((x) => x.trim()), all = [en, ...rest.map((x) => (x === '=' ? en : x))];
       for (const s of rest) if (!isCode && /['"`\\]|\$\{/.test(s)) throw new Error(`${f}: use ’ and « » in translations, not plain quotes:\n${s}`);
       const entry = { all, from: f, used: new Set() }; for (const k of into) ((isCode ? code : files)[k] ||= new Map()).set(en, entry);

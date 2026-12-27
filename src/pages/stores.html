@@ -1,40 +1,45 @@
-<!--{"title":"Online stores with products customers can turn around. Webniw","description":"An online store with 3D products, a one-minute checkout, card or cash on delivery, and a simple desk for your orders and stock. Designed and built by Webniw.","og":"Let customers pick it up","body":"on-tone stores","theme":"#e8a21c","scripts":["stores"],"ld":{"@context":"https://schema.org","@type":"Service","name":"Online stores","serviceType":"E-commerce website design","url":"https://webniw.com/stores","provider":{"@type":"Organization","name":"Webniw","url":"https://webniw.com/"}}}-->
-<section class="stage so" aria-labelledby="h">
-  <div class="so__gl gl" id="bag"><img class="gl__still" src="/assets/img/still-stores.webp" alt="" width="900" height="740" fetchpriority="high" decoding="async"><canvas tabindex="0" role="img" aria-label="A leather bag in 3D. Drag, or use the left and right arrow keys, to turn it."></canvas></div>
-  <div class="wrap so__in">
-    <div class="so__t"><h1 id="h">Let customers pick it up.</h1><p class="lead">They turn it round, look at the stitching and choose a colour. Then they buy it, in about a minute.</p><div class="row"><a class="btn btn--ink" href="/start?for=store">Open my store</a><a class="btn btn--white" href="#order">Follow an order</a></div></div>
-    <div class="so__p"><h2>The Medina bag</h2><p>Full-grain leather, 28 by 20 by 11 cm</p><fieldset><legend class="sr">Colour</legend><div class="so__c" id="col"></div></fieldset><div class="so__b"><b>2,400 MAD</b><button class="btn" type="button" id="add">Add to bag</button></div><p class="so__s" id="add-s" role="status"></p></div>
-  </div>
-</section>
-
-<section class="sec od" id="order" aria-labelledby="od-h">
-  <div class="wrap">
-    <div class="head"><h2 id="od-h">One order, seen from both sides.</h2><p class="lead">Buy the bag on the phone and watch what happens on your desk. Then send it, and look at the phone again.</p></div>
-    <div class="od__g">
-      <div><p class="od__c">Your customer</p><div class="phone od__p"><div class="phone__s" id="cu"></div></div></div>
-      <div><p class="od__c">You</p><div class="win od__w"><div class="win__bar"><span class="win__url">yourstore.com/desk</span></div><div class="ow" id="ow"></div></div></div>
+<!--{"title":"Online stores. Webniw","description":"We design and build online stores that look like yours and are easy to buy from. Try a working one here.","og":"A store people love to shop in","scripts":["stores"],"theme":"#1d0a12"}-->
+<section class="hero hh st-h">
+  <div class="wrap hero__in">
+    <div class="hero__t"><h1>A store people love to shop in.</h1><p class="lead">Designed for what you sell.</p><div class="row"><a class="btn" href="/start?for=store">Start my store</a><a class="btn btn--glass" href="#try">Try one</a></div></div>
+    <div class="hero__v hh__v" id="deck">
+      <p class="sr">Four example stores: furniture, a bakery, jewellery and fashion.</p>
+      <div class="hh__stage" aria-hidden="true" data-live>
+        <div class="hh__one is-on" data-panel>{{>win--big url=alba-jewellery.com}}{{>ui-store name=Alba|look=us--jewel|m1=Rings|m2=Necklaces|m3=Earrings|line=Made to be given|hero=jewel-pearls|p1=jewel-ring|n1=Halo ring|c1=4,900|p2=jewel-bracelet|n2=Rose bracelet|c2=2,300|p3=jewel-necklace|n3=Moon necklace|c3=850|p4=jewel-earrings|n4=Azur earrings|c4=1,700}}</div></div><div class="phone"><div class="phone__in">{{>ui-store name=Alba|look=us--jewel|m1=Rings|m2=Necklaces|m3=Earrings|line=Made to be given|hero=jewel-pearls|p1=jewel-ring|n1=Halo ring|c1=4,900|p2=jewel-bracelet|n2=Rose bracelet|c2=2,300|p3=jewel-necklace|n3=Moon necklace|c3=850|p4=jewel-earrings|n4=Azur earrings|c4=1,700}}</div></div></div>
+        <div class="hh__one" data-panel>{{>win--big url=fournil-amina.com}}{{>ui-store name=Fournil Amina|look=us--food|m1=Bread|m2=Cakes|m3=Coffee|line=Baked this morning, at your door by noon|hero=food-bread|p1=food-croissant|n1=Butter croissant|c1=12|p2=food-cookies|n2=Cookie box|c2=85|p3=food-cupcake|n3=Six cupcakes|c3=90|p4=food-coffee|n4=House coffee|c4=70}}</div></div><div class="phone"><div class="phone__in">{{>ui-store name=Fournil Amina|look=us--food|m1=Bread|m2=Cakes|m3=Coffee|line=Baked this morning, at your door by noon|hero=food-bread|p1=food-croissant|n1=Butter croissant|c1=12|p2=food-cookies|n2=Cookie box|c2=85|p3=food-cupcake|n3=Six cupcakes|c3=90|p4=food-coffee|n4=House coffee|c4=70}}</div></div></div>
+        <div class="hh__one" data-panel>{{>win--big url=maisonsafran.com}}{{>ui-store name=Maison Safran|look=us--wear|m1=New in|m2=Capes|m3=Bags|line=The new season is here|hero=wear-rail|p1=ed-cape|n1=White cape|c1=890|p2=bag|n2=Medina bag|c2=2,400|p3=ed-emerald|n3=Saffron cape|c3=980|p4=bag-ruby|n4=Ruby bag|c4=2,400}}</div></div><div class="phone"><div class="phone__in">{{>ui-store name=Maison Safran|look=us--wear|m1=New in|m2=Capes|m3=Bags|line=The new season is here|hero=wear-rail|p1=ed-cape|n1=White cape|c1=890|p2=bag|n2=Medina bag|c2=2,400|p3=ed-emerald|n3=Saffron cape|c3=980|p4=bag-ruby|n4=Ruby bag|c4=2,400}}</div></div></div>
+        <div class="hh__one" data-panel>{{>win--big url=maisonnour.com}}{{>ui-store name=Maison Nour|look=us--home|m1=Chairs|m2=Lamps|m3=Tableware|line=A home you want to come back to|hero=home-room|p1=home-chair|n1=Tilda chair|c1=890|p2=home-lamp|n2=Reading lamp|c2=640|p3=home-pendant|n3=Copper pendant|c3=1,150|p4=home-cups|n4=Stoneware cups|c4=280}}</div></div><div class="phone"><div class="phone__in">{{>ui-store name=Maison Nour|look=us--home|m1=Chairs|m2=Lamps|m3=Tableware|line=A home you want to come back to|hero=home-room|p1=home-chair|n1=Tilda chair|c1=890|p2=home-lamp|n2=Reading lamp|c2=640|p3=home-pendant|n3=Copper pendant|c3=1,150|p4=home-cups|n4=Stoneware cups|c4=280}}</div></div></div>
+      </div>
+      <div class="pills" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Jewellery</button><button type="button" data-turn aria-pressed="false">Bakery</button><button type="button" data-turn aria-pressed="false">Fashion</button><button type="button" data-turn aria-pressed="false">Home</button><button class="pills__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
     </div>
   </div>
 </section>
 
-<section class="sec sl" aria-labelledby="sl-h">
+<section class="sec sec--mist" id="try" aria-labelledby="try-h">
   <div class="wrap">
-    <div class="sl__h"><h2 id="sl-h">What do you sell?</h2><div class="seg" id="sl-k" role="group" aria-label="Kind of product"><button type="button" aria-pressed="true" data-k="fashion">Fashion</button><button type="button" aria-pressed="false" data-k="food">Food</button><button type="button" aria-pressed="false" data-k="files">Files and courses</button><button type="button" aria-pressed="false" data-k="made">Made to order</button></div></div>
-    <div class="sl__g" id="sl" aria-live="polite"></div>
+    <div class="head" data-in><h2 id="try-h">Go ahead, buy something</h2><p class="lead">This store works. Place an order and watch it reach the owner’s phone.</p></div>
+    <div class="buy" data-in>
+      <div class="win buy__w"><p class="win__bar"><i></i><span class="win__url">{{i:lock}}<b>maisonnour.com</b></span></p>
+        <div class="shop" id="shop">
+          <div class="shop__top"><b>Maison Nour</b><div class="shop__f" role="group" aria-label="Kind of product"><button type="button" data-f="" aria-pressed="true">All</button><button type="button" data-f="seat" aria-pressed="false">Seats</button><button type="button" data-f="lamp" aria-pressed="false">Lamps</button><button type="button" data-f="deco" aria-pressed="false">Decor</button></div><button class="shop__bag" type="button" id="bag-b" aria-label="Open the basket">{{i:shopping-bag}}<em id="bag-n">0</em></button></div>
+          <ul class="shop__g" id="goods"></ul>
+          <div class="shop__d" id="drawer" role="dialog" aria-modal="false" aria-labelledby="dr-h" hidden></div>
+          <p class="sr" id="shop-say" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="phone buy__p" aria-hidden="true"><div class="phone__in"><div class="ui uo"><p class="uo__h"><b>Your store</b><span>{{i:bell}}</span></p><div class="uo__t"><small>Sold today</small><b id="sold">3,650 MAD</b><p class="uc__bars"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.62" class="is-on" id="bar"></i></p></div><b class="uo__l">Orders</b><ul id="orders"><li>{{i:package}}<span><b>1040</b><small>Card</small></span><em>640 MAD</em></li><li>{{i:truck}}<span><b>1039</b><small>Cash on delivery</small></span><em>1,120 MAD</em></li><li>{{i:circle-check}}<span><b>1038</b><small>Card</small></span><em>1,890 MAD</em></li><li>{{i:circle-check}}<span><b>1037</b><small>Card</small></span><em>450 MAD</em></li></ul></div></div></div>
+    </div>
+    <p class="fine buy__f">This is a sample. Nothing is sent and nothing is paid.</p>
   </div>
 </section>
 
-<section class="sec sec--flush st" aria-labelledby="st-h">
-  <div class="wrap with__g with">
-    <h2 id="st-h">Ready on the first day.</h2>
-    <dl>
-      <div><dt>Ways to pay</dt><dd>Card, bank transfer and cash on delivery. You choose which ones to offer.</dd></div>
-      <div><dt>Delivery</dt><dd>Prices by city or weight, free from the amount you set, and a tracking message for the customer.</dd></div>
-      <div><dt>Stock</dt><dd>It goes down with every order and tells you before something runs out.</dd></div>
-      <div><dt>Your photographs</dt><dd>We tell you exactly which ones to take, then cut them out and match the light.</dd></div>
-      <div><dt>3D when it helps</dt><dd>We build your best sellers so people can turn them. The rest get great photographs.</dd></div>
-      <div><dt>Codes and gifts</dt><dd>Discount codes, gift cards and bundles, without asking us each time.</dd></div>
-    </dl>
-  </div>
+<section class="sec" aria-labelledby="td-h">
+  <div class="wrap"><div class="td" data-in>
+    <div class="td__v" id="bag3"><img class="td__s" src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
+    <div class="td__t"><h2 id="td-h">Let them turn it around</h2><p class="lead">We can show your products in 3D. Drag the bag and change its colour.</p><div class="td__c" id="cols" role="radiogroup" aria-label="Colour"></div></div>
+  </div></div>
 </section>
-{{>ask-one kind=store|label=Open my store|title=What are you going to sell?|text=Tell us in six short questions. We come back with a plan and a fixed price.}}
+
+<section class="mq" aria-labelledby="mq-h"><h2 class="sr" id="mq-h">What you can sell</h2><div class="mq__in" data-live><ul><li>Furniture</li><li>Bread</li><li>Jewellery</li><li>Clothes</li><li>Flowers</li><li>Coffee</li><li>Cosmetics</li><li>Ceramics</li><li>Books</li><li>Toys</li></ul><ul aria-hidden="true"><li>Furniture</li><li>Bread</li><li>Jewellery</li><li>Clothes</li><li>Flowers</li><li>Coffee</li><li>Cosmetics</li><li>Ceramics</li><li>Books</li><li>Toys</li></ul></div></section>
+
+{{>cta title=Shall we open your store?|text=Tell us what you sell. We reply within one working day.|for=?for=store|label=Start my store}}

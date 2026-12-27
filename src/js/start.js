@@ -1,53 +1,38 @@
-/* The project quiz. One question at a time; the answers write a letter, and the Worker emails it to Webniw. */
-import { $, $$, on, still, flow, html, pic, wait } from './lib/dom.js';
-import { KIND, Q2, Q3, HAVE, LANG, WHEN, MAX, blank, clean, isEmail, plain } from './lib/brief.js';
-import { LANGUAGE, guess, letter, say, subject } from './lib/letter.js';
-const TO = 'contact@webniw.com';
-const GUESS = { 'Teaching online': 'academy', 'Selling online': 'store', 'Looking more professional': 'professional', 'Less time on admin': 'app', 'More clients': 'landing' };
+/* The project form: three short steps. The Worker emails the answers to Webniw; if that is not possible, the visitor's own email app does. */
+import { $, $$, on, still } from './lib/dom.js';
+import { KIND, blank, isEmail, plain } from './lib/brief.js';
+import { LANGUAGE, letter, subject } from './lib/letter.js';
 
-const A = blank(), KEY = 'webniw-brief'; let step = 0, dir = 1, state = ''; // state: '', sending, sent or failed
-try { Object.assign(A, JSON.parse(sessionStorage.getItem(KEY) || '{}')); } catch { /* a private window: start fresh */ }
-const P = new URLSearchParams(location.search); if (Object.hasOwn(KIND, P.get('for'))) { if (A.kind !== P.get('for')) { A.teach = ''; A.need = []; } A.kind = P.get('for'); if (P.get('teach')) A.teach = P.get('teach'); if (P.getAll('need').length) A.need = P.getAll('need'); const c = clean(A); A.teach = c.teach; A.need = c.need; step = A.teach ? 2 : 1; }
-const root = $('#q'), box = $('#q-s'), back = $('#q-back'), next = $('#q-next'), bar = $('#q-b'), keys = $('.q__k'), img = $('#q-i'), paper = $('#q-t'), LAST = 6;
+const TO = 'contact@webniw.com', KEY = 'webniw-project', A = blank(), form = $('#st'), steps = $$('.st__s', form), dots = $$('.st__d i', form), back = $('#st-back'), next = $('#st-next'), foot = $('.st__f', form), DONE = 3;
+let step = 0, busy = false, sent = false;
+try { const k = JSON.parse(sessionStorage.getItem(KEY) || '{}'); for (const n in A) if (typeof k[n] === 'string') A[n] = k[n]; } catch { /* a private window: start fresh */ }
+const want = new URLSearchParams(location.search).get('for'); if (Object.hasOwn(KIND, want)) { A.kind = want; step = 1; }
+const keep = () => { try { if (sent) sessionStorage.removeItem(KEY); else sessionStorage.setItem(KEY, JSON.stringify(A)); } catch { /* nothing to keep it in */ } };
 
-const draft = () => { const l = letter(A, (s) => `<mark>${html(s)}</mark>`, (w) => `<i class="gap" style="width:${w}rem"></i>`); return `<p>${l.text}</p>${l.more.map((x) => `<p>${x}</p>`).join('')}<p class="sig">${l.sig.join('<br>')}</p>`; };
-function dress() { const k = KIND[A.kind] || KIND.model; root.style.setProperty('--tone', `var(--${k[1]})`); root.style.setProperty('--on', k[1] === 'amber' ? 'var(--ink)' : '#fff'); root.classList.toggle('is-light', k[1] === 'amber'); $('meta[name=theme-color]').content = getComputedStyle(document.documentElement).getPropertyValue(`--${k[1]}`).trim() || '#a3082f'; const im = A.kind && k[2] ? pic(k[2]) : ''; if (im) { if (!img.src.endsWith(im)) { img.src = im; img.className = `is-${A.kind}`; if (!still) img.animate([{ transform: 'translateY(4rem) rotate(8deg)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 800, easing: 'cubic-bezier(.2,.8,.2,1)' }); } img.hidden = false; } else img.hidden = true; paper.innerHTML = draft(); try { if (state === 'sent') sessionStorage.removeItem(KEY); else sessionStorage.setItem(KEY, JSON.stringify(A)); } catch { /* nothing to keep it in */ } }
-
-const opts = (all, val, multi) => `<div class="q__o" role="group">${all.map((o, i) => { const [v, t] = Array.isArray(o) ? o : [o, o]; return `<button type="button" data-v="${html(v)}" aria-pressed="${multi ? val.includes(v) : val === v}"><kbd aria-hidden="true">${i + 1}</kbd>${html(say(t))}</button>`; }).join('')}</div>`;
-const many = (key, none) => { $$('.q__o button', box).forEach((b) => on(b, 'click', () => { const v = b.dataset.v; let a = A[key]; if (v === none) a = a.includes(v) ? [] : [v]; else a = a.includes(v) ? a.filter((x) => x !== v) : [...a.filter((x) => x !== none), v]; A[key] = a; $$('.q__o button', box).forEach((o) => o.setAttribute('aria-pressed', a.includes(o.dataset.v))); foot(); dress(); })); };
-const one = (key, after) => { $$('.q__o button', box).forEach((b) => on(b, 'click', async () => { const v = b.dataset.v; if (key === 'kind' && A.kind !== v) { A.teach = ''; A.need = []; } A[key] = v; $$('.q__o button', box).forEach((o) => o.setAttribute('aria-pressed', o === b)); dress(); foot(); if (after && after(v)) return; await wait(320); go(step + 1); })); };
-const S = [
-  () => { box.innerHTML = `<h1 tabindex="-1">What shall we build?</h1>${opts(Object.entries(KIND).map(([k, v]) => [k, v[0]]), A.kind)}`; one('kind'); },
-  () => { const [q, o] = Q2[A.kind]; box.innerHTML = `<h1 tabindex="-1">${say(q)}</h1>${opts(o, A.teach)}`; one('teach'); },
-  () => { const [q, o] = Q3[A.kind], g = A.kind === 'unsure' && GUESS[A.teach]; box.innerHTML = `<h1 tabindex="-1">${say(q)}</h1>${g ? `<p class="q__g">${guess(A.teach, g)} <button type="button" id="guess">Choose that</button></p>` : '<p class="lead">Choose as many as you like. Nothing is final.</p>'}${opts(o, A.need, true)}`; many('need', 'Not much yet'); on($('#guess'), 'click', () => { A.kind = g; A.teach = ''; A.need = []; dress(); go(1); }); },
-  () => { box.innerHTML = `<h1 tabindex="-1">What do you already have?</h1><p class="lead">If the answer is nothing, that is fine. We can make it all.</p>${opts(HAVE, A.have, true)}`; many('have', 'Nothing yet'); },
-  () => { box.innerHTML = `<h1 tabindex="-1">Which languages should it speak?</h1>${opts(LANG, A.lang, true)}`; many('lang'); },
-  () => { box.innerHTML = `<h1 tabindex="-1">When would you like it?</h1>${opts(WHEN, A.when)}<div class="q__d" ${A.when === 'For a date' ? '' : 'hidden'}><label for="q-date">Which date?</label><input class="in" id="q-date" type="date" value="${html(A.date)}"></div>`; one('when', (v) => { const d = v === 'For a date'; $('.q__d', box).hidden = !d; if (d) $('#q-date').focus(); return d; }); on($('#q-date'), 'input', (e) => { A.date = e.target.value; dress(); foot(); }); },
-  () => { box.innerHTML = `<h1 tabindex="-1">Last one. Who are we writing back to?</h1><form class="q__f" id="q-f" novalidate><div><label for="f-n">Your name</label><input class="in" id="f-n" data-k="name" maxlength="${MAX.name}" autocomplete="name" value="${html(A.name)}"><p class="err" hidden></p></div><div><label for="f-e">Your email</label><input class="in" id="f-e" data-k="email" maxlength="${MAX.email}" type="email" inputmode="email" autocomplete="email" value="${html(A.email)}"><p class="err" hidden></p></div><div class="wide"><label for="f-l">A link to your work or current site, if you have one</label><input class="in" id="f-l" data-k="link" maxlength="${MAX.link}" inputmode="url" value="${html(A.link)}"></div><div class="wide"><label for="f-o">Anything else?</label><textarea class="in" id="f-o" data-k="note" maxlength="${MAX.note}" rows="3">${html(A.note)}</textarea></div></form>`; $$('[data-k]', box).forEach((i) => on(i, 'input', () => { A[i.dataset.k] = i.value; if (i.hasAttribute('aria-invalid')) check(i); dress(); })); on($('#q-f'), 'submit', (e) => { e.preventDefault(); send(); }); },
-  () => {
-    const ok = state === 'sent', copy = '<button class="btn btn--ink" type="button" id="copy">Copy the letter</button>';
-    box.innerHTML = ok ? `<h1 tabindex="-1">Your letter is with us.</h1><p class="lead">Thank you, ${html(A.name.trim())}. We will reply to <b>${html(A.email.trim())}</b> within one working day.</p><div class="row"><a class="btn btn--white" href="/">Back to the website</a>${copy}</div><p class="q__m">Is that email wrong, or did you forget something? Write to us at <a href="mailto:${TO}">${TO}</a>.</p>`
-      : `<h1 tabindex="-1">It did not send.</h1><p class="lead">Something went wrong on our side or with the connection. Your letter is safe on this page.</p><div class="row"><button class="btn btn--white" type="button" id="retry">Try again</button><button class="btn btn--ink" type="button" id="mail">Send it from my email app</button></div><p class="q__m">You can also copy the letter and send it to <a href="mailto:${TO}">${TO}</a>.</p><div class="row">${copy}</div>`;
-    on($('#retry'), 'click', (e) => send(e.currentTarget)); on($('#mail'), 'click', mail); on($('#copy'), 'click', async (e) => { const b = e.currentTarget; try { await navigator.clipboard.writeText(plain(A, letter)); b.textContent = 'Copied'; } catch { b.textContent = 'Your browser blocked copying'; } await wait(2400); b.textContent = 'Copy the letter'; });
-  }
-];
-const ready = () => [A.kind, A.teach, A.need.length, A.have.length, A.lang.length, A.when && (A.when !== 'For a date' || A.date), true, true][step];
-function foot() { back.hidden = step === 0 || (step === 7 && state === 'sent'); const multi = [2, 3, 4].includes(step), done = !!ready(); next.hidden = step === 7; next.textContent = step === LAST ? 'Send it to Webniw' : multi && !done ? 'Skip this one' : 'Next'; if (step < 2 || step === 5) next.hidden = !done; keys.hidden = step >= LAST; bar.setAttribute('aria-valuenow', step); bar.firstElementChild.style.width = Math.min(1, (step + (step ? 0 : .04)) / 7) * 100 + '%'; }
-async function go(n, push = true) {
-  if (state === 'sent' && n !== 7) { Object.assign(A, blank()); state = ''; n = 0; } // a new letter starts from the beginning
-  if (n === 7 && !state) n = A.kind ? 6 : 0;
-  dir = n >= step ? 1 : -1; if (!still && box.childElementCount) await box.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translateX(${-2.5 * dir * flow}rem)` }], { duration: 170, easing: 'ease-in', fill: 'forwards' }).finished.then((a) => a.cancel());
-  step = n; S[step](); foot(); dress(); if (push) history.pushState({ step }, ''); if (!still) { box.animate([{ opacity: 0, transform: `translateX(${3 * dir * flow}rem)` }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }); $$('.q__o button', box).forEach((b, i) => b.animate([{ opacity: 0, transform: 'translateY(1.2rem)' }, { opacity: 1, transform: 'none' }], { duration: 420, delay: 60 + i * 34, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' })); } root.scrollIntoView({ block: 'start' }); $('h1', box).focus({ preventScroll: true });
+function show(n, push = true) {
+  const way = n < step ? -1 : 1; step = n; steps.forEach((s, i) => { s.hidden = i !== n; }); dots.forEach((d, i) => d.classList.toggle('is-on', i <= n));
+  form.dataset.kind = A.kind; foot.hidden = n === DONE; back.hidden = n === 0; next.hidden = n === 0 && !A.kind; next.querySelector('span').textContent = n === 2 ? 'Send' : 'Next';
+  const s = steps[n]; if (!still) s.animate([{ opacity: 0, transform: `translateX(${way * 2}rem)` }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });
+  if (push) history.pushState({ step }, ''); scrollTo({ top: 0, behavior: 'instant' }); $('h1', s).focus({ preventScroll: true });
 }
-function check(i) { const v = i.value.trim(), m = i.dataset.k === 'name' ? (v ? '' : 'Please add your name, so we know who to write to.') : !v ? 'Please add your email, so we can reply.' : isEmail(v) ? '' : 'This email looks incomplete. Please check it.'; const e = i.nextElementSibling; e.textContent = m; e.hidden = !m; if (m) { e.id = i.id + '-e'; i.setAttribute('aria-invalid', 'true'); i.setAttribute('aria-describedby', e.id); } else { i.removeAttribute('aria-invalid'); i.removeAttribute('aria-describedby'); } return !m; }
-function mail() { location.href = `mailto:${TO}?subject=${encodeURIComponent(subject(A))}&body=${encodeURIComponent(plain(A, letter).replace(/\n/g, '\r\n'))}`; }
-async function send(b = next) {
-  if (state === 'sending') return; if (step === LAST) { const bad = [$('#f-n'), $('#f-e')].filter((i) => !check(i)); if (bad.length) return bad[0].focus(); }
-  state = 'sending'; const was = b.textContent, off = (v) => $$('input,textarea', box).forEach((i) => { i.readOnly = v; }); b.textContent = 'Sending'; b.setAttribute('aria-disabled', 'true'); back.hidden = true; off(true);
-  let ok = false; try { const r = await fetch('/api/brief', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...A, site: LANGUAGE }), signal: AbortSignal.timeout(20000) }); ok = r.ok && (await r.json()).ok === true; } catch { /* offline, or too slow: the page says so */ }
-  b.textContent = was; b.removeAttribute('aria-disabled'); off(false); state = ok ? 'sent' : 'failed'; go(7, step !== 7);
+$$('input[name=kind]', form).forEach((r) => { r.checked = r.value === A.kind; on(r, 'change', () => { A.kind = r.value; keep(); next.hidden = false; form.dataset.kind = A.kind; }); on(r, 'click', (e) => { if (e.detail) setTimeout(() => step === 0 && show(1), still ? 0 : 260); }); });
+$$('input[name=when]', form).forEach((r) => { r.checked = r.value === A.when; on(r, 'change', () => { A.when = r.value; keep(); }); });
+$$('[data-k]', form).forEach((i) => { i.value = A[i.dataset.k]; on(i, 'input', () => { A[i.dataset.k] = i.value; if (i.hasAttribute('aria-invalid')) check(i); keep(); }); });
+
+function check(i) {
+  const v = i.value.trim(), m = i.dataset.k === 'name' ? (v ? '' : 'Please add your name.') : !v ? 'Please add your email, so we can reply.' : isEmail(v) ? '' : 'This email looks incomplete.', e = $(`#${i.id}-e`);
+  e.textContent = m; e.hidden = !m; if (m) { i.setAttribute('aria-invalid', 'true'); i.setAttribute('aria-describedby', e.id); } else { i.removeAttribute('aria-invalid'); i.removeAttribute('aria-describedby'); } return !m;
 }
-on(next, 'click', () => (step === LAST ? send() : go(step + 1))); on(back, 'click', () => go(step === 7 ? 6 : step - 1));
-addEventListener('popstate', (e) => { if (state !== 'sending') go(e.state?.step ?? 0, false); });
-addEventListener('keydown', (e) => { if (e.metaKey || e.ctrlKey || e.altKey || e.target.matches('input,textarea')) return; const b = $$('.q__o button', box)[+e.key - 1]; if (/^[1-9]$/.test(e.key) && b) { b.focus(); b.click(); } });
-history.replaceState({ step }, ''); S[step](); foot(); dress();
+const mail = () => `mailto:${TO}?subject=${encodeURIComponent(subject(A))}&body=${encodeURIComponent(plain(A, letter).replace(/\n/g, '\r\n'))}`;
+async function send() {
+  const bad = [$('#st-n'), $('#st-e')].filter((i) => !check(i)); if (bad.length) return bad[0].focus();
+  if (busy) return; busy = true; const label = next.querySelector('span'); label.textContent = 'Sending'; next.setAttribute('aria-disabled', 'true'); back.hidden = true;
+  let ok = false; try { const r = await fetch('/api/brief', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...A, site: LANGUAGE }), signal: AbortSignal.timeout(12000) }); ok = r.ok && (await r.json()).ok === true; } catch { /* offline, or too slow: their own email app is offered next */ }
+  busy = false; sent = ok; next.removeAttribute('aria-disabled'); keep();
+  $('#st-ok').hidden = !ok; $('#st-no').hidden = ok; $('#st-mail').href = mail(); $('#st-who').textContent = A.email.trim(); steps[DONE].classList.toggle('is-ok', ok); $('h1', steps[DONE]).textContent = ok ? 'Thank you. We will write to you soon.' : 'One last tap to send it.'; show(DONE);
+}
+on(form, 'submit', (e) => { e.preventDefault(); if (step === 2) send(); else if (step < 2 && A.kind) show(step + 1); });
+on(back, 'click', () => show(step - 1)); on($('#st-edit'), 'click', () => show(2));
+on($('#st-copy'), 'click', async (e) => { const b = e.currentTarget, was = b.textContent; try { await navigator.clipboard.writeText(`${plain(A, letter)}`); b.textContent = 'Copied'; } catch { b.textContent = 'Your browser blocked copying'; } setTimeout(() => { b.textContent = was; }, 2400); });
+addEventListener('popstate', (e) => { const n = e.state?.step ?? 0; if (!busy) show(sent || n === DONE ? (sent ? DONE : 2) : n, false); });
+history.replaceState({ step }, ''); show(step, false); form.classList.add('is-ready');

@@ -1,76 +1,58 @@
-<!--{"title":"Portfolio websites for models. Webniw","description":"Your book, your sizes, your experience and a 3D figure built to your measurements, on one page you can send to any agency. Comp card, booking and private links included.","og":"Everything a casting director asks for","body":"on-tone models","theme":"#a3082f","scripts":["models"],"ld":{"@context":"https://schema.org","@type":"Service","name":"Model portfolio websites","serviceType":"Portfolio website design","url":"https://webniw.com/models","provider":{"@type":"Organization","name":"Webniw","url":"https://webniw.com/"}}}-->
-<section class="stage mo" aria-labelledby="h">
-  <div class="mo__gl gl" id="fig"><img class="gl__still" src="/assets/img/still-models.webp" alt="" width="700" height="941" fetchpriority="high" decoding="async"><canvas tabindex="0" role="img" aria-label="A 3D figure with the sizes you choose. Drag, or use the left and right arrow keys, to turn it."></canvas>
-    <svg class="mo__lines" aria-hidden="true"></svg>
-    <span class="mo__tag" data-t="height" aria-hidden="true"></span><span class="mo__tag" data-t="shoulders" aria-hidden="true"></span><span class="mo__tag" data-t="bust" aria-hidden="true"></span><span class="mo__tag" data-t="waist" aria-hidden="true"></span><span class="mo__tag" data-t="hips" aria-hidden="true"></span><span class="mo__tag" data-t="inseam" aria-hidden="true"></span>
-  </div>
-  <div class="wrap mo__in">
-    <div class="mo__t"><h1 id="h">Everything a casting director asks for.</h1><p class="lead">Your book, your sizes, your experience and a 3D figure built to your own measurements, on one page.</p><div class="row"><a class="btn btn--white" href="/start?for=model">Build my portfolio</a><a class="btn btn--ink" href="#book">See a sample</a></div></div>
-    <form class="mo__c" id="sizes" aria-label="Set your sizes">
-      <div class="mo__h"><div class="seg" role="group" aria-label="Figure" id="sex"><button type="button" aria-pressed="true" data-v="female">Woman</button><button type="button" aria-pressed="false" data-v="male">Man</button></div><div class="seg" role="group" aria-label="Units" id="unit"><button type="button" aria-pressed="true" data-v="cm">cm</button><button type="button" aria-pressed="false" data-v="in">in</button></div></div>
-      <div class="mo__s" id="sliders"></div>
-      <div class="mo__l"><fieldset><legend>Skin</legend><div class="sw" id="skin"></div></fieldset><fieldset><legend>Hair</legend><div class="sw" id="hair"></div></fieldset></div>
-    </form>
-  </div>
-  <p class="mo__z" id="dress" role="status"></p>
-</section>
-
-<section class="sec cc" aria-labelledby="cc-h">
-  <div class="wrap cc__g">
-    <div><h2 id="cc-h">Your comp card writes itself.</h2><p class="lead">It uses the sizes you set above. Change one, and the card, the page and the PDF change with it. No more sending last year’s numbers.</p>
-      <label class="cc__l" for="cc-n">Name on the card</label><input class="in" id="cc-n" maxlength="26" value="Imane Sefrioui" autocomplete="off" spellcheck="false">
-      <div class="row"><button class="btn" type="button" id="cc-d">Download the card</button></div></div>
-    <div class="cc__c" id="cc-c"><canvas width="1800" height="1260" role="img" aria-label="A sample comp card with your sizes"></canvas></div>
-  </div>
-</section>
-
-<section class="sec book" id="book" aria-labelledby="book-h">
-  <div class="wrap"><div class="book__h"><h2 id="book-h">The book comes first.</h2><div class="seg" id="book-k" role="group" aria-label="Show"><button type="button" aria-pressed="true" data-k="all">All</button><button type="button" aria-pressed="false" data-k="campaign">Campaign</button><button type="button" aria-pressed="false" data-k="runway">Runway</button><button type="button" aria-pressed="false" data-k="beauty">Beauty</button></div></div>
-    <div class="book__g" id="book-g">
-      <figure data-k="beauty"><img src="/assets/img/ed-profile.webp" alt="Profile portrait against pale grey, hair in a low knot, one large gold hoop earring" width="880" height="1100" loading="lazy"><figcaption>Gold, study one</figcaption></figure>
-      <figure data-k="runway"><img src="/assets/img/ed-gown.webp" alt="Seen from behind in a floor-length ruby cape on a ruby background" width="880" height="1100" loading="lazy"><figcaption>Closing look</figcaption></figure>
-      <figure data-k="campaign"><img src="/assets/img/ed-emerald.webp" alt="Saffron drape on a deep green background, eyes closed" width="880" height="1100" loading="lazy"><figcaption>Saffron</figcaption></figure>
-      <figure data-k="campaign"><img src="/assets/img/ed-cape.webp" alt="White cape over a black suit on a blue background" width="880" height="1100" loading="lazy"><figcaption>Blue room</figcaption></figure>
-      <figure data-k="runway"><img src="/assets/img/ed-amber.webp" alt="Long dark coat on an amber background" width="880" height="1100" loading="lazy"><figcaption>Opening look</figcaption></figure>
-      <figure data-k="beauty"><img src="/assets/img/ed-bronze.webp" alt="Profile portrait against dark brown" width="880" height="1100" loading="lazy"><figcaption>Bronze, study four</figcaption></figure>
+<!--{"title":"Portfolios for models. Webniw","description":"Your model card, your book, your past work and a booking system, on your own website. We put in every detail about you.","og":"Everything about you, on one page","scripts":["models"],"theme":"#b3093a"}-->
+<section class="hero hero--ruby mo">
+  <div class="wrap hero__in">
+    <div class="hero__t"><h1>Everything about you, on one page.</h1><p class="lead">Your card, your book, your bookings.</p><div class="row"><a class="btn btn--white" href="/start?for=model">Start my portfolio</a><a class="btn btn--glass" href="#make">See what we make</a></div></div>
+    <div class="hero__v mo__v" id="fig">
+      <p class="sr">A 3D model turning slowly, with the details we put on your page: height 176 cm, bust 84, waist 62, hips 90, black hair, brown eyes, shoe size 39.</p>
+      <div class="mo__b" aria-hidden="true"><img class="mo__s" src="/assets/img/still-models.webp" alt="" width="900" height="900" fetchpriority="high"><canvas></canvas><svg class="mo__l"></svg>
+        <p class="mo__t" data-t="hair"><small>Hair</small><b>Black</b></p><p class="mo__t" data-t="height"><small>Height</small><b>176 cm</b></p><p class="mo__t" data-t="shoes"><small>Shoes</small><b>39</b></p>
+        <p class="mo__t" data-t="eyes"><small>Eyes</small><b>Brown</b></p><p class="mo__t" data-t="bust"><small>Bust</small><b>84 cm</b></p><p class="mo__t" data-t="waist"><small>Waist</small><b>62 cm</b></p><p class="mo__t" data-t="hips"><small>Hips</small><b>90 cm</b></p></div>
     </div>
-    <p class="fine">Sample book made in our studio. Yours will use your own photographs, full size and never cropped by an app.</p>
+  </div>
+</section>
+
+<section class="sec" id="make" aria-labelledby="mk-h">
+  <div class="wrap">
+    <div class="head" data-in><h2 id="mk-h">What we make for you</h2></div>
+    <ul class="made">
+      <li data-in data-live><div class="made__v made__v--card" aria-hidden="true"><div class="flip"><div class="flip__in">
+        <div class="flip__f"><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"><p>Imane Sefrioui</p></div>
+        <div class="flip__k"><div><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-bronze.webp" alt="" loading="lazy" width="880" height="1100"></div><p class="flip__n">Imane Sefrioui</p><dl><div><dt>Height</dt><dd>176</dd></div><div><dt>Bust</dt><dd>84</dd></div><div><dt>Waist</dt><dd>62</dd></div><div><dt>Hips</dt><dd>90</dd></div><div><dt>Shoes</dt><dd>39</dd></div><div><dt>Eyes</dt><dd>Brown</dd></div></dl></div>
+      </div></div><p class="made__c made__c1">{{i:download}}PDF</p><p class="made__c made__c2">{{i:check}}Sent to the agency</p></div><h3>Your model card</h3><p>Front and back, ready to print, download or send.</p></li>
+      <li data-in data-live style="--i:1"><div class="made__v made__v--book" aria-hidden="true"><div class="mag"><div class="mag__l"><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"></div><div class="mag__r"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"></div><div class="mag__p"><div><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"></div><div><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"></div></div></div></div><h3>Your model book</h3><p>Your best photos, chosen and laid out page by page.</p></li>
+    </ul>
   </div>
 </section>
 
 <section class="sec xp" aria-labelledby="xp-h">
-  <div class="wrap xp__g">
-    <div class="xp__p" aria-hidden="true"><img id="xp-i" src="/assets/img/ed-emerald.webp" alt="" width="880" height="1100" loading="lazy"></div>
-    <div><h2 id="xp-h">Then, the people who booked you.</h2>
-      <ul class="xp__l" id="xp-l">
-        <li><button type="button" data-i="ed-emerald" aria-pressed="true"><span>2026</span><b>Atelier Zerhoun</b><span>Autumn campaign, Marrakech</span></button></li>
-        <li><button type="button" data-i="ed-gown" aria-pressed="false"><span>2026</span><b>Maison Verdane</b><span>Couture show, closing look, Paris</span></button></li>
-        <li><button type="button" data-i="ed-profile" aria-pressed="false"><span>2025</span><b>Oriane Jewellery</b><span>Lookbook, Casablanca</span></button></li>
-        <li><button type="button" data-i="ed-amber" aria-pressed="false"><span>2025</span><b>Halden Studio</b><span>Ready-to-wear show, Milan</span></button></li>
-        <li><button type="button" data-i="ed-cape" aria-pressed="false"><span>2024</span><b>Revue Oblique</b><span>Editorial, eight pages, Lisbon</span></button></li>
-      </ul></div>
+  <div class="wrap">
+    <div class="head" data-in><h2 id="xp-h">All your past work, in one place</h2><p class="lead">Every show, campaign and shoot, with its photos and credits.</p></div>
+    <div class="xp__in" id="work" data-in>
+      <div class="xp__l" role="group" aria-label="Past work">
+        <button type="button" data-turn aria-pressed="true"><i>2026</i><span><b>Maison Safran</b><small>Runway, Casablanca</small></span></button>
+        <button type="button" data-turn aria-pressed="false"><i>2025</i><span><b>Atelier Nord</b><small>Campaign, Paris</small></span></button>
+        <button type="button" data-turn aria-pressed="false"><i>2025</i><span><b>Revue Ocre</b><small>Editorial, Milan</small></span></button>
+        <button type="button" data-turn aria-pressed="false"><i>2024</i><span><b>Studio Lin</b><small>Lookbook, Marrakech</small></span></button>
+      </div>
+      <div class="xp__v" aria-hidden="true">
+        <div class="xp__p is-on" data-panel><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"><dl><div><dt>Job</dt><dd>Runway</dd></div><div><dt>Role</dt><dd>Opening look</dd></div><div><dt>Photos</dt><dd>12</dd></div></dl></div>
+        <div class="xp__p" data-panel><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-bronze.webp" alt="" loading="lazy" width="880" height="1100"><dl><div><dt>Job</dt><dd>Campaign</dd></div><div><dt>Role</dt><dd>Lead model</dd></div><div><dt>Photos</dt><dd>8</dd></div></dl></div>
+        <div class="xp__p" data-panel><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><dl><div><dt>Job</dt><dd>Editorial</dd></div><div><dt>Role</dt><dd>Cover story</dd></div><div><dt>Photos</dt><dd>6</dd></div></dl></div>
+        <div class="xp__p" data-panel><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"><dl><div><dt>Job</dt><dd>Lookbook</dd></div><div><dt>Role</dt><dd>14 looks</dd></div><div><dt>Photos</dt><dd>28</dd></div></dl></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="sec pv" aria-labelledby="pv-h">
-  <div class="wrap pv__g">
-    <div><h2 id="pv-h">You decide who sees what.</h2><p class="lead">Your sizes and digitals are nobody’s business until you say so. Send agencies a private link and close it whenever you like.</p><div class="seg" id="pv-k" role="group" aria-label="View the page as"><button type="button" aria-pressed="true" data-k="0">Anyone</button><button type="button" aria-pressed="false" data-k="1">Agency link</button><button type="button" aria-pressed="false" data-k="2">You</button></div></div>
-    <dl class="pv__l" id="pv-l" aria-live="polite">
-      <div data-m="0"><dt>Name and book</dt><dd>Imane Sefrioui, 24 photographs</dd></div>
-      <div data-m="0"><dt>Height</dt><dd>176 cm</dd></div>
-      <div data-m="1"><dt>Full sizes</dt><dd>84, 62, 90, shoes 39</dd></div>
-      <div data-m="1"><dt>Digitals</dt><dd>6 photographs, 2 December</dd></div>
-      <div data-m="1"><dt>3D figure</dt><dd>Open to turn</dd></div>
-      <div data-m="2"><dt>Phone number</dt><dd>Only after you accept a job</dd></div>
-      <div data-m="2"><dt>Who opened the link</dt><dd>3 agencies this week</dd></div>
-    </dl>
+<section class="sec sec--mist" aria-labelledby="bk-h">
+  <div class="wrap bk">
+    <div class="bk__t"><div class="head" data-in><h2 id="bk-h">We build your booking system</h2><p class="lead">Clients book you from your own page.</p></div>
+      <ol class="bk__s"><li data-in style="--i:0">{{i:calendar-days}}<span>They pick a free date</span></li><li data-in style="--i:1">{{i:bell}}<span>You get the request</span></li><li data-in style="--i:2">{{i:check}}<span>You accept with one tap</span></li></ol></div>
+    <div class="bk__v" data-in data-live aria-hidden="true">
+      <div class="phone"><div class="phone__in"><div class="ui ub"><p class="ub__h"><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"><span><b>Imane Sefrioui</b><small>Book a date</small></span></p><p class="ub__m">June</p><ol class="ub__c"><li class="no">8</li><li class="no">9</li><li>10</li><li>11</li><li>12</li><li class="no">13</li><li class="no">14</li><li>15</li><li class="is-on">16</li><li class="is-on">17</li><li>18</li><li class="no">19</li><li>20</li><li>21</li></ol><p class="ub__k"><span>Runway</span><span class="is-on">Campaign</span><span>Fitting</span></p><p class="ub__b">Send request</p></div></div></div>
+      <div class="phone phone--2"><div class="phone__in"><div class="ui ub"><p class="ub__h ub__h--me"><b>Requests</b><i>1</i></p><div class="ub__r"><small>Atelier Nord</small><b>Campaign, Paris</b><p>{{i:calendar-days}}16 and 17 June</p><p>{{i:clock}}09:00 to 17:00</p><div><span>Decline</span><span class="is-on">Accept</span></div></div><p class="ub__ok">{{i:circle-check}}<span>Booked. Your calendar is up to date.</span></p><p class="ub__m">Coming up</p><p class="ub__u"><b>21</b><span>Fitting<small>Studio Lin</small></span></p><p class="ub__u"><b>28</b><span>Runway<small>Maison Safran</small></span></p></div></div></div>
+    </div>
   </div>
 </section>
 
-<section class="stage bk" aria-labelledby="bk-h">
-  <div class="wrap bk__g">
-    <div><h2 id="bk-h">And a way to book you.</h2><p class="lead">Clients see which days are free and ask for them. You accept, or say no with one tap. Try choosing two days.</p><p class="bk__s" id="bk-s" role="status">No days chosen yet.</p><button class="btn btn--ink" type="button" id="bk-b" disabled>Ask for these days</button></div>
-    <div class="cal"><p class="cal__m">January 2027</p><div class="cal__g" id="cal"></div><p class="cal__k"><span class="k k--b"></span>Booked<span class="k k--o"></span>On option<span class="k"></span>Free</p></div>
-  </div>
-</section>
-{{>ask-one kind=model|label=Build my portfolio|title=Shall we build your book?|text=Bring your photos and your sizes. We take care of the rest.}}
+{{>cta title=Shall we work together?|text=Tell us about you. We reply within one working day.|for=?for=model|label=Start my portfolio}}

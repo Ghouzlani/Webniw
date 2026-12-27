@@ -1,39 +1,40 @@
-<!--{"title":"Portfolio websites for professionals and academics. Webniw","description":"A personal website for doctors, lawyers, architects and researchers, with certificates people can open and download, papers with one-tap citations, and pages in French, English and Arabic.","og":"When someone looks you up, this is what they find","body":"on-tone pro","theme":"#16307a","scripts":["professionals"],"ld":{"@context":"https://schema.org","@type":"Service","name":"Professional and academic portfolio websites","serviceType":"Portfolio website design","url":"https://webniw.com/professionals","provider":{"@type":"Organization","name":"Webniw","url":"https://webniw.com/"}}}-->
-<section class="stage pr" aria-labelledby="h">
-  <div class="wrap pr__in">
-    <div class="pr__t"><h1 id="h">When someone looks you up, this is what they find.</h1><div><p class="lead">A site with your experience, your certificates and your languages, so people can check your work and then call you.</p><div class="row"><a class="btn btn--white" href="/start?for=professional">Start my portfolio</a><a class="btn btn--ink" href="#certificates">Open a certificate</a></div></div></div>
-    <div class="pr__c"><div class="seg seg--on" id="job" role="group" aria-label="Profession"><button type="button" aria-pressed="true" data-k="doctor">Doctor</button><button type="button" aria-pressed="false" data-k="lawyer">Lawyer</button><button type="button" aria-pressed="false" data-k="architect">Architect</button><button type="button" aria-pressed="false" data-k="researcher">Researcher</button></div><div class="seg seg--on" id="lang" role="group" aria-label="Language of the sample site"><button type="button" aria-pressed="false" data-k="fr" lang="fr">Français</button><button type="button" aria-pressed="true" data-k="en">English</button><button type="button" aria-pressed="false" data-k="ar" lang="ar">العربية</button></div></div>
-    <div class="pr__s"><div class="win" id="site"><div class="win__bar"><span class="win__url" data-u></span></div><div class="ps" id="ps" aria-live="polite"></div></div><div class="pr__gl gl" id="dip"><img class="gl__still" src="/assets/img/still-professionals.webp" alt="" width="768" height="700" fetchpriority="high" decoding="async"><canvas tabindex="0" role="img" aria-label="A certificate in 3D. Drag to turn it."></canvas></div></div>
+<!--{"title":"Websites for teachers, lawyers, architects and freelancers. Webniw","description":"A website where clients find you, read your reviews and book you. You can even teach from it.","og":"Get found. Get booked.","scripts":["professionals"]}-->
+<section class="hero hh">
+  <div class="wrap hero__in">
+    <div class="hero__t"><h1>Get found. Get&nbsp;booked.</h1><p class="lead">A website for everyone who offers a service.</p><div class="row"><a class="btn" href="/start?for=professional">Start my website</a><a class="btn btn--line" href="#does">See what it does</a></div></div>
+    <div class="hero__v hh__v" id="deck">
+      <p class="sr">Four example websites: a teacher, a lawyer, an architect and a yoga coach. Each one shows the services, the reviews and a calendar for booking.</p>
+      <div class="hh__stage" aria-hidden="true" data-live>
+        <div class="hh__one is-on" data-panel>{{>win--big url=karimbennis.com}}{{>ui-pro name=Karim Bennis|look=up--teach|job=English teacher|line=Speak English without being afraid of it.|quote=I passed my interview in English.|who=Salma I.|pic=pro-desk}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Karim Bennis|look=up--teach|job=English teacher|line=Speak English without being afraid of it.|quote=I passed my interview in English.|who=Salma I.|pic=pro-desk}}</div></div></div>
+        <div class="hh__one" data-panel>{{>win--big url=linaberrada.com}}{{>ui-pro name=Lina Berrada|look=up--law|job=Lawyer|line=Clear legal advice, from the first call.|quote=She explained everything in plain words.|who=Omar T.|pic=pro-law}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Lina Berrada|look=up--law|job=Lawyer|line=Clear legal advice, from the first call.|quote=She explained everything in plain words.|who=Omar T.|pic=pro-law}}</div></div></div>
+        <div class="hh__one" data-panel>{{>win--big url=adamtazi.com}}{{>ui-pro name=Adam Tazi|look=up--arch|job=Architect|line=Homes drawn around the way you live.|quote=He listened, then he drew.|who=Nadia E.|pic=pro-building}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Adam Tazi|look=up--arch|job=Architect|line=Homes drawn around the way you live.|quote=He listened, then he drew.|who=Nadia E.|pic=pro-building}}</div></div></div>
+        <div class="hh__one" data-panel>{{>win--big url=nadiaelamrani.com}}{{>ui-pro name=Nadia El Amrani|look=up--coach|job=Yoga coach|line=Breathe, stretch and start again.|quote=The best hour of my week.|who=Hiba K.|pic=pro-yoga}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Nadia El Amrani|look=up--coach|job=Yoga coach|line=Breathe, stretch and start again.|quote=The best hour of my week.|who=Hiba K.|pic=pro-yoga}}</div></div></div>
+      </div>
+      <div class="pills" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Teacher</button><button type="button" data-turn aria-pressed="false">Lawyer</button><button type="button" data-turn aria-pressed="false">Architect</button><button type="button" data-turn aria-pressed="false">Coach</button><button class="pills__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
+    </div>
   </div>
 </section>
 
-<section class="sec ct" id="certificates" aria-labelledby="ct-h">
+<section class="sec sec--mist" id="does" aria-labelledby="do-h">
   <div class="wrap">
-    <div class="head"><h2 id="ct-h">Certificates that people can open.</h2><p class="lead">Each one opens full size, says who issued it and downloads as a PDF. Try any of these four.</p></div>
-    <ul class="ct__g" id="ct-g"></ul>
-  </div>
-  <dialog class="dlg" id="dlg" aria-labelledby="dlg-h"><div class="dlg__in"><canvas width="1600" height="1152"></canvas><div class="dlg__t"><h3 id="dlg-h"></h3><dl><div><dt>Issued by</dt><dd data-by></dd></div><div><dt>Date</dt><dd data-on></dd></div><div><dt>Number</dt><dd data-no></dd></div></dl><button class="btn btn--tone" type="button" data-dl>Download the PDF</button><button class="btn btn--white" type="button" data-x>Close</button><p class="fine">A sample. The people and institutes are fictional.</p></div></div></dialog>
-</section>
-
-<section class="sec pa" aria-labelledby="pa-h">
-  <div class="wrap pa__g">
-    <div><h2 id="pa-h">Papers, with the citation ready.</h2><p class="lead">For researchers and lecturers: publications, talks and teaching, kept in order. A reader copies the citation in one tap.</p><div class="seg" id="pa-k" role="group" aria-label="Citation style"><button type="button" aria-pressed="true" data-k="apa">APA</button><button type="button" aria-pressed="false" data-k="mla">MLA</button><button type="button" aria-pressed="false" data-k="bib">BibTeX</button></div></div>
-    <ul class="pa__l" id="pa-l"></ul>
+    <div class="head" data-in><h2 id="do-h">It works while you work</h2></div>
+    <ul class="does">
+      <li class="does__1" data-in data-live><div aria-hidden="true"><div class="does__cal"><b>March</b><ol><li>9</li><li>10</li><li>11</li><li class="is-on">12</li><li>13</li></ol><p><span>09:00</span><span class="is-on">10:30</span><span>14:00</span><span>16:30</span></p></div><p class="does__ok">{{i:calendar-check}}<span><b>New booking</b><small>Thursday, 10:30</small></span></p><p class="does__rm">{{i:bell}}<span>Reminder sent to your client</span></p></div><h3>Clients book you online</h3></li>
+      <li class="does__2" data-in data-live style="--i:1"><div aria-hidden="true"><figure><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>“She explained everything in plain words.”</blockquote><figcaption>Omar T.</figcaption></figure><figure><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>“I passed my interview in English.”</blockquote><figcaption>Salma I.</figcaption></figure><figure><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>“He listened, then he drew.”</blockquote><figcaption>Nadia E.</figcaption></figure></div><h3>Your reviews speak for you</h3></li>
+      <li class="does__3" data-in data-live><div aria-hidden="true"><p class="say say--in">Are you free on Thursday?</p><p class="say say--out">Yes, at 10:30.{{i:check}}</p></div><h3>They write to you directly</h3></li>
+      <li class="does__4" data-in data-live style="--i:1"><div aria-hidden="true"><p><span>First meeting<small>30 minutes</small></span><b>300 MAD</b></p><p class="is-on"><span>Consultation<small>1 hour</small></span><b>600 MAD</b></p></div><h3>Your services and prices</h3></li>
+      <li class="does__5" data-in data-live style="--i:2"><div aria-hidden="true"><p>{{i:credit-card}}<b>600 MAD</b></p><span>{{i:circle-check}}Paid</span></div><h3>Payment online, if you want it</h3></li>
+    </ul>
   </div>
 </section>
 
-<section class="stage au" aria-labelledby="au-h">
-  <div class="wrap au__g">
-    <div><h2 id="au-h">One career, three readers.</h2><p class="lead">A recruiter, a client and a university look for different things. Your site can greet each of them with the right part first.</p><div class="seg seg--on" id="au-k" role="group" aria-label="Who is reading"><button type="button" aria-pressed="true" data-k="0">A recruiter</button><button type="button" aria-pressed="false" data-k="1">A client</button><button type="button" aria-pressed="false" data-k="2">A university</button></div></div>
-    <ol class="au__l" id="au-l">
-      <li data-o="0,3,3"><b>Head of cardiology</b><span>Atlas Clinic, since 2021</span></li>
-      <li data-o="1,5,5"><b>Team of fourteen</b><span>Hired and trained nine of them</span></li>
-      <li data-o="5,0,4"><b>Book a consultation</b><span>Next free time: Tuesday, 10:30</span></li>
-      <li data-o="4,1,6"><b>What patients say</b><span>Twenty-six letters, shared with permission</span></li>
-      <li data-o="3,4,0"><b>Eleven publications</b><span>Four as first author</span></li>
-      <li data-o="2,2,2"><b>Certificates</b><span>Four, all open to check</span></li>
-      <li data-o="6,6,1"><b>Teaching</b><span>Second-year anatomy, two groups</span></li>
-    </ol>
+<section class="sec" aria-labelledby="te-h">
+  <div class="wrap tch">
+    <div class="tch__t"><div class="head" data-in><h2 id="te-h">Do you teach? Teach from your website.</h2><p class="lead">Your students get their own space, with your name on it.</p></div><ul class="bk__s"><li data-in style="--i:0">{{i:video}}<span>Live lessons</span></li><li data-in style="--i:1">{{i:file-text}}<span>Exercises and files</span></li><li data-in style="--i:2">{{i:trending-up}}<span>Progress for each student</span></li></ul></div>
+    <div class="tch__v" data-in data-live aria-hidden="true">{{>win url=karimbennis.com}}{{>ui-lesson}}</div></div></div>
   </div>
 </section>
-{{>ask-one kind=professional|label=Build my site|title=Let’s put your name to work.|text=Six short questions, and you can answer most of them with one tap.}}
+
+<section class="mq" aria-labelledby="mq-h"><h2 class="sr" id="mq-h">Who it is for</h2><div class="mq__in" data-live><ul><li>Teachers</li><li>Lawyers</li><li>Architects</li><li>Doctors</li><li>Coaches</li><li>Consultants</li><li>Photographers</li><li>Therapists</li><li>Designers</li><li>Accountants</li></ul><ul aria-hidden="true"><li>Teachers</li><li>Lawyers</li><li>Architects</li><li>Doctors</li><li>Coaches</li><li>Consultants</li><li>Photographers</li><li>Therapists</li><li>Designers</li><li>Accountants</li></ul></div></section>
+
+{{>cta title=Ready to welcome new clients?|text=Tell us what you do. We reply within one working day.|for=?for=professional|label=Start my website}}

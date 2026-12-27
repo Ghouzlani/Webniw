@@ -1,14 +1,10 @@
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-/* the language of the page, and the way it is read: 1 to the right, -1 to the left */
-/* a picture with words in it has its own copy in each language (build.mjs lists them) */
-export const pic = (n) => `/assets/img/${n}${TRANSLATED.includes(n) ? `.${lang}` : ''}.webp`;
-export const lang = document.documentElement.lang || 'en', rtl = document.documentElement.dir === 'rtl', flow = rtl ? -1 : 1;
-/* wait for a font before drawing with it; Arabic letters come from Alexandria */
-export const face = (f) => Promise.all([document.fonts.load(f), rtl && document.fonts.load(f.replace(/"[^"]+"/, '"Alexandria"'), 'ع')]);
+/* the language of the page */
+export const lang = document.documentElement.lang || 'en';
 export const num = (n) => (lang === 'en' ? n.toLocaleString('en-US') : n.toLocaleString('en-US').replaceAll(',', '\u00a0'));
-export const day = (d) => d.toLocaleDateString({ fr: 'fr-FR', ar: 'ar-MA' }[lang] || 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+export const day = (d) => d.toLocaleDateString({ fr: 'fr-FR' }[lang] || 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 export const on = (el, ev, fn, o) => (el && el.addEventListener(ev, fn, o), el);
 export const seen = (el, fn, o = { threshold: .25 }) => { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); fn(); } }, o); io.observe(el); };
 export const press = (group, b) => $$('button', group).forEach((o) => o.setAttribute(o.hasAttribute('aria-selected') ? 'aria-selected' : 'aria-pressed', o === b));

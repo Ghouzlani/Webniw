@@ -1,42 +1,54 @@
-import { $, $$, on, still, num as money, press, flow, wait } from './lib/dom.js';
+import { $, $$, on, still, num, press, html } from './lib/dom.js';
+import { turner } from './lib/turns.js';
+turner($('#deck'), { every: 5000 });
 
-const C = { saffron: ['Saffron', '#d4860f'], ruby: ['Ruby', '#8e0a28'], bottle: ['Bottle', '#0d4a3f'], ink: ['Ink', '#16181f'], bone: ['Bone', '#d9d0c2'] }; let color = 'ruby', bag = null, spin = null;
-/* ---------- the bag ---------- */
-const col = $('#col'); col.innerHTML = Object.entries(C).map(([k, [n, c]]) => `<label><input type="radio" name="col" value="${k}" ${k === color ? 'checked' : ''}><span style="--c:${c}">${n}</span></label>`).join('');
-on(col, 'change', (e) => { color = e.target.value; bag?.paint(color); if (spin && !still) spin.goal += .9; customer(); });
-let hop = 0; const say = $('#add-s'); on($('#add'), 'click', async (e) => { hop = 1; const b = e.currentTarget; b.textContent = 'Added'; say.innerHTML = `One bag in ${C[color][0].toLowerCase()}. <a href="#order">Go to the checkout</a>`; step = 1; customer(); await wait(1800); b.textContent = 'Add to bag'; });
-(async () => {
-  const S = await import('./three/studio.js'), box = $('#bag'); if (!S.hasGL()) return;
-  const { createBag } = await import('./three/bag.js'), cv = $('canvas', box); bag = await createBag({ color }); const st = new S.Studio(cv, { fov: 24, tone: '#e0a94a', light: 1.5, front: .9, shadow: true, dpr: 2 }); st.key(-1.4, 2.2, 2.2, 1.9, .5); const fl = st.floor(6, .22), sh = S.shade(.55, .34, .6, '#4a2c00'); st.scene.add(bag.root, sh); spin = S.turnable(cv, { start: .52, drift: .16, tilt: .3 });
-  st.onFit((w, h) => { const wide = innerWidth > 992, d = wide ? 1.16 : 1.0 / Math.min(1, (w / h) / 1.0); st.camera.position.set(0, .34, d); st.camera.lookAt(0, .150, 0); st.camera.setViewOffset(w, h, wide ? -w * .19 * flow : 0, wide ? h * .0 : 0, w, h); st.d = d; });
-  let t0 = null, calm = still; st.onTick((dt, t) => { if (t0 === null) { t0 = t; calm ||= S.waited(box); } const i = calm ? 1 : 1 - Math.pow(1 - S.clamp((t - t0) / 1.6, 0, 1), 4); hop = S.damp(hop, 0, 2.6, dt); const y = Math.sin(Math.min(1, 1 - hop) * Math.PI) * (hop > .02 ? .05 : 0) + (1 - i) * .5; bag.root.position.y = y; bag.root.rotation.y = spin.update(dt) + (1 - i) * 3; sh.material.opacity = .6 * (1 - Math.min(1, y * 5)); st.camera.position.y = .34 + spin.tilt * .9; st.camera.lookAt(0, .150, 0); if (!box.classList.contains('is-live')) { box.classList.add('is-live'); window.READY = 1; } });
-})();
+/* ---------- a small store that works ---------- */
+const GOODS = [['chair', 'Tilda chair', 890, 'seat'], ['pendant', 'Copper pendant', 1150, 'lamp'], ['cups', 'Stoneware cups', 280, 'deco'], ['lamp', 'Reading lamp', 640, 'lamp'], ['sofa', 'Forest sofa', 7900, 'seat'], ['plant', 'Little aloe', 150, 'deco'], ['stool', 'Ash stool', 450, 'seat'], ['vases', 'Clay vases', 320, 'deco']].map(([id, name, price, kind]) => ({ id, name, price, kind }));
+const icon = { plus: '<path d="M5 12h14M12 5v14"/>', minus: '<path d="M5 12h14"/>', x: '<path d="M18 6 6 18M6 6l12 12"/>', check: '<path d="M20 6 9 17l-5-5"/>', box: '<path d="m7.500 4.270 9 5.150M21 8a2 2 0 0 0-1-1.730l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.730l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16ZM3.300 7l8.700 5 8.700-5M12 22V12"/>' }, svg = (n) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${icon[n]}</svg>`;
+const goods = $('#goods'), drawer = $('#drawer'), bagB = $('#bag-b'), bagN = $('#bag-n'), say = $('#shop-say'), basket = new Map(), mad = (n) => `${num(n)} MAD`;
+let pay = 'card', sold = 3650, order = 1041;
+const total = () => [...basket].reduce((a, [id, n]) => a + GOODS.find((g) => g.id === id).price * n, 0), count = () => [...basket.values()].reduce((a, b) => a + b, 0);
 
-/* ---------- both sides of one order ---------- */
-let step = 0, pay = 'Card', stock = 6, orders = [], num = 1041; const cu = $('#cu'), ow = $('#ow'), chip = () => `<i class="cu__i" style="--c:${C[color][1]}"></i>`;
-const move = (el) => !still && el.animate([{ opacity: 0, transform: `translateX(${1.6 * flow}rem)` }, { opacity: 1, transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.2,.8,.2,1)' });
-function customer(anim) {
-  const n = C[color][0], last = orders[0];
-  cu.innerHTML = step === 0 ? `<header><b>Your store</b></header><div class="cu__h" style="--c:${C[color][1]}"><img src="/assets/img/${color === 'saffron' ? 'bag' : 'bag-ruby'}.webp" alt=""></div><div class="cu__t"><b>The Medina bag</b><span>${n}, 2,400 MAD</span></div><button class="btn" type="button" data-go="1">Add to bag</button>`
-    : step === 1 ? `<header><b>Checkout</b></header><div class="b cu__r">${chip()}<span><b>The Medina bag</b><small>${n}</small></span><em>2,400</em></div><div class="b cu__r"><span><b>Delivery to Rabat</b><small>Tomorrow, 9:00 to 13:00</small></span><em>Free</em></div><fieldset class="cu__p"><legend>Pay with</legend>${['Card', 'Cash on delivery'].map((x) => `<label><input type="radio" name="pay" value="${x}" ${x === pay ? 'checked' : ''}><span>${x}</span></label>`).join('')}</fieldset><button class="btn" type="button" data-go="2">Order for 2,400 MAD</button>`
-      : `<header><b>${step === 2 ? 'Thank you, Sara' : 'On its way'}</b></header><div class="b cu__r">${chip()}<span><b>Order ${last.n}</b><small>${last.p}</small></span></div><ol class="cu__s"><li class="ok">Ordered</li><li class="${step > 2 ? 'ok' : ''}">Packed</li><li class="${step > 2 ? 'ok' : ''}">With the courier</li><li>Delivered</li></ol><button class="btn btn--ink" type="button" data-go="0">Order another</button>`;
-  if (anim) move(cu);
+goods.innerHTML = GOODS.map((g) => `<li data-k="${g.kind}"><img src="/assets/img/home-${g.id}.webp" alt="" width="800" height="800" loading="lazy"><p><span>${g.name}</span><b>${mad(g.price)}</b></p><button type="button" data-add="${g.id}" aria-label="Add to basket: ${html(g.name)}">${svg('plus')}</button></li>`).join('');
+on($('.shop__f'), 'click', (e) => { const b = e.target.closest('button'); if (!b) return; press($('.shop__f'), b); goods.classList.toggle('is-some', !!b.dataset.f); $$('li', goods).forEach((l) => { l.hidden = !!b.dataset.f && l.dataset.k !== b.dataset.f; if (!l.hidden && !still) l.animate([{ opacity: 0, transform: 'scale(.94)' }, { opacity: 1, transform: 'none' }], { duration: 350, easing: 'cubic-bezier(.2,.8,.2,1)' }); }); });
+
+const badge = () => { bagN.textContent = count(); if (!still) bagN.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.5)' }, { transform: 'scale(1)' }], { duration: 380 }); };
+on(goods, 'click', (e) => {
+  const b = e.target.closest('[data-add]'); if (!b) return; const id = b.dataset.add, g = GOODS.find((x) => x.id === id); basket.set(id, (basket.get(id) || 0) + 1); badge(); say.textContent = `In the basket: ${g.name}`;
+  b.innerHTML = svg('check'); b.classList.add('is-in'); setTimeout(() => { b.innerHTML = svg('plus'); b.classList.remove('is-in'); }, 1400);
+  /* the picture flies into the basket */
+  const im = b.parentElement.querySelector('img'), a = im.getBoundingClientRect(), z = bagB.getBoundingClientRect(); if (!still) { const c = im.cloneNode(); c.className = 'fly'; c.removeAttribute('loading'); Object.assign(c.style, { left: `${a.left}px`, top: `${a.top}px`, width: `${a.width}px`, height: `${a.height}px` }); document.body.append(c); c.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${z.left + z.width / 2 - a.left - a.width / 2}px,${z.top + z.height / 2 - a.top - a.height / 2}px) scale(.08)`, opacity: .6 }], { duration: 650, easing: 'cubic-bezier(.5,0,.3,1)' }).finished.then(() => c.remove()); }
+});
+
+const head = (t) => `<div class="shop__dh"><h3 id="dr-h" tabindex="-1">${t}</h3><button type="button" data-shut aria-label="Close">${svg('x')}</button></div>`;
+function fill() {
+  drawer.innerHTML = !basket.size ? `${head('Basket')}<p class="shop__e">Your basket is empty.</p><button class="btn btn--line" type="button" data-shut>Keep looking</button>`
+    : `${head('Basket')}<ul class="shop__i">${[...basket].map(([id, n]) => { const g = GOODS.find((x) => x.id === id); return `<li><img src="/assets/img/home-${id}.webp" alt="" width="800" height="800"><span><b>${g.name}</b><small>${mad(g.price)}</small></span><span class="shop__q"><button type="button" data-less="${id}" aria-label="One less">${svg('minus')}</button><b>${n}</b><button type="button" data-more="${id}" aria-label="One more">${svg('plus')}</button></span></li>`; }).join('')}</ul><fieldset class="shop__p"><legend class="sr">Payment</legend>${[['card', 'Card'], ['cash', 'Cash on delivery']].map(([k, t]) => `<label><input type="radio" name="pay" value="${k}" ${k === pay ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset><button class="btn" type="button" data-order>Order for ${mad(total())}</button>`;
 }
-function owner(fresh) {
-  const total = orders.length * 2400; ow.innerHTML = `<div class="ow__k"><div><small>Today</small><b>${money(3650 + total)} MAD</b></div><div><small>Medina bags left</small><b class="${stock < 5 ? 'low' : ''}">${stock}</b></div></div><ul>${orders.map((o, i) => `<li class="${fresh && !i ? 'new' : ''}"><i class="cu__i" style="--c:${o.c}"></i><span><b>Order ${o.n}</b><small>Sara Naciri, Rabat</small></span><span class="ow__p">${o.p}</span>${o.sent ? '<em class="ok">Sent</em>' : `<button class="btn btn--sm" type="button" data-s="${i}">Send it</button>`}</li>`).join('')}<li><i class="cu__i" style="--c:#0d4a3f"></i><span><b>Order 1040</b><small>Omar Benjelloun, Fes</small></span><span class="ow__p">Card</span><em class="ok">Sent</em></li><li><i class="cu__i" style="--c:#d9d0c2"></i><span><b>Order 1039</b><small>Claire Morel, Lyon</small></span><span class="ow__p">Card</span><em class="ok">Delivered</em></li></ul>${orders.length ? '' : '<p class="ow__e">Waiting for the next order.</p>'}`;
-  if (fresh && !still) $('.new', ow)?.animate([{ transform: 'translateY(-1.4rem) scale(.96)', opacity: 0, background: '#e8a21c' }, { transform: 'none', opacity: 1, background: '#e8a21c', offset: .4 }, { background: '#f1f2f5' }], { duration: 1500, easing: 'cubic-bezier(.2,.8,.2,1)' });
-}
-on(cu, 'change', (e) => { if (e.target.name === 'pay') pay = e.target.value; });
-on(cu, 'click', (e) => { const b = e.target.closest('[data-go]'); if (!b) return; step = +b.dataset.go; if (step === 2) { orders.unshift({ n: num++, p: pay, c: C[color][1] }); orders = orders.slice(0, 2); stock = stock > 1 ? stock - 1 : 6; owner(true); } customer(true); $('.btn', cu)?.focus({ preventScroll: true }); });
-on(ow, 'click', (e) => { const b = e.target.closest('[data-s]'); if (!b) return; orders[b.dataset.s].sent = true; owner(); if (+b.dataset.s === 0 && step === 2) { step = 3; customer(true); } }); customer(); owner();
+const open = () => { fill(); drawer.hidden = false; goods.inert = true; if (!still) drawer.animate([{ transform: 'translateX(100%)' }, { transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }); $('#dr-h').focus({ preventScroll: true }); };
+const shut = () => { drawer.hidden = true; goods.inert = false; bagB.focus({ preventScroll: true }); };
+on(bagB, 'click', () => (drawer.hidden ? open() : shut())); on(drawer, 'keydown', (e) => e.key === 'Escape' && shut());
+on(drawer, 'change', (e) => { if (e.target.name === 'pay') pay = e.target.value; });
+on(drawer, 'click', (e) => {
+  const b = e.target.closest('button'); if (!b) return; const { less, more } = b.dataset;
+  if ('shut' in b.dataset) return shut();
+  if (less || more) { const id = less || more, n = basket.get(id) + (more ? 1 : -1); if (n) basket.set(id, n); else basket.delete(id); badge(); fill(); ($(`[data-${less ? 'less' : 'more'}="${id}"]`, drawer) || $('#dr-h')).focus({ preventScroll: true }); return; }
+  if ('order' in b.dataset) {
+    const sum = total(), no = order++; basket.clear(); badge(); sold += sum;
+    drawer.innerHTML = `${head('Thank you!')}<p class="shop__ok">${svg('check')}</p><p class="shop__e">Order ${no} is confirmed.</p><ol class="shop__s"><li>Ordered</li><li>Packed</li><li>On its way</li></ol><button class="btn btn--line" type="button" data-shut>Keep looking</button>`; $('#dr-h').focus({ preventScroll: true });
+    /* the owner's side */
+    $('#sold').textContent = mad(sold); $('#bar').style.setProperty('--h', Math.min(1, .62 + (sold - 3650) / 14000)); const li = document.createElement('li'); li.className = 'is-new'; li.innerHTML = `${svg('box')}<span><b>${no}</b><small>${pay === 'card' ? 'Card' : 'Cash on delivery'}</small></span><em>${mad(sum)}</em>`; const list = $('#orders'); list.prepend(li); while (list.children.length > 4) list.lastElementChild.remove();
+    if (!still) { li.animate([{ opacity: 0, transform: 'translateY(-1em) scale(.9)' }, { opacity: 1, transform: 'none' }], { duration: 700, delay: 500, easing: 'cubic-bezier(.3,1.5,.5,1)', fill: 'backwards' }); $('.buy__p').animate([{ transform: 'none' }, { transform: 'rotate(-2deg)' }, { transform: 'rotate(2deg)' }, { transform: 'rotate(-1.5deg)' }, { transform: 'none' }], { duration: 420, delay: 500 }); }
+  }
+});
 
-/* ---------- four kinds of shop ---------- */
-const K = {
-  fashion: { c: '#0b3f99', on: '#fff', i: ['ed-cape', 880, 1100], n: 'Linen cape', p: '890 MAD', l: ['It fits, or it comes back', 'Sizes with real measurements, the height of the person in the photo, and an exchange in two taps.'], u: '<div class="pick"><span>S</span><span class="on">M</span><span>L</span><span class="no">XL</span></div><p>She is 176 cm and wears an M.</p>' },
-  food: { c: '#0a4a40', on: '#fff', i: ['shop-basket', 1100, 801], n: 'Sunday basket', p: '180 MAD', l: ['Fresh, on the right day', 'Delivery slots, what is in it, and a repeat order for people who want it every week.'], u: '<div class="pick"><span>Fri 18:00</span><span class="on">Sat 09:00</span><span>Sat 11:00</span></div><p>Contains gluten and sesame. Repeat it every week.</p>' },
-  files: { c: '#4b2a78', on: '#fff', i: ['shop-book', 1100, 1064], n: 'Pattern book, volume 2', p: '120 MAD', l: ['Paid, then downloaded', 'A look inside before buying, the file straight after, and a link that works only for the buyer.'], u: '<div class="pick"><span class="on">Look inside</span><span>PDF, 64 pages</span></div><p>Three downloads, on any of your devices.</p>' },
-  made: { c: '#e8a21c', on: '#2b0814', i: ['shop-table', 1100, 595], n: 'Oak table', p: 'from 6,200 MAD', l: ['Made for one room', 'Customers choose the size and the wood, see the price change, and pay a deposit to start.'], u: '<div class="pick pick--r"><label for="mk">Length <b id="mk-o">180 cm</b></label><input class="rng" id="mk" type="range" min="140" max="260" step="10" value="180"></div><p id="mk-p">7,200 MAD, ready in five weeks.</p>' }
-};
-const sl = $('#sl'), kind = (k, a) => { const x = K[k]; sl.innerHTML = `<div class="sl__c sl__c--${k}" style="--c:${x.c};--o:${x.on}"><img src="/assets/img/${x.i[0]}.webp" alt="" width="${x.i[1]}" height="${x.i[2]}" loading="lazy"><p class="sl__n">${x.n}<span>${x.p}</span></p>${x.u}</div><div class="sl__t"><h3>${x.l[0]}</h3><p class="lead">${x.l[1]}</p></div>`; const r = $('#mk'); if (r) { const f = () => { r.style.setProperty('--v', (r.value - 140) / 1.2 + '%'); $('#mk-o').textContent = r.value + ' cm'; $('#mk-p').textContent = `${money(6200 + (r.value - 140) * 25)} MAD, ready in five weeks.`; }; on(r, 'input', f); f(); } if (a) move(sl); };
-on(sl, 'click', (e) => { const s = e.target.closest('.pick>span:not(.no)'); if (s) { $$('span', s.parentElement).forEach((o) => o.classList.toggle('on', o === s)); } });
-on($('#sl-k'), 'click', (e) => { const b = e.target.closest('button'); if (b) { press($('#sl-k'), b); kind(b.dataset.k, true); } }); kind('fashion');
+/* ---------- the bag in 3D ---------- */
+const COLOURS = { ruby: ['Ruby', '#8e0a28'], saffron: ['Saffron', '#d4860f'], bottle: ['Bottle green', '#0d4a3f'], ink: ['Ink', '#16181f'], bone: ['Bone', '#d9d0c2'] }; let bag = null, spin = null, colour = 'ruby';
+$('#cols').innerHTML = Object.entries(COLOURS).map(([k, [n, c]]) => `<label title="${n}"><input type="radio" name="col" value="${k}" ${k === colour ? 'checked' : ''}><span style="--c:${c}"><span class="sr">${n}</span></span></label>`).join('');
+on($('#cols'), 'change', (e) => { colour = e.target.value; bag?.paint(colour); if (spin && !still) spin.goal += 1.2; });
+const box = $('#bag3'); new IntersectionObserver(async (es, o) => {
+  if (!es.some((e) => e.isIntersecting)) return; o.disconnect(); const S = await import('./three/studio.js'); if (!S.hasGL()) return; const { createBag } = await import('./three/bag.js'), cv = $('canvas', box); bag = await createBag({ color: colour });
+  const st = new S.Studio(cv, { fov: 24, tone: '#e0b8c0', light: 1.5, front: .9, shadow: true, dpr: 2 }); st.key(-1.4, 2.2, 2.2, 1.9, .5); st.floor(6, .16); st.scene.add(bag.root, S.shade(.55, .34, .5, '#4a0014')); spin = S.turnable(cv, { start: .52, drift: .2, tilt: .3 });
+  st.onFit((w, h) => { const d = 1.0 / Math.min(1, w / h); st.camera.position.set(0, .32, d); st.camera.lookAt(0, .155, 0); });
+  st.onTick((dt) => { bag.root.rotation.y = spin.update(dt); st.camera.position.y = .32 + spin.tilt * .9; st.camera.lookAt(0, .155, 0); if (!box.classList.contains('is-live')) box.classList.add('is-live'); });
+}, { rootMargin: '500px' }).observe(box);

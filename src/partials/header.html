@@ -1,13 +1,15 @@
 <header class="nav" id="nav">
   <div class="nav__in">
-    <a class="mark" href="/" aria-label="Webniw, home"><span dir="ltr" aria-hidden="true">web<b data-win><i>n</i><i>i</i><i>w</i></b></span></a>
+    <a class="brand" href="/" aria-label="Webniw, home">{{>logo}}<span aria-hidden="true">webniw</span></a>
     <nav class="nav__links" aria-label="Main"><ul>{{nav}}</ul></nav>
-    <ul class="langs nav__langs" aria-label="Language">{{langs}}</ul>
-    <a class="btn btn--sm nav__cta" href="/start">Start a project</a>
-    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
+    <div class="nav__end">
+      <ul class="langs" aria-label="Language">{{langs}}</ul>
+      <a class="btn btn--sm" href="/start">Start a project</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
+    </div>
   </div>
 </header>
 <div class="sheet" id="sheet" hidden>
   <nav aria-label="Menu"><ul>{{nav}}</ul></nav>
-  <div class="sheet__end"><ul class="langs" aria-label="Language">{{langs}}</ul><a class="btn btn--white" href="/start">Start a project</a><a href="mailto:{{email}}">{{email}}</a></div>
+  <div class="sheet__end"><a class="btn" href="/start">Start a project</a><a class="sheet__mail" href="mailto:{{email}}">{{i:mail}}{{email}}</a><ul class="langs" aria-label="Language">{{langs}}</ul></div>
 </div>
