@@ -20,6 +20,14 @@ S = {
  'big-cape-s': dict(sex='female', turn=-26, back='#a3052f', cloth=('#f1ece6', .5), skin='#5a3222', drop='cape', size=(2.0, 2.2), cam=(0, -2.75, 1.70), aim=(0, 0, 1.82), lens=85, suit='#14060b', res=(900, 1400)),
  'big-safran': dict(sex='female', turn=-22, back='#0a4a40', cloth=('#e8a21c', .38), skin='#8a5239', drop='cape', size=(1.9, 2.0), cam=(-.305, -4, 1.31), aim=(-.305, 0, 1.25), lens=52, suit='#0a4a40', key=.8, res=(2200, 1287)),
  'big-safran-s': dict(sex='female', turn=-22, back='#0a4a40', cloth=('#e8a21c', .38), skin='#8a5239', drop='cape', size=(1.9, 2.0), cam=(0, -2.75, 1.60), aim=(0, 0, 1.72), lens=85, suit='#0a4a40', key=.8, res=(900, 1400)),
+ 'big-pale': dict(sex='female', turn=78, back='#c9ccd3', skin='#5a3222', cam=(-.25, -2.7, 1.62), aim=(-.25, 0, 1.575), lens=82, suit='#a3082f', ear=True, key=1.15, res=(2000, 1170)),
+ 'big-pale-s': dict(sex='female', turn=78, back='#c9ccd3', skin='#5a3222', cam=(0, -2.3, 1.58), aim=(0, 0, 1.51), lens=112, suit='#a3082f', ear=True, key=1.15, res=(900, 1400)),
+ 'big-blue': dict(sex='female', turn=-34, back='#16307a', cloth=('#e6e8ec', .55), skin='#4a291b', drop='cape', size=(1.9, 2.0), cam=(-.46, -5.0, 1.25), aim=(-.46, 0, 1.17), lens=68, suit='#14161c', res=(2000, 1170)),
+ 'big-blue-s': dict(sex='female', turn=-34, back='#16307a', cloth=('#e6e8ec', .55), skin='#4a291b', drop='cape', size=(1.9, 2.0), cam=(0, -4.6, 1.25), aim=(0, 0, 1.06), lens=92, suit='#14161c', res=(900, 1400)),
+ 'big-amber': dict(sex='female', turn=30, back='#d98f10', cloth=('#2b0814', .30), skin='#4a291b', drop='cape', size=(2.3, 2.9), shift=(0, .1), cam=(-.50, -4.2, 1.25), aim=(-.50, 0, 1.18), lens=52, suit='#2b0814', res=(2000, 1170)),
+ 'big-amber-s': dict(sex='female', turn=30, back='#d98f10', cloth=('#2b0814', .30), skin='#4a291b', drop='cape', size=(2.3, 2.9), shift=(0, .1), cam=(0, -3.6, 1.3), aim=(0, 0, 1.2), lens=66, suit='#2b0814', res=(900, 1400)),
+ 'big-dark': dict(sex='female', turn=-70, back='#3a1f16', skin='#6b3d28', cam=(-.25, -2.7, 1.62), aim=(-.25, 0, 1.575), lens=82, suit='#14161c', key=1.3, res=(2000, 1170)),
+ 'big-dark-s': dict(sex='female', turn=-70, back='#3a1f16', skin='#6b3d28', cam=(0, -2.3, 1.58), aim=(0, 0, 1.51), lens=112, suit='#14161c', key=1.3, res=(900, 1400)),
 }[shot]
 d = np.load(f"/home/claude/lab/fig/{S['sex']}.npz", allow_pickle=True); a = math.radians(S['turn']); c, s = math.cos(a), math.sin(a)
 def conv(v): return np.c_[v[:, 0] * c + v[:, 2] * s, v[:, 0] * s - v[:, 2] * c, v[:, 1]]

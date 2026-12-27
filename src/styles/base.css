@@ -19,7 +19,7 @@ button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit;b
 a{color:inherit}main:focus{outline:none}::selection{background:var(--ruby);color:#fff}
 :focus-visible{outline:2px solid var(--focus,var(--ruby));outline-offset:4px}
 [data-tone=dark]{color:#fff;--focus:#fff;--line:#ffffff40;--soft:#ffffffc7}
-h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:1;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:1;text-wrap:balance}
 h1{font-size:clamp(2.75rem,min(6.7vw,14.4svh),8.6rem);line-height:.96;letter-spacing:-.035em}
 h2{font-size:clamp(2.3rem,min(5vw,10.6svh),6.2rem);line-height:.98;letter-spacing:-.032em}
 h3{font-size:clamp(1.5rem,2.3vw,2.3rem);line-height:1.06}
@@ -35,7 +35,7 @@ p{text-wrap:pretty}b{font-weight:600}i,em{font-style:normal}
 .btn{--b:var(--ink);--t:#fff;position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.8rem;min-height:3.4rem;padding:.5rem 1.9rem;background:var(--b);color:var(--t);font-weight:500;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center;transition:color .3s}
 .btn::before{content:"";position:absolute;inset:-1px;z-index:-1;background:var(--ruby) url(/assets/img/silk-b.webp) 50%/cover;transform:translateX(-101%);transition:transform .75s var(--out)}
 .btn .ico{transition:transform .5s var(--out)}.btn:is(:hover,.is-hit){color:#fff}.btn:is(:hover,.is-hit)::before{transform:none}.btn:hover .ico{transform:translateX(.25rem)}.btn:active{opacity:.85}.btn[disabled]{opacity:.45;pointer-events:none}
-[data-tone=dark] .btn,.btn--white{--b:#fff;--t:var(--ink)}.btn--ruby.btn.btn{--b:var(--ruby);--t:#fff}
+[data-tone=dark] .btn{--b:#fff;--t:var(--ink)}
 .btn--line.btn.btn{--b:#0000;--t:currentColor;box-shadow:inset 0 0 0 1px currentColor}.btn--sm{min-height:2.75rem;padding:.35rem 1.35rem;font-size:.9688rem}
 .lnk{display:inline-flex;align-items:center;gap:.6rem;min-height:2.75rem;font-weight:500;text-decoration:none;text-align:left}.lnk>span{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:.2rem}.lnk:hover>span{animation:draw .8s var(--out)}@keyframes draw{0%{background-size:0 1px}100%{background-size:100% 1px}}.lnk .ico{transition:transform .5s var(--out)}.lnk:hover .ico{transform:translateX(.25rem)}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.9rem}
@@ -122,7 +122,7 @@ body:has(.end:not(.end--light)) .foot{color:#fff;--focus:#fff;--line:#ffffff40;-
 .offer{position:fixed;z-index:38;left:50%;bottom:max(1rem,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;background:#fff;color:var(--ink);box-shadow:var(--shade);transition:opacity .25s,visibility 0s}.offer.is-past{opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}.offer .btn{--b:#fff;--t:var(--ink);min-height:3rem;padding:.3rem 1.3rem;white-space:nowrap}.offer button{position:relative;width:3rem;height:3rem;border-left:1px solid var(--line)}.offer button::before,.offer button::after{content:"";position:absolute;left:50%;top:50%;width:1rem;height:1.5px;margin:-1px 0 0 -.5rem;background:currentColor;transform:rotate(45deg)}.offer button::after{transform:rotate(-45deg)}
 
 /* from page to page: a sheet of silk crosses the screen and the next page is behind it. A panel of the home page grows into its page instead */
-@view-transition{navigation:auto}
+@view-transition{navigation:auto}::view-transition{background:#16060c}
 .veil{position:fixed;left:0;top:0;width:1px;height:1px;opacity:.01;pointer-events:none;view-transition-name:silk}
 ::view-transition-group(root){animation-duration:1.15s}::view-transition-old(root){animation:none;mix-blend-mode:normal}::view-transition-new(root){animation:uncover 1.15s var(--io) both;mix-blend-mode:normal}
 ::view-transition-group(silk){width:130vw!important;height:104vh!important;background:url(/assets/img/silk.webp) 50%/100% 100% no-repeat;animation:pass 1.15s var(--io) both}::view-transition-old(silk),::view-transition-new(silk){display:none}

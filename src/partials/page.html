@@ -23,7 +23,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {{head}}
 <link rel="stylesheet" href="{{css}}">
-<script>(d=>{d.classList.add('js');addEventListener('pagereveal',e=>{let g;try{g=sessionStorage.getItem('webniw-grow');sessionStorage.removeItem('webniw-grow')}catch{}const h=g&&e.viewTransition&&document.querySelector('.scene.is-on .scene__bg,.grown');if(h){h.style.viewTransitionName='hero';d.classList.add('grow');e.viewTransition.finished.finally(()=>{h.style.viewTransitionName='';d.classList.remove('grow')})}})})(document.documentElement)</script>
+<script>(d=>{d.classList.add('js');addEventListener('pagereveal',e=>{let g;try{g=sessionStorage.getItem('webniw-grow');sessionStorage.removeItem('webniw-grow')}catch{}const h=g&&e.viewTransition&&document.querySelector('.scene.is-on .scene__bg,.home .scene__bg');if(h){h.style.viewTransitionName='hero';d.classList.add('grow');e.viewTransition.finished.finally(()=>{h.style.viewTransitionName='';d.classList.remove('grow')})}})})(document.documentElement)</script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/api/*"}}]},"eagerness":"moderate"}]}</script>
 {{scripts}}
 {{ld}}
 </head>

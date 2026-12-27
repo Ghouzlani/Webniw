@@ -81,8 +81,6 @@ new IntersectionObserver((es) => { const was = near; near = es[es.length - 1].is
 on(document, 'sound', (e) => { if (site.contains(e.detail) && isLoud()) tell(at); });
 
 /* ---------- a panel grows into its page ---------- */
-$$('.pan').forEach((a) => on(a, 'click', (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button || still) return; $('img', a).style.viewTransitionName = 'hero'; try { sessionStorage.setItem('webniw-grow', '1'); } catch { /* a private window: silk instead */ } }));
-on(window, 'pageshow', () => $$('.pan img').forEach((i) => { i.style.viewTransitionName = ''; }));
 
 /* ---------- the same shop twice ---------- */
 const ba = $('.ba__v'), ran = $('input', ba); let mine = still, sw = 0; const put = (v) => ba.style.setProperty('--x', `${v}%`);

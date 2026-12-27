@@ -7,7 +7,7 @@ import { titles } from './lib/titles.js';
 const nav = $('#nav'), sheet = $('#sheet'), burger = $('.burger'), root = document.documentElement, main = $('main');
 if (nav) {
   /* the menu takes the tone of the section under it, and leaves while someone reads on */
-  const tones = $$('main > *'); let was = scrollY, turn = scrollY;
+  const tones = $$('main > *').filter((s) => !s.matches('.open,script')); let was = scrollY, turn = scrollY;
   onScroll(() => {
     const y = scrollY, down = y > was; if (down !== (was > turn)) turn = was; was = y;
     nav.classList.toggle('is-stuck', y > 8); if (Math.abs(y - turn) > 24 || y < 60) nav.classList.toggle('is-away', down && y > 90 && !root.classList.contains('menu-open'));
@@ -44,6 +44,10 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches && $('[data-cue]')) {
     if (show && c.textContent !== z.dataset.cue) c.textContent = z.dataset.cue; if (show && !on1) { X = x; Y = y; } on1 = show; c.classList.toggle('is-on', show); c.classList.toggle('is-held', e.buttons === 1); if (!ticking) { ticking = true; requestAnimationFrame(step); }
   }, { passive: true }); on(root, 'pointerleave', () => { on1 = false; c.classList.remove('is-on'); });
 }
+
+/* a panel, or the door to an example, grows into the page it opens */
+$$('.pan,.demo a').forEach((a) => on(a, 'click', (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button || still) return; $('img', a).style.viewTransitionName = 'hero'; try { sessionStorage.setItem('webniw-grow', '1'); } catch { /* a private window: silk instead */ } }));
+on(window, 'pageshow', () => $$('.pan img,.demo img').forEach((i) => { i.style.viewTransitionName = ''; }));
 
 ending();
 $$('[data-year]').forEach((e) => { e.textContent = Math.max(2026, new Date().getFullYear()); });
