@@ -1,12 +1,15 @@
 import { $, $$, on, still } from './lib/dom.js';
 import { turner } from './lib/turns.js';
+import { progress } from './lib/scroll.js';
 
 /* ---------- the book: three leaves that turn ---------- */
 const make = $('#make'), book = $('#book'), leaves = $$('.lf', book);
-turner(make, { every: 4600, change: (i) => { book.dataset.s = i; leaves.forEach((l, k) => l.classList.toggle('is-over', k < i)); $$('.cls__l li', make).forEach((l, k) => l.classList.toggle('is-on', k === i)); } });
+const pages = turner(make, { every: 5600, drape: false, change: (i) => { book.dataset.s = i; leaves.forEach((l, k) => l.classList.toggle('is-over', k < i)); } });
+on(book, 'click', (e) => { const r = book.getBoundingClientRect(); pages.show(pages.now() + (e.clientX - r.left > r.width / 2 ? 1 : -1)); pages.stop(true); });
 
 /* ---------- past work: four places, and a camera for the visitor ---------- */
-const work = $('#work'), stage = $('#stage'), snaps = []; turner(work, { every: 6500 });
+const work = $('#work'), stage = $('#stage'), snaps = [];
+turner(work, { every: 8000, change: () => snaps.splice(0).forEach((s) => s.remove()) });
 function snap(x, y) {
   const box = stage.getBoundingClientRect(), img = $('.is-on .scene__bg img', stage), w = Math.min(190, box.width * .34), h = w * 1.12, s = document.createElement('div'); s.className = 'snap';
   x = Math.max(w / 2 + 8, Math.min(box.width - w / 2 - 8, x)); y = Math.max(h / 2 + 8, Math.min(box.height - h / 2 - 84, y));
@@ -16,7 +19,6 @@ function snap(x, y) {
 }
 on(stage, 'click', (e) => { const b = stage.getBoundingClientRect(); snap(e.clientX - b.left, e.clientY - b.top); });
 on($('#snap'), 'click', () => { const b = stage.getBoundingClientRect(), p = [[.62, .28], [.5, .4], [.72, .4], [.58, .55], [.8, .3]][snaps.length % 5]; snap(b.width * p[0], b.height * p[1]); });
-$$('[data-turn]', work).forEach((b) => on(b, 'click', () => snaps.splice(0).forEach((s) => s.remove())));
 if (!still && matchMedia('(hover:hover)').matches) on(work, 'pointermove', (e) => { stage.style.setProperty('--mx', (e.clientX / innerWidth - .5).toFixed(3)); stage.style.setProperty('--my', (e.clientY / innerHeight - .5).toFixed(3)); });
 
 /* ---------- the calendar: pick a day, then accept it on the model's phone. Shows itself until someone picks ---------- */
@@ -40,11 +42,11 @@ new IntersectionObserver((es) => { const was = near; near = es[es.length - 1].is
   const spin = X.turnable(cv, { start: -.3, drift: 0 }), H = fig.crown(), v = new T.Vector3(), p = new T.Vector3(), scr = (q) => { v.copy(q); holder.localToWorld(v); v.project(st.camera); return [(v.x * .5 + .5) * st.w, (-v.y * .5 + .5) * st.h]; }, flat = (y) => { v.set(0, y, 0).project(st.camera); return [(v.x * .5 + .5) * st.w, (-v.y * .5 + .5) * st.h]; };
   st.onFit((w, h) => { const need = 2.06, d = need / (2 * Math.tan(10 * Math.PI / 180)); st.camera.position.set(0, 1.02, Math.max(d, .95 / (2 * Math.tan(10 * Math.PI / 180) * (w / h)))); st.camera.lookAt(0, .93, 0); });
   const RIGHT = ['eyes', 'bust', 'waist', 'hips'];
-  const ORDER = ['hair', 'eyes', 'height', 'bust', 'waist', 'hips', 'shoes'], LEFT = new Set(['hair', 'height', 'shoes']); let t0 = null, calm = still;
+  const ORDER = ['hair', 'eyes', 'height', 'bust', 'waist', 'hips', 'shoes'], LEFT = new Set(['hair', 'height', 'shoes']); let t0 = null, calm = still, far = .5; if (!still) progress($('#fig'), (p) => { far = p; });
   /* the outermost point of a tape on one side */
   const edge = (k, side) => { const q = fig.bands[k].pos; let b = null; for (let j = 0; j < q.length; j += 36) { p.set(q[j], q[j + 1] + .0045, q[j + 2]); const s = scr(p); if (!b || (s[0] - b[0]) * side > 0) b = s; } return b; };
   st.onTick((dt, t) => {
-    if (t0 === null) { t0 = t; calm ||= X.waited(box); } const age = t - t0, i = calm ? 1 : 1 - Math.pow(1 - X.clamp(age / 1.6, 0, 1), 4); holder.rotation.y = spin.update(dt) + (still ? 0 : Math.sin(age * .5) * .75) + (1 - i) * -2.4; holder.updateMatrixWorld(); st.camera.updateMatrixWorld();
+    if (t0 === null) { t0 = t; calm ||= X.waited(box); } const age = t - t0, i = calm ? 1 : 1 - Math.pow(1 - X.clamp(age / 1.6, 0, 1), 4); holder.rotation.y = spin.update(dt) + (far - .5) * 5 + (still ? 0 : Math.sin(age * .5) * .75) + (1 - i) * -2.4; holder.updateMatrixWorld(); st.camera.updateMatrixWorld();
     const top = flat(H), foot = flat(0), mid = top[0], m = (foot[1] - top[1]) / H, off = Math.min(m * .5, st.w / 2 - 8), now = ORDER[Math.floor(age / 1.7) % ORDER.length], L = [];
     const at = { hair: scr(p.set(-.04, H - .03, .03)), eyes: scr(p.set(.03, H - .112, .1)), shoes: scr(p.set(-.1, .05, .1)), bust: edge('bust', 1), waist: edge('waist', 1), hips: edge('hips', 1) };
     /* the labels on the right keep clear of each other */

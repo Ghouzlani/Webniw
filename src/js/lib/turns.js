@@ -16,12 +16,13 @@ export function silk(box, panel, way = 1) {
 }
 
 export function turns({ root, tabs = [], panels, every = 7000, auto = true, pause, prev, next, change, drape = true }) {
-  const size = panels[0].length; let i = Math.max(0, panels[0].findIndex((p) => p.classList.contains('is-on'))), t = 0, seen = false, held = document.hidden, stopped = still || !auto, go = 0, run1 = null;
+  const size = panels[0].length; let i = Math.max(0, panels[0].findIndex((p) => p.classList.contains('is-on'))), t = 0, seen = false, held = document.hidden, stopped = still || !auto, go = 0, run1 = null, shown = i;
   root.style.setProperty('--every', `${every}ms`);
   const mark = (n) => { tabs.forEach((b, k) => b.setAttribute('aria-pressed', k === n)); const b = tabs[n], row = b?.parentElement; if (row && row.scrollWidth > row.clientWidth + 4) row.scrollTo({ left: b.offsetLeft - (row.clientWidth - b.offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' }); };
   async function show(n, way = 0) {
-    n = (n + size) % size; const from = i, my = ++go; way ||= n === (from + 1) % size || n > from ? 1 : -1; mark(n); run1?.end(); if (n === from) return; i = n;
+    n = (n + size) % size; mark(n); if (n === i) return; const from = shown, my = ++go; way ||= n === (from + 1) % size || n > from ? 1 : -1; run1?.end(); i = n; if (n === from) return;
     panels.forEach((g) => near(g[n])); const w = ready(panels[0][n]); if (w) { await w; if (my !== go) return; }
+    shown = n;
     panels.forEach((g) => g.forEach((p, k) => { p.classList.toggle('is-on', k === n); p.classList.toggle('was-on', k === from); })); change?.(n, from);
     if (drape && !still && seen) { const s = run1 = silk(panels[0][n].parentElement, panels[0][n], way); await s.done; if (run1 === s) run1 = null; }
     if (my === go) { panels.forEach((g) => g.forEach((p) => p.classList.remove('was-on'))); ahead(); }

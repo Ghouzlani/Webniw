@@ -1,3 +1,4 @@
+import { fall } from './lib/fall.js';
 import { $, $$, on, still, wait } from './lib/dom.js';
 import { turner, silk } from './lib/turns.js';
 import { speak, hush, isLoud, words } from './lib/voice.js';
@@ -89,3 +90,4 @@ on(ran, 'input', () => { mine = true; put(ran.value); }); on(ran, 'pointerdown',
 /* until someone takes it, the line shows by itself what it does */
 const swing = (t0) => (t) => { if (mine || !sw) return; const p = (t - t0) / 1000, v = 52 + Math.sin(p * .75) * 34 * Math.min(1, p / 2); ran.value = v; put(v); sw = requestAnimationFrame(swing(t0)); };
 new IntersectionObserver((es) => { const s = es[es.length - 1].isIntersecting; cancelAnimationFrame(sw); sw = 0; if (s && !mine) sw = requestAnimationFrame(swing(performance.now())); }, { threshold: .4 }).observe(ba);
+fall();

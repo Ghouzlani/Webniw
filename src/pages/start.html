@@ -1,34 +1,45 @@
-<!--{"title":"Start a project. Webniw","description":"Tell us what you need in three short steps. We reply within one working day, by email or by phone.","og":"Start a project with Webniw","scripts":["start"],"header":"header-start","footer":false,"body":"startp","share":"home"}-->
+<!--{"title":"Start a project. Webniw","description":"Tell us what you need in four short questions. We reply within one working day, by email or by phone.","og":"Start a project with Webniw","scripts":["start"],"header":"header-start","footer":false,"body":"startp","theme":"#260912","share":"home"}-->
+<div class="st__g">
+<div class="st__v" aria-hidden="true"><div class="scenes">
+  <div class="scene st__silk is-on" data-kind=""></div>
+  <div class="scene" data-kind="academy">{{>pic pic=busts|when=loading="lazy"}}</div>
+  <div class="scene" data-kind="model">{{>pic pic=gown|when=loading="lazy"}}</div>
+  <div class="scene" data-kind="professional">{{>pic pic=house|when=loading="lazy"}}</div>
+  <div class="scene" data-kind="store">{{>pic pic=ring|when=loading="lazy"}}</div>
+</div></div>
 <form class="st" id="st" novalidate>
-  <p class="st__d" aria-hidden="true"><i class="is-on"></i><i></i><i></i></p>
+  <p class="st__d" aria-hidden="true"><b id="st-at">1</b> / 4</p>
   <noscript><p class="st__no">This form needs JavaScript. You can also write to us at <a href="mailto:{{email}}">{{email}}</a>.</p></noscript>
   <div class="st__s">
     <h1 tabindex="-1">What do you need?</h1>
     <div class="st__k" role="radiogroup" aria-label="What do you need?">
-      <label><input type="radio" name="kind" value="academy"><span>{{i:graduation-cap}}<b>An academy</b><small>For schools and learning centres</small></span></label>
-      <label><input type="radio" name="kind" value="model"><span>{{i:image}}<b>A model portfolio</b><small>For models and agencies</small></span></label>
-      <label><input type="radio" name="kind" value="professional"><span>{{i:briefcase}}<b>A professional website</b><small>For teachers, lawyers, architects</small></span></label>
-      <label><input type="radio" name="kind" value="store"><span>{{i:shopping-bag}}<b>A store</b><small>For anything you sell</small></span></label>
-      <label class="st__u"><input type="radio" name="kind" value="unsure"><span><b>I’m not sure yet</b></span></label>
+      <label><input type="radio" name="kind" value="academy"><span><b>An academy</b><small>For schools and learning centres</small></span></label>
+      <label><input type="radio" name="kind" value="model"><span><b>A model portfolio</b><small>For models and agencies</small></span></label>
+      <label><input type="radio" name="kind" value="professional"><span><b>A professional website</b><small>For everyone who offers a service</small></span></label>
+      <label><input type="radio" name="kind" value="store"><span><b>A store</b><small>For anything you sell</small></span></label>
+      <label><input type="radio" name="kind" value="unsure"><span><b>I’m not sure yet</b><small>We will find out together</small></span></label>
     </div>
   </div>
   <div class="st__s" hidden>
-    <h1 tabindex="-1">Tell us a little more</h1>
-    <p class="st__i"><label for="st-o">What do you do, and what should the website do for you?</label><textarea class="in" id="st-o" data-k="note" rows="5" maxlength="4000"></textarea></p>
-    <fieldset class="st__w"><legend>When would you like to start?</legend><label><input type="radio" name="when" value="soon"><span>Soon</span></label><label><input type="radio" name="when" value="later"><span>In a month or two</span></label><label><input type="radio" name="when" value="looking"><span>I’m only looking</span></label></fieldset>
+    <h1 tabindex="-1"><label for="st-o">What should your website do for you?</label></h1>
+    <p class="st__i"><textarea class="st__o" id="st-o" data-k="note" rows="4" maxlength="4000" placeholder="Tell us in your own words"></textarea></p>
+  </div>
+  <div class="st__s" hidden>
+    <h1 tabindex="-1">When would you like to start?</h1>
+    <div class="st__k" role="radiogroup" aria-label="When would you like to start?"><label><input type="radio" name="when" value="soon"><span><b>Soon</b></span></label><label><input type="radio" name="when" value="later"><span><b>In a month or two</b></span></label><label><input type="radio" name="when" value="looking"><span><b>I’m only looking</b></span></label></div>
   </div>
   <div class="st__s" hidden>
     <h1 tabindex="-1">How can we reach you?</h1>
-    <p class="st__i"><label for="st-n">Your name</label><input class="in" id="st-n" data-k="name" autocomplete="name" maxlength="100" required><span class="err" id="st-n-e" hidden></span></p>
-    <p class="st__i"><label for="st-e">Your email</label><input class="in" id="st-e" data-k="email" type="email" inputmode="email" autocomplete="email" maxlength="200" required><span class="err" id="st-e-e" hidden></span></p>
-    <p class="st__i"><label for="st-p">Your phone, if you prefer a call</label><input class="in" id="st-p" data-k="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40"></p>
+    <p class="st__i"><label for="st-n">Your name</label><input id="st-n" data-k="name" autocomplete="name" maxlength="100" required><span class="err" id="st-n-e" hidden></span></p>
+    <p class="st__i"><label for="st-e">Your email</label><input id="st-e" data-k="email" type="email" inputmode="email" autocomplete="email" maxlength="200" required><span class="err" id="st-e-e" hidden></span></p>
+    <p class="st__i"><label for="st-p">Your phone, if you prefer a call</label><input id="st-p" data-k="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40"></p>
     <p class="fine"><a href="/privacy">What happens to what you write</a></p>
   </div>
   <div class="st__s st__s--end" hidden>
-    <span class="st__m" aria-hidden="true">{{i:check}}{{i:mail}}</span>
     <h1 tabindex="-1">Thank you. We will write to you soon.</h1>
     <div id="st-ok" hidden><p class="lead">We reply to <b id="st-who"></b> within one working day.</p><a class="btn" href="/">Back to the website</a></div>
-    <div id="st-no" hidden><p class="lead">Your message is ready. Open it in your email app and press send.</p><div class="row"><a class="btn" id="st-mail" href="mailto:{{email}}">{{i:mail}}Open my email app</a><button class="btn btn--line" type="button" id="st-copy">Copy the message</button></div><p class="fine">You can also send it yourself to <a href="mailto:{{email}}">{{email}}</a>.</p><button class="st__e" type="button" id="st-edit">Change my details</button></div>
+    <div id="st-no" hidden><p class="lead">Your message is ready. Open it in your email app and press send.</p><div class="row"><a class="btn" id="st-mail" href="mailto:{{email}}">Open my email app</a><button class="btn btn--line" type="button" id="st-copy">Copy the message</button></div><p class="fine">You can also send it yourself to <a href="mailto:{{email}}">{{email}}</a>.</p><button class="lnk" type="button" id="st-edit"><span>Change my details</span></button></div>
   </div>
-  <p class="st__f"><button class="btn btn--line" type="button" id="st-back" hidden>Back</button><button class="btn" type="submit" id="st-next" hidden><span>Next</span>{{i:arrow-right}}</button></p>
+  <p class="st__f"><button class="lnk" type="button" id="st-back" hidden>{{i:arrow-left}}<span>Back</span></button><button class="btn" type="submit" id="st-next" hidden><span>Next</span>{{i:arrow-right}}</button></p>
 </form>
+</div>
