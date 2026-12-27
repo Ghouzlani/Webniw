@@ -94,7 +94,7 @@ Payment
 Paiement
 
 Order for
-Commander pour
+Commander :
 
 Order
 N°
