@@ -15,15 +15,6 @@ On vous trouve. On&nbsp;vous&nbsp;réserve.
 A website for everyone who offers a service.
 Un site pour tous ceux qui offrent un service.
 
-Start my website
-Créer mon site
-
-See what it does
-Voir comment
-
-Four example websites: a teacher, a lawyer, an architect and a yoga coach. Each one shows the services, the reviews and a calendar for booking.
-Quatre exemples de sites : un professeur, une avocate, un architecte et une coach de yoga. Chacun montre les services, les avis et un calendrier de réservation.
-
 Karim Bennis
 =
 
@@ -50,15 +41,6 @@ Coach
 
 Thursday, 10:30
 Jeudi, 10:30
-
-Your reviews speak for you
-Vos avis parlent pour vous
-
-Do you teach? Teach from your website.
-Vous enseignez ? Faites cours sur votre site.
-
-Live lessons
-Cours en direct
 
 She
 =
@@ -123,9 +105,6 @@ J’ai réussi mon entretien en anglais.
 Student of a teacher
 Élève d’un professeur
 
-Omar
-=
-
 Listen
 Écouter
 
@@ -137,12 +116,6 @@ here since 2020.
 
 Choose the missing word
 Choisissez le mot manquant
-
-Exercises
-Exercices
-
-Progress
-Progrès
 
 Perfect!
 Parfait !
@@ -167,3 +140,81 @@ Je suis avocat
 
 I’m a coach
 Je suis coach
+
+Four example websites: a lawyer, an architect, a teacher and a yoga coach. Each one shows the person, the free days and a way to book.
+Quatre exemples de sites : une avocate, un architecte, une professeure et une coach de yoga. Chacun montre la personne, les jours libres et comment réserver.
+
+You are good at your work. The person who needs you should see it before the first call.
+Vous êtes bon dans votre métier. Celui qui a besoin de vous devrait le voir avant le premier appel.
+
+Your website
+Votre site
+
+Your client
+Votre client
+
+Your clients speak for you
+Vos clients parlent pour vous
+
+Made for what you do
+Fait pour votre métier
+
+Choose a profession
+Choisissez un métier
+
+What can I help you with?
+Comment puis-je vous aider ?
+
+On a lawyer’s website, the first question gets an answer and an appointment.
+Sur le site d’un avocat, la première question reçoit une réponse et un rendez-vous.
+
+The plan, then the house
+Le plan, puis la maison
+
+Draw the line. Watch it stand.
+Tracez la ligne. Elle prend vie.
+
+On an architect’s website, a plan becomes a house under the visitor’s finger.
+Sur le site d’un architecte, un plan devient une maison sous le doigt du visiteur.
+
+On a teacher’s website, the lesson starts before the first booking.
+Sur le site d’un professeur, le cours commence avant la première réservation.
+
+Walk through a finished website.
+Visitez un site terminé.
+
+Open Lina Berrada
+Ouvrir Lina Berrada
+
+Buying a home
+Acheter un logement
+
+Don’t sign yet. Bring me the papers and we read them together.
+Ne signez pas encore. Apportez-moi les papiers, nous les lirons ensemble.
+
+A work contract
+Un contrat de travail
+
+Keep every letter and every email. We start from there.
+Gardez chaque lettre et chaque email. Nous partirons de là.
+
+Starting a company
+Créer une société
+
+First we choose the right form. Then I prepare the papers.
+D’abord, nous choisissons la bonne forme. Ensuite je prépare les papiers.
+
+Tuesday, 16:00
+Mardi, 16:00
+
+Thursday, 10:30
+Jeudi, 10:30
+
+Friday, 09:00
+Vendredi, 09:00
+
+. See you then.
+. À bientôt.
+
+Ask something else
+Poser une autre question

@@ -2,9 +2,6 @@
 
 ## all
 
-28 students are here
-28 élèves présents
-
 French
 Anglais
 
@@ -37,32 +34,14 @@ Nous certifions que
 Salma Idrissi
 =
 
-has passed Maths, Level 2
-a réussi Maths, niveau 2
-
 12 June 2026
 12 juin 2026
 
 No. 0418
 N° 0418
 
-I don’t understand fractions.
-Je ne comprends pas les fractions.
-
-Cut a pizza into 4. You eat one slice. That is ¼.
-Coupe une pizza en 4. Tu manges une part. C’est ¼.
-
-Exactly.
-Exactement.
-
-Premium
-=
-
 Send us your notes. We make the lessons.
 Envoyez vos notes. Nous créons les cours.
-
-Ask about Premium
-Demander l’offre Premium
 
 Video lesson
 Cours vidéo
@@ -103,12 +82,6 @@ Voir l’offre solo
 Four moments in an online academy: a live class, a quiz, an AI tutor and a certificate.
 Quatre moments d’une académie en ligne : un cours en direct, un quiz, un tuteur IA et un certificat.
 
-Maths with Mr Karim
-Maths avec M. Karim
-
-Is it true for every triangle?
-C’est vrai pour tous les triangles ?
-
 Which planet is this?
 Quelle est cette planète ?
 
@@ -123,9 +96,6 @@ Mars
 
 The red spot is a storm. It is wider than the Earth.
 La tache rouge est une tempête. Elle est plus large que la Terre.
-
-So two slices is ½?
-Donc deux parts font ½ ?
 
 Take a lesson
 Suivre une leçon
@@ -181,29 +151,8 @@ Au matin, elle a rattrapé la classe.
 Also possible: online payments, a parents’ view, groups and several languages.
 Aussi possible : paiement en ligne, espace parents, groupes et plusieurs langues.
 
-I don’t get why it is squared.
-Je ne vois pas pourquoi c’est au carré.
-
 Oh! Now I see it.
 Ah ! Là, je comprends.
-
-Nadia passed lesson 4
-Nadia a réussi la leçon 4
-
-Her parents got the news too
-Ses parents sont prévenus aussi
-
-Everyone
-Tous
-
-Stuck
-Bloquée
-
-Helped
-Aidée
-
-On track
-À jour
 
 why squares??
 pourquoi au carré ??
@@ -270,3 +219,63 @@ Je le veux pour mes élèves
 
 Take it again
 Recommencer
+
+Live, 28 students are here
+En direct, 28 élèves sont là
+
+Salma asks
+Salma demande
+
+Why is it as high as it is wide?
+Pourquoi est-il aussi haut que large ?
+
+Astronomy, quiz 2
+Astronomie, quiz 2
+
+AI tutor, 21:40
+Tuteur IA, 21:40
+
+Did Socrates write any books?
+Socrate a-t-il écrit des livres ?
+
+None. We know him through Plato, his student.
+Aucun. Nous le connaissons par Platon, son élève.
+
+So how do we know what he said?
+Alors comment savoir ce qu’il a dit ?
+
+We don’t, for certain. What do you think?
+On ne le sait pas vraiment. Et vous, qu’en pensez-vous ?
+
+has passed History of architecture
+a réussi Histoire de l’architecture
+
+A school that stays open long after the last bell.
+Une école qui reste ouverte bien après la dernière sonnerie.
+
+History of architecture
+Histoire de l’architecture
+
+Lesson
+Leçon
+
+Mark
+Note
+
+Walk through a finished academy.
+Visitez une académie terminée.
+
+Open Atlas Academy
+Ouvrir l’Académie Atlas
+
+With Premium you teach, and we do the filming, the quizzes and the summaries.
+Avec Premium, vous enseignez. Nous faisons les vidéos, les quiz et les résumés.
+
+I don’t get why it doesn’t fall down.
+Je ne comprends pas pourquoi ça tient debout.
+
+Each stone leans on the next one. Take one out, and what happens?
+Chaque pierre s’appuie sur la suivante. Si on en enlève une, que se passe-t-il ?
+
+Oh! Now I see it.
+Ah ! Maintenant je vois.

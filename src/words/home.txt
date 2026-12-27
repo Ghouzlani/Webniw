@@ -41,9 +41,6 @@ Boutique
 What we build
 Ce que nous créons
 
-Level 2 passed
-Niveau 2 réussi
-
 Your own learning platform, with videos, quizzes and certificates.
 Votre plateforme de cours, avec vidéos, quiz et certificats.
 
@@ -55,12 +52,6 @@ Un site où vos clients vous trouvent, vous font confiance et réservent.
 
 An online shop that takes orders and payments day and night.
 Une boutique qui prend commandes et paiements jour et nuit.
-
-Basket
-Panier
-
-Pay now
-Payer
 
 It starts with a chat
 Tout commence par un échange
@@ -143,35 +134,11 @@ Welcome
 Bienvenidos
 =
 
-Order
-Commander
-
 New message
 Nouveau message
 
 The croissant is 14 MAD now.
 Le croissant est à 14 MAD.
-
-Address
-Adresse
-
-Screens
-Écrans
-
-Speed
-Vitesse
-
-Google
-=
-
-Languages
-Langues
-
-Changes
-Retouches
-
-Coffee is ready. Tell us your idea.
-Le café est prêt. Racontez-nous.
 
 I’m a model and I need a portfolio
 Je suis mannequin et je veux un portfolio
@@ -203,9 +170,6 @@ Je dirige une école
 Great. Then the first lesson should be right there.
 Parfait. Alors la première leçon doit être juste là.
 
-Maths, physics, languages
-Maths, physique, langues
-
 Take a lesson
 Suivre une leçon
 
@@ -220,9 +184,6 @@ Je propose un service
 
 Good. Then people must trust you at first sight.
 D’accord. Alors on doit vous faire confiance au premier regard.
-
-Family therapist
-Thérapeute familiale
 
 Read my reviews
 Lire mes avis
@@ -308,9 +269,6 @@ Votre nom
 You’re in
 C’est fait
 
-“I would come back tomorrow.”
-« Je reviendrais demain. »
-
 In your basket
 Dans votre panier
 
@@ -319,3 +277,99 @@ Dans votre panier
 
 Open until 20:00
 Ouvert jusqu’à 20:00
+
+Philosophy, lesson 4
+Philosophie, leçon 4
+
+Who taught Plato?
+Qui a été le maître de Platon ?
+
+Aristotle
+Aristote
+
+Socrates
+Socrate
+
+Homer
+Homère
+
+Tall vase
+Grand vase
+
+Small vase
+Petit vase
+
+Speckled vase
+Vase moucheté
+
+We design for people who are judged at first sight.
+Nous créons pour ceux qu’on juge au premier regard.
+
+Same ring. Same price. Which one would you buy?
+Même bague. Même prix. Laquelle achèteriez-vous ?
+
+Nour Joaillerie
+=
+
+Solitaire
+=
+
+White gold, one diamond
+Or blanc, un diamant
+
+Nour Jewelry
+Bijoux Nour
+
+Home
+Accueil
+
+About us
+Qui sommes-nous
+
+Products
+Produits
+
+Gallery
+Galerie
+
+Contact
+=
+
+Welcome to our website!
+Bienvenue sur notre site web !
+
+We are a professional company offering quality products and good service to all our customers. Please contact us for more information about our products.
+Nous sommes une entreprise professionnelle qui offre des produits de qualité et un bon service à tous nos clients. Contactez-nous pour plus d’informations sur nos produits.
+
+Price: 48,000 MAD
+Prix : 48 000 MAD
+
+CLICK HERE
+CLIQUEZ ICI
+
+Best viewed on a computer
+À consulter sur un ordinateur
+
+Compare an ordinary website with ours
+Comparez un site ordinaire avec le nôtre
+
+Then we build the real one, and it looks after itself.
+Ensuite nous créons le vrai, et il s’occupe de tout.
+
+The first result
+Le premier résultat
+
+Benvenuti
+=
+
+Tell us your idea. We will show you how it looks.
+Racontez-nous votre idée. Nous vous montrerons à quoi elle ressemble.
+
+Philosophy, history, languages
+Philosophie, histoire, langues
+
+Lawyer, Rabat
+Avocate, Rabat
+
+“She explained everything.”
+« Elle m’a tout expliqué. »

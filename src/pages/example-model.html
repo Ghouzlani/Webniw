@@ -1,0 +1,27 @@
+<!--{"title":"Imane Sefrioui, an example portfolio by Webniw","description":"A finished model portfolio you can walk through: the looks, the book, the card and the booking calendar.","example":"model","fonts":["ex-instrument"],"header":"header-example","footer":false,"theme":"#16060c","robots":"noindex","share":"models","set":{"kind":"model","back":"/models"}}-->
+<header class="top"><a class="top__n" href="#home">Imane Sefrioui</a><nav aria-label="Imane Sefrioui"><a href="#book" data-to="book">Book</a><a href="#card" data-to="card">Card</a><a href="#booking" data-to="booking">Booking</a></nav></header>
+<section class="v home is-on" id="home" aria-label="Looks">
+  <h1 class="name" aria-label="Imane Sefrioui"><span aria-hidden="true">Imane</span><span aria-hidden="true">Sefrioui</span></h1>
+  <div class="looks" id="looks"></div>
+  <div class="look__f"><p id="look-n" aria-live="polite"></p><p class="look__b"><button type="button" id="prev" aria-label="Previous">{{i:arrow-left}}</button><button type="button" id="next" aria-label="Next">{{i:arrow-right}}</button></p></div>
+</section>
+<section class="v book" id="book"><h1 class="sr">Book</h1>
+  <div class="wall">
+    <figure class="f1" data-in><img src="/assets/img/ed-emerald.webp" alt="Imane in a yellow cape in front of a green wall" width="880" height="1100"></figure>
+    <figure class="f2" data-in>{{>pic pic=runway|when=loading="lazy"}}<figcaption>Runway, Marrakech</figcaption></figure>
+    <figure class="f3" data-in><img src="/assets/img/ed-profile.webp" alt="Imane in profile, with a gold earring" width="880" height="1100" loading="lazy"></figure>
+    <figure class="f4" data-in><img src="/assets/img/ed-gown.webp" alt="Imane from behind, in a long red cape" width="880" height="1100" loading="lazy"></figure>
+    <figure class="f5" data-in>{{>pic pic=safran|when=loading="lazy"}}<figcaption>Maison Safran</figcaption></figure>
+    <figure class="f6" data-in><img src="/assets/img/ed-cape.webp" alt="Imane in a white cape in front of a blue wall" width="880" height="1100" loading="lazy"></figure>
+    <figure class="f7" data-in><img src="/assets/img/ed-bronze.webp" alt="Imane in profile, in a dark room" width="880" height="1100" loading="lazy"></figure>
+    <figure class="f8" data-in><img src="/assets/img/ed-amber.webp" alt="Imane in a long dark cape in front of an orange wall" width="880" height="1100" loading="lazy"></figure>
+  </div>
+  <a class="next" href="#booking"><span>Book Imane</span>{{i:arrow-right}}</a>
+</section>
+<section class="v card" id="card"><div class="card__p"><img src="/assets/img/big-pale-s.avif" alt="Imane in profile, with a gold earring" width="900" height="1400"></div>
+  <div class="card__t"><h1 class="r">176</h1><dl><div class="r" style="--d:1"><dt>Bust</dt><dd>84</dd></div><div class="r" style="--d:2"><dt>Waist</dt><dd>62</dd></div><div class="r" style="--d:3"><dt>Hips</dt><dd>90</dd></div><div class="r" style="--d:4"><dt>Shoes</dt><dd>39</dd></div><div class="r" style="--d:5"><dt>Hair</dt><dd>Black</dd></div><div class="r" style="--d:6"><dt>Eyes</dt><dd>Brown</dd></div></dl><button class="next next--b r" style="--d:7" type="button" id="print"><span>Print the card</span></button></div></section>
+<section class="v booking" id="booking"><div class="bk__p"><img src="/assets/img/big-blue-s.avif" alt="" width="900" height="1400"></div><form class="bk" id="form"><h1 class="r">When do you need me?</h1>
+  <fieldset class="kinds r" style="--d:1"><legend class="sr">Kind of work</legend><label><input type="radio" name="kind" value="Runway" checked><span>Runway</span></label><label><input type="radio" name="kind" value="Campaign"><span>Campaign</span></label><label><input type="radio" name="kind" value="Fitting"><span>Fitting</span></label></fieldset>
+  <div class="cal r" style="--d:2"><p class="cal__m"><b id="month"></b><button type="button" id="cal-p" aria-label="Previous month">{{i:arrow-left}}</button><button type="button" id="cal-n" aria-label="Next month">{{i:arrow-right}}</button></p><div class="cal__d" id="days"></div></div>
+  <button class="next next--b r" style="--d:3" type="submit" id="ask" disabled><span id="ask-t">Choose a day</span></button></form></section>
+<footer class="end"><p class="note">Imane Sefrioui is a fictional model made in 3D by Webniw.</p></footer>

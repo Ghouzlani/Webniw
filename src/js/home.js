@@ -16,14 +16,14 @@ const PART = {
   call: `<p class="line">${PHONE}<span><b>Call now</b><small>Free until 18:00</small></span></p>`,
   learn: `<p class="line">${PLAY}<span><b>Lesson 1</b><small>6 minutes</small></span></p><i class="bar"></i>`,
   join: `<b>Join the class</b><p class="fake">Your name</p><p class="ok">${TICK}You’re in</p>`,
-  read: `<b>“I would come back tomorrow.”</b><small>Sara, March</small>`,
+  read: `<b>“She explained everything.”</b><small>Sara, March</small>`,
   buy: `<p class="line">${pic('home-lamp')}<span><b>Reading lamp</b><small>640 MAD</small></span></p><p class="ok">${TICK}In your basket</p>`,
   visit: `<p class="line">${PIN}<span><b>12, rue des Orangers</b><small>Open until 20:00</small></span></p>`
 };
 const KIND = {
   model: { me: 'I’m a model', say: 'Lovely. Then your photos should fill the screen.', name: 'Imane Sefrioui', work: 'Model, Casablanca', can: { book: 'Book me', look: 'See my photos', call: 'Call my agent' } },
   academy: { me: 'I run a school', say: 'Great. Then the first lesson should be right there.', name: 'Atlas Academy', work: 'Philosophy, history, languages', can: { learn: 'Take a lesson', join: 'Sign up', call: 'Call the school' } },
-  professional: { me: 'I offer a service', say: 'Good. Then people must trust you at first sight.', name: 'Lina Berrada', work: 'Family therapist', can: { book: 'Book a time', read: 'Read my reviews', call: 'Call me' } },
+  professional: { me: 'I offer a service', say: 'Good. Then people must trust you at first sight.', name: 'Lina Berrada', work: 'Lawyer, Rabat', can: { book: 'Book a time', read: 'Read my reviews', call: 'Call me' } },
   store: { me: 'I sell things', say: 'Nice. Then your product is the star.', name: 'Maison Nour', work: 'Furniture and lighting', can: { buy: 'Buy', visit: 'Find my shop', call: 'Write to me' } }
 };
 const LOOK = { elegant: ['Elegant', 'Elegant. Good choice.'], bold: ['Bold', 'Bold. I like it.'], soft: ['Soft', 'Soft and calm. Done.'] };

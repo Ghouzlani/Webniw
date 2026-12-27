@@ -20,12 +20,6 @@ Tout sur vous, en une page.
 Your card, your book, your bookings.
 Votre carte, votre book, vos réservations.
 
-Start my portfolio
-Créer mon portfolio
-
-See how
-Découvrir
-
 A 3D model turning slowly, with the details we put on your page: height 176 cm, bust 84, waist 62, hips 90, black hair, brown eyes, shoe size 39.
 Un mannequin en 3D qui tourne lentement, avec les détails que nous mettons sur votre page : taille 176 cm, poitrine 84, tour de taille 62, hanches 90, cheveux noirs, yeux marron, pointure 39.
 
@@ -80,9 +74,6 @@ Défilé
 Opening look
 Ouverture
 
-Campaign
-Campagne
-
 Lead model
 Visage principal
 
@@ -119,9 +110,6 @@ Et votre carte, prête à envoyer.
 Cover
 Couverture
 
-Jobs
-Contrats
-
 Imane
 =
 
@@ -149,9 +137,6 @@ Looks
 Take a photo
 Photographier
 
-Magazine
-=
-
 Clients book you from your own page
 On vous réserve depuis votre page
 
@@ -175,3 +160,15 @@ J’ai déjà des photos
 
 I work with an agency
 Je travaille avec une agence
+
+The casting ends. Your page stays.
+Le casting se termine. Votre page reste.
+
+Photo
+=
+
+Walk through a finished portfolio.
+Visitez un portfolio terminé.
+
+Open Imane Sefrioui
+Ouvrir Imane Sefrioui

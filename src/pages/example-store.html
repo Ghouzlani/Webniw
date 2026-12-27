@@ -1,0 +1,14 @@
+<!--{"title":"Alba, an example store by Webniw","description":"A finished jewellery store you can walk through: the collection, the pieces, the bag and the order.","example":"store","fonts":["ex-italiana","ex-jost"],"header":"header-example","footer":false,"theme":"#16060c","robots":"noindex","share":"stores","set":{"kind":"store","back":"/stores"}}-->
+<header class="top"><nav aria-label="Alba"><a href="#collection" data-to="collection">Collection</a><a href="#visit" data-to="visit">Visit us</a></nav><a class="top__n" href="#home" aria-label="Alba, home">Alba</a><a class="top__b" href="#bag" data-to="bag">Bag <b id="n">0</b></a></header>
+<section class="v home is-on" id="home">
+  <div class="hero">{{>pic pic=ring|when=fetchpriority="high"}}<div class="hero__t"><h1 class="r">Light,<br>held still.</h1><a class="go r" style="--d:2" href="#collection"><span>The collection</span>{{i:arrow-right}}</a></div></div>
+  <div class="duo"><a class="w ph" data-in href="#piece/necklace"><img src="/assets/img/alba-necklace.avif" alt="A gold necklace with a crescent moon" width="1200" height="1500" loading="lazy"></a><div class="duo__t"><h2 class="r" data-in>A moon you can take with you.</h2><p class="r" data-in style="--d:1">Eleven small stones on a crescent of dark gold.</p><a class="go r" data-in style="--d:2" href="#piece/necklace"><span>Moon necklace</span>{{i:arrow-right}}</a></div></div>
+  <div class="duo duo--b"><a class="w ph" data-in href="#piece/bracelet"><img src="/assets/img/alba-bracelet.avif" alt="A rose gold bracelet set with small stones" width="1200" height="1500" loading="lazy"></a><div class="duo__t"><h2 class="r" data-in>Lace, made of rose gold.</h2><a class="go r" data-in style="--d:1" href="#piece/bracelet"><span>Rose bracelet</span>{{i:arrow-right}}</a></div></div>
+</section>
+<section class="v col" id="collection"><h1 class="r">Collection</h1>
+  <ul class="col__l" id="list"></ul>
+</section>
+<section class="v piece" id="piece"><div id="one"></div></section>
+<section class="v bag" id="bag"><div id="cart"></div></section>
+<section class="v visit" id="visit">{{>pic pic=diam|when=loading="lazy"}}<div class="visit__t"><h1 class="r">Try it on, in daylight.</h1><p class="r" style="--d:1">Tuesday to Saturday, 10:00 to 19:00<br>Casablanca</p><a class="go r" style="--d:2" href="#collection"><span>The collection</span>{{i:arrow-right}}</a></div></section>
+<footer class="end"><a href="#home">Alba</a><p class="note">Alba is a fictional store made by Webniw. Nothing here is sold.</p></footer>

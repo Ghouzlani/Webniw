@@ -51,9 +51,6 @@ Pause
 Choose an example
 Choisissez un exemple
 
-Live
-En direct
-
 Next
 Suivant
 
@@ -87,17 +84,11 @@ Académie Atlas
 Pythagoras
 Pythagore
 
-Quick quiz
-Quiz rapide
-
 AI tutor
 Tuteur IA
 
 Why squares?
 Pourquoi des carrés ?
-
-Picture a tile on each side. The two small ones fill the big one.
-Imaginez un carreau sur chaque côté. Les deux petits remplissent le grand.
 
 a² + b² = c²
 =
@@ -141,9 +132,6 @@ Prendre rendez-vous
 March
 Mars
 
-Booked for 10:30
-Réservé à 10:30
-
 Lina Berrada
 =
 
@@ -156,14 +144,8 @@ Omar T.
 Architect
 Architecte
 
-“He listened, then he drew.”
-« Il a écouté, puis il a dessiné. »
-
 Nadia E.
 =
-
-Added to basket
-Ajouté au panier
 
 Maison Safran
 =
@@ -177,9 +159,6 @@ Croissant au beurre
 Cookie box
 Boîte de cookies
 
-Six cupcakes
-=
-
 House coffee
 Café maison
 
@@ -189,15 +168,6 @@ Chaise Tilda
 Reading lamp
 Lampe de lecture
 
-Copper pendant
-Lampe cuivre
-
-Stoneware cups
-Tasses en grès
-
-Paid
-Payé
-
 New booking
 Nouvelle réservation
 
@@ -206,9 +176,6 @@ Parlez-nous de votre projet
 
 Send
 Envoyer
-
-Examples
-Exemples
 
 We reply within one working day.
 Réponse sous un jour ouvré.
@@ -221,3 +188,57 @@ Son activé
 
 Adam Tazi
 =
+
+An example by Webniw
+Un exemple par Webniw
+
+Get one like this
+Je veux le même
+
+Previous
+Précédent
+
+Drag
+Glissez
+
+Open
+Ouvrir
+
+Turn
+Tournez
+
+See an example
+Voir un exemple
+
+Add to basket
+Ajouter au panier
+
+Alba
+=
+
+Imane
+=
+
+Sefrioui
+=
+
+Hair
+Cheveux
+
+Black
+Noirs
+
+Runway
+Défilé
+
+Campaign
+Campagne
+
+Fitting
+Essayage
+
+Booked, 12 March at 10:30
+Réservé, le 12 mars à 10:30
+
+This page is on another planet.
+Cette page est sur une autre planète.

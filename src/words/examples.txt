@@ -1,0 +1,651 @@
+## example-academy ex-academy.js
+
+Atlas Academy, an example school by Webniw
+Académie Atlas, un exemple d’école par Webniw
+
+A finished online school you can walk through: the courses, four real lessons, the questions and the certificate.
+Une école en ligne terminée, à visiter : les cours, quatre vraies leçons, les questions et le certificat.
+
+Courses
+Cours
+
+My desk
+Mon bureau
+
+Curiosity,
+La curiosité,
+
+taken seriously
+prise au sérieux
+
+Take a lesson
+Suivre une leçon
+
+See the courses
+Voir les cours
+
+Atlas Academy is a fictional school made by Webniw. The lessons are real.
+L’Académie Atlas est une école fictive créée par Webniw. Les leçons sont vraies.
+
+Astronomy
+Astronomie
+
+Mathematics
+Mathématiques
+
+History
+Histoire
+
+Philosophy
+Philosophie
+
+Why the Moon changes shape
+Pourquoi la Lune change de forme
+
+It never does. The Sun always lights one half of it.
+Elle n’en change jamais. Le Soleil en éclaire toujours une moitié.
+
+What changes is how much of that bright half we can see from here. Move the Moon around the Earth and watch.
+Ce qui change, c’est la part de cette moitié que nous voyons d’ici. Déplacez la Lune autour de la Terre et regardez.
+
+When is the Moon full?
+Quand la Lune est-elle pleine ?
+
+When we see all of its bright half
+Quand nous voyons toute sa moitié éclairée
+
+When it is closest to the Earth
+Quand elle est au plus près de la Terre
+
+When it leaves the Earth’s shadow
+Quand elle sort de l’ombre de la Terre
+
+The Sun, the Earth and the Moon are then almost in a line, with us in the middle.
+Le Soleil, la Terre et la Lune sont alors presque alignés, avec nous au milieu.
+
+What hides the other half at half moon?
+Qu’est-ce qui cache l’autre moitié à la demi-lune ?
+
+Nothing: it is night on that side
+Rien : il fait nuit de ce côté
+
+The shadow of the Earth
+L’ombre de la Terre
+
+The clouds
+Les nuages
+
+The Earth’s shadow only reaches the Moon during an eclipse.
+L’ombre de la Terre n’atteint la Lune que pendant une éclipse.
+
+How many handshakes?
+Combien de poignées de main ?
+
+Everyone in the room shakes hands with everyone else, once. Add people and count the lines.
+Dans la salle, chacun serre une fois la main de tous les autres. Ajoutez des personnes et comptez les lignes.
+
+Each person greets all the others. That counts every handshake twice, so we divide by two.
+Chacun salue tous les autres. Chaque poignée de main est alors comptée deux fois : on divise donc par deux.
+
+Six people. How many handshakes?
+Six personnes. Combien de poignées de main ?
+
+Six times five is thirty, and half of that is fifteen.
+Six fois cinq font trente, et la moitié fait quinze.
+
+One more person walks in. How many new handshakes?
+Une personne de plus arrive. Combien de nouvelles poignées de main ?
+
+One for each person already there
+Une pour chaque personne déjà là
+
+Two
+Deux
+
+Always seven
+Toujours sept
+
+The new person greets everyone who was already in the room.
+La nouvelle personne salue tous ceux qui étaient déjà dans la salle.
+
+How an arch stands
+Comment une arche tient debout
+
+An arch is made of stones that would all fall alone. Together they lean on each other, and the weight above only presses them tighter.
+Une arche est faite de pierres qui, seules, tomberaient toutes. Ensemble, elles s’appuient les unes sur les autres, et le poids du dessus ne fait que les serrer.
+
+Builders held the stones up with a wooden frame. The last stone goes in at the top. Then the frame can go.
+Les bâtisseurs tenaient les pierres avec un cintre en bois. La dernière pierre se pose au sommet. Ensuite, on retire le cintre.
+
+What holds the stones together?
+Qu’est-ce qui tient les pierres ensemble ?
+
+The weight that presses on them
+Le poids qui les presse
+
+Nails
+Des clous
+
+The paint
+La peinture
+
+The more it carries, the tighter the stones press on each other.
+Plus elle porte, plus les pierres se serrent.
+
+When can the wooden frame go?
+Quand peut-on retirer le cintre ?
+
+After the last stone
+Après la dernière pierre
+
+After the first stone
+Après la première pierre
+
+Never
+Jamais
+
+Without the stone at the top, the two sides fall inwards.
+Sans la pierre du sommet, les deux côtés tombent vers l’intérieur.
+
+The man who knew nothing
+L’homme qui ne savait rien
+
+A friend of Socrates asked the oracle at Delphi whether anyone was wiser than him. The answer was no.
+Un ami de Socrate demanda à l’oracle de Delphes si quelqu’un était plus sage que lui. La réponse fut non.
+
+Socrates did not believe it. He questioned the wisest people of Athens, and found that they thought they knew what they did not. He at least knew that he did not know.
+Socrate n’y crut pas. Il interrogea les plus sages d’Athènes, et découvrit qu’ils croyaient savoir ce qu’ils ne savaient pas. Lui, au moins, savait qu’il ne savait pas.
+
+Why was Socrates the wisest, in the end?
+Pourquoi Socrate était-il finalement le plus sage ?
+
+He knew where his knowledge stopped
+Il savait où s’arrêtait son savoir
+
+He had read the most books
+Il avait lu le plus de livres
+
+He won every argument
+Il gagnait tous les débats
+
+He did not claim to know what he did not know.
+Il ne prétendait pas savoir ce qu’il ignorait.
+
+What did he do with the oracle’s answer?
+Qu’a-t-il fait de la réponse de l’oracle ?
+
+He tested it with questions
+Il l’a mise à l’épreuve par des questions
+
+He wrote it down
+Il l’a écrite
+
+He kept it secret
+Il l’a gardée secrète
+
+Plato tells this story in the Apology.
+Platon raconte cette histoire dans l’Apologie.
+
+Take the lesson
+Suivre la leçon
+
+New moon
+Nouvelle lune
+
+Young crescent
+Premier croissant
+
+First half
+Premier quartier
+
+Almost full
+Presque pleine
+
+Full moon
+Pleine lune
+
+Just past full
+Un peu après la pleine lune
+
+Last half
+Dernier quartier
+
+Old crescent
+Dernier croissant
+
+Move the Moon
+Déplacez la Lune
+
+handshakes
+poignées de main
+
+people
+personnes
+
+Try two questions
+Essayer deux questions
+
+Passed. Well done.
+Réussi. Bravo.
+
+Your certificate is on your desk.
+Votre certificat est sur votre bureau.
+
+See the certificate
+Voir le certificat
+
+Not quite. Try another one.
+Pas tout à fait. Essayez encore.
+
+Next question
+Question suivante
+
+Finish the lesson
+Finir la leçon
+
+You passed.
+C’est réussi.
+
+Your desk is ready.
+Votre bureau est prêt.
+
+Passed
+Réussi
+
+Get a school like this
+Je veux une école comme celle-ci
+
+This certifies that a curious visitor has passed
+Ce certificat atteste qu’un visiteur curieux a réussi
+
+## example-model ex-model.js
+
+Imane Sefrioui, an example portfolio by Webniw
+Imane Sefrioui, un exemple de portfolio par Webniw
+
+A finished model portfolio you can walk through: the looks, the book, the card and the booking calendar.
+Un portfolio de mannequin terminé, à visiter : les looks, le book, le composite et le calendrier de réservation.
+
+Book
+=
+
+Card
+Composite
+
+Booking
+Réserver
+
+Looks
+=
+
+Imane in a yellow cape in front of a green wall
+Imane en cape jaune devant un mur vert
+
+Runway, Marrakech
+Défilé, Marrakech
+
+Imane in profile, with a gold earring
+Imane de profil, avec une boucle d’oreille dorée
+
+Imane from behind, in a long red cape
+Imane de dos, en longue cape rouge
+
+Imane in a white cape in front of a blue wall
+Imane en cape blanche devant un mur bleu
+
+Imane in profile, in a dark room
+Imane de profil, dans une pièce sombre
+
+Imane in a long dark cape in front of an orange wall
+Imane en longue cape sombre devant un mur orange
+
+Book Imane
+Réserver Imane
+
+Print the card
+Imprimer le composite
+
+When do you need me?
+Quand avez-vous besoin de moi ?
+
+Kind of work
+Type de travail
+
+Previous month
+Mois précédent
+
+Next month
+Mois suivant
+
+Choose a day
+Choisissez un jour
+
+Imane Sefrioui is a fictional model made in 3D by Webniw.
+Imane Sefrioui est un mannequin fictif créé en 3D par Webniw.
+
+Portrait, 2026
+=
+
+Verde, autumn
+Verde, automne
+
+Rouge, winter
+Rouge, hiver
+
+Bleu, spring
+Bleu, printemps
+
+Ambre, summer
+Ambre, été
+
+Portrait, Paris
+=
+
+Request sent.
+Demande envoyée.
+
+In your own portfolio, it would reach your phone now. This is an example: nothing was sent.
+Dans votre portfolio, elle arriverait maintenant sur votre téléphone. Ceci est un exemple : rien n’a été envoyé.
+
+Get a portfolio like this
+Je veux un portfolio comme celui-ci
+
+## example-professional ex-professional.js
+
+Lina Berrada, an example website by Webniw
+Lina Berrada, un exemple de site par Webniw
+
+A finished website for a lawyer you can walk through: the cases, what to bring, and the booking.
+Un site d’avocate terminé, à visiter : les affaires, ce qu’il faut apporter et la prise de rendez-vous.
+
+How I help
+Mon aide
+
+Someone
+Quelqu’un
+
+on your side.
+à vos côtés.
+
+Lina Berrada, lawyer in Rabat
+Lina Berrada, avocate à Rabat
+
+What is on your mind?
+Qu’est-ce qui vous préoccupe ?
+
+Lina Berrada is a fictional lawyer made up by Webniw. Nothing here is legal advice.
+Lina Berrada est une avocate fictive inventée par Webniw. Rien ici n’est un conseil juridique.
+
+A contract to sign
+Un contrat à signer
+
+Send it to me before you sign. We read it together, line by line.
+Envoyez-le-moi avant de signer. Nous le lirons ensemble, ligne par ligne.
+
+I read the contract before we meet.
+Je lis le contrat avant notre rencontre.
+
+I show you what helps you and what does not.
+Je vous montre ce qui vous protège et ce qui ne vous protège pas.
+
+I write the changes to ask for.
+J’écris les changements à demander.
+
+The contract, even unfinished
+Le contrat, même inachevé
+
+The messages about it
+Les messages à son sujet
+
+Your questions, in any order
+Vos questions, dans le désordre
+
+A family matter
+Une affaire de famille
+
+These things are never only about papers. We take the time it needs.
+Ce n’est jamais qu’une question de papiers. Nous prenons le temps qu’il faut.
+
+You tell me what happened, at your pace.
+Vous me racontez, à votre rythme.
+
+I explain what can happen next.
+Je vous explique ce qui peut arriver ensuite.
+
+We choose the calmest way there.
+Nous choisissons le chemin le plus calme.
+
+Your family book
+Votre livret de famille
+
+Any letter you received
+Les lettres que vous avez reçues
+
+What matters most to you
+Ce qui compte le plus pour vous
+
+Trouble at work
+Un problème au travail
+
+Before you answer that letter, let us read it together.
+Avant de répondre à cette lettre, lisons-la ensemble.
+
+We put the events in order.
+Nous remettons les faits dans l’ordre.
+
+I look at what was promised in writing.
+Je regarde ce qui a été promis par écrit.
+
+I speak to the company for you.
+Je parle à l’entreprise pour vous.
+
+Your work contract
+Votre contrat de travail
+
+Your last pay slips
+Vos derniers bulletins de paie
+
+The letter, if there is one
+La lettre, s’il y en a une
+
+A home to buy
+Un logement à acheter
+
+It is a beautiful day. Let us make sure it stays one.
+C’est un beau jour. Faisons en sorte qu’il le reste.
+
+I check who really owns the place.
+Je vérifie à qui le bien appartient vraiment.
+
+I read the promise of sale with you.
+Je lis la promesse de vente avec vous.
+
+I come with you to sign.
+Je viens signer avec vous.
+
+The address
+L’adresse
+
+The promise of sale
+La promesse de vente
+
+The letter from your bank
+La lettre de votre banque
+
+What we do together
+Ce que nous faisons ensemble
+
+Bring with you
+À apporter
+
+When suits you?
+Quand cela vous convient-il ?
+
+It is about
+Il s’agit de :
+
+Choose a day
+Choisissez un jour
+
+Choose a time
+Choisissez une heure
+
+Where
+Où
+
+By video
+En vidéo
+
+At the office
+Au cabinet
+
+See you then.
+À bientôt.
+
+On your own website, the appointment would now be in your calendar. This is an example: nothing was booked.
+Sur votre site, le rendez-vous serait maintenant dans votre calendrier. Ceci est un exemple : rien n’a été réservé.
+
+Get a website like this
+Je veux un site comme celui-ci
+
+## example-professional
+
+Book a time
+Rendez-vous
+
+## example-store ex-store.js
+
+Alba, an example store by Webniw
+Alba, un exemple de boutique par Webniw
+
+A finished jewellery store you can walk through: the collection, the pieces, the bag and the order.
+Une bijouterie terminée, à visiter : la collection, les pièces, le sac et la commande.
+
+Collection
+=
+
+Visit us
+Nous rendre visite
+
+Alba, home
+Alba, accueil
+
+Bag
+Sac
+
+Light,
+La lumière,
+
+held still.
+retenue.
+
+The collection
+La collection
+
+A gold necklace with a crescent moon
+Un collier doré avec un croissant de lune
+
+A moon you can take with you.
+Une lune à porter sur soi.
+
+Eleven small stones on a crescent of dark gold.
+Onze petites pierres sur un croissant d’or sombre.
+
+Moon necklace
+Collier Lune
+
+A rose gold bracelet set with small stones
+Un bracelet en or rose serti de petites pierres
+
+Lace, made of rose gold.
+De la dentelle, en or rose.
+
+Rose bracelet
+Bracelet Rose
+
+Try it on, in daylight.
+Venez l’essayer, à la lumière du jour.
+
+Tuesday to Saturday, 10:00 to 19:00
+Du mardi au samedi, de 10:00 à 19:00
+
+Casablanca
+=
+
+Alba is a fictional store made by Webniw. Nothing here is sold.
+Alba est une boutique fictive créée par Webniw. Rien n’est à vendre ici.
+
+Halo ring
+Bague Halo
+
+A white gold ring with a round diamond
+Une bague en or blanc avec un diamant rond
+
+A round diamond inside a circle of smaller ones, on a band of white gold.
+Un diamant rond au centre d’un cercle de petits diamants, sur un anneau d’or blanc.
+
+Your size
+Votre taille
+
+Open curves of rose gold, each one set by hand.
+Des courbes ajourées en or rose, serties une à une à la main.
+
+Your wrist
+Votre poignet
+
+A crescent of dark gold and small stones, on a long chain.
+Un croissant d’or sombre et de petites pierres, sur une longue chaîne.
+
+The chain
+La chaîne
+
+Night earrings
+Boucles Nuit
+
+Two earrings with blue stones on a green leaf
+Deux boucles d’oreilles à pierres bleues sur une feuille verte
+
+Two deep blue drops, framed by cut crystal.
+Deux gouttes d’un bleu profond, entourées de cristal taillé.
+
+In a gift box, with a card
+Dans un écrin, avec une carte
+
+Engraved inside, if you like
+Gravé à l’intérieur, si vous voulez
+
+Always
+Toujours
+
+Add to the bag
+Ajouter au sac
+
+It is in your bag. See the bag
+C’est dans votre sac. Voir le sac
+
+Your bag is empty.
+Votre sac est vide.
+
+Your bag
+Votre sac
+
+One less
+Un de moins
+
+One more
+Un de plus
+
+Total
+=
+
+Order
+Commander
+
+Thank you.
+Merci.
+
+In your own store, the order would reach your phone now. This is an example: nothing was sold or paid.
+Dans votre boutique, la commande arriverait maintenant sur votre téléphone. Ceci est un exemple : rien n’a été vendu ni payé.
+
+Get a store like this
+Je veux une boutique comme celle-ci

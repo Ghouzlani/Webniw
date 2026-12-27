@@ -1,8 +1,5 @@
 ## stores stores.js
 
-Four example stores: jewellery, a bakery, fashion and furniture.
-Quatre exemples de boutiques : bijoux, boulangerie, mode et meubles.
-
 Online stores. Webniw
 Boutiques en ligne. Webniw
 
@@ -18,12 +15,6 @@ Une boutique où l’on aime acheter.
 Designed for what you sell.
 Pensée pour ce que vous vendez.
 
-Start my store
-Créer ma boutique
-
-Try one
-Essayer
-
 Halo ring
 Bague Halo
 
@@ -33,9 +24,6 @@ Bracelet Rose
 Moon necklace
 Collier Lune
 
-Azur earrings
-Boucles Azur
-
 White cape
 Cape blanche
 
@@ -44,9 +32,6 @@ Sac Médina
 
 Saffron cape
 Cape safran
-
-Ruby bag
-Sac rubis
 
 Jewellery
 Bijoux
@@ -168,5 +153,20 @@ Je vends des vêtements
 I have a bakery
 J’ai une boulangerie
 
-I make things by hand
-Je fabrique à la main
+Four example stores: jewellery, fashion, furniture and a bakery.
+Quatre exemples de boutiques : bijoux, mode, meubles et boulangerie.
+
+Fournil Amina
+=
+
+A beautiful shop window, open to the whole country.
+Une belle vitrine, ouverte à tout le pays.
+
+Walk through a finished store.
+Visitez une boutique terminée.
+
+Open Alba
+Ouvrir Alba
+
+I make jewellery
+Je crée des bijoux
