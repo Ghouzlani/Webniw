@@ -1,10 +1,10 @@
 # Webniw
 
-The website of Webniw: online academies, portfolios for models and professionals, stores, landing pages and apps. In English, French (`/fr`) and Arabic (`/ar`).
+The website of Webniw: online academies, portfolios for models, websites for professionals and online stores. In English and French (`/fr`).
 
 ## Put it online with Cloudflare
 
-The pages are already built in `public/`, and `worker/index.js` emails the project quiz. Connect this repository to a Worker and use:
+The pages are already built in `public/`, and `worker/index.js` emails the project form. Connect this repository to a Worker and use:
 
 - Build command: leave empty
 - Deploy command: `npx wrangler deploy`
@@ -15,7 +15,7 @@ The pages are already built in `public/`, and `worker/index.js` emails the proje
 
 ```
 npm install
-npm run serve     # http://localhost:8120, rebuilds when you save. The quiz cannot send here
+npm run serve     # http://localhost:8120, rebuilds when you save. The form cannot send here
 npx wrangler dev  # the built site with sending, which writes emails to a file instead
 npm run build     # writes the final files to public/
 ```
@@ -25,37 +25,35 @@ Commit `public/` together with your change.
 | Where | What |
 | --- | --- |
 | `src/pages` | One file per page: the text and structure |
-| `src/partials` | Header, footer and the closing question, shared by every page |
-| `src/styles` | `base.css` holds the colours, type and buttons. The others belong to one page each |
-| `src/words` | The French and Arabic wording |
+| `src/partials` | Logo, header, footer, the closing question, and the example websites (`ui-*.html`) shown on several pages |
+| `src/icons` | The icons, from Lucide |
+| `src/styles` | `base.css` holds the colours, type and buttons. `ui.css` holds the example websites. The others belong to one page each |
+| `src/words` | The French wording |
 | `src/js` | One script per page. `site.js` runs everywhere |
-| `src/js/lib/brief.js` | The quiz: its questions, answers and the letter they write |
+| `src/js/lib/brief.js` | The project form: its answers and the letter they write |
 | `worker` | The endpoint that emails the letter |
-| `src/js/three` | The 3D pieces: studio light, figure, books and cap, bag, certificate |
+| `src/js/three` | The 3D pieces: studio light, figure and bag |
 | `tools` | Python and Blender scripts that made the figure, the bag and the photographs |
 
 The contact address is set at the top of `build.mjs`, `src/js/start.js` and `worker/index.js`.
 
-## French and Arabic
+## French
 
-The English in `src/` is the original. When the site is built, every sentence is looked up in `src/words/*.txt`, which hold three lines for each one: English, French, Arabic.
+The English in `src/` is the original. When the site is built, every sentence is looked up in `src/words/*.txt`, which hold two lines for each one: English, then French.
 
 ```
-Let customers pick it up.
-Laissez vos clients le prendre en main.
-دع زبائنك يمسكونه بأيديهم.
+What we build
+Ce que nous créons
 ```
 
 - To change a translation, edit its line and run `npm run build`.
 - After changing an English sentence, change its first line here too and translate it again. The build stops and names any sentence without a translation, or any translation nobody uses. `node build.mjs --draft` builds anyway.
-- `=` on a line repeats the English. `⟦…⟧` keeps English words or measurements in order inside an Arabic sentence. Use `’` and `« »`, not straight quotes.
-- The quiz and its letter are in `src/js/lib/letter.fr.js` and `letter.ar.js`. The email you receive is always in English and says which language the visitor was reading.
-- A picture with words in it can have its own copy: `books.fr.webp` is used in place of `books.webp` on the French pages.
-- Arabic pages use a mirrored copy of the styles, made by the build. What only Arabic needs is in `src/styles/arabic.css`.
+- `=` on a line repeats the English. Use `’` and `« »`, not straight quotes.
+- The letter written by the form is in `src/js/lib/letter.fr.js`. The email you receive is always in English and says which language the visitor was reading.
 
-## The project quiz
+## The project form
 
-`/start` asks its questions one at a time and writes a letter. Sending posts it to `/api/brief`, and the Worker emails it. Replying to that email answers the visitor. If it cannot be sent, the page says so and offers to try again, to open the visitor's email app or to copy the letter.
+`/start` has three short steps. Sending posts the answers to `/api/brief`, and the Worker emails them. Replying to that email answers the visitor. If it cannot be sent, the page offers to open the visitor's email app or to copy the message.
 
 To switch the email on, in the Cloudflare dashboard:
 
@@ -65,10 +63,12 @@ To switch the email on, in the Cloudflare dashboard:
 
 Do not turn on Email Routing for `webniw.com`. The mailbox is on Namecheap Private Email, and Email Routing would take over its incoming mail.
 
-Links can answer questions in advance, for example `/start?for=academy&teach=Languages&need=Exams`.
+Links can choose the kind of project in advance: `/start?for=academy`, `model`, `professional` or `store`.
 
 ## Credits
 
 - The body shape comes from the MakeHuman base mesh and targets, released under CC0.
-- Fonts: Ysabeau, Mona Sans, Bodoni Moda and Alexandria, under the SIL Open Font License. See `public/assets/fonts/LICENSE.txt`.
+- Fonts: Mona Sans, Bodoni Moda and Caveat, under the SIL Open Font License. See `public/assets/fonts/LICENSE.txt`.
 - 3D in the browser uses three.js (MIT).
+- Icons: Lucide (ISC). See `src/icons/LICENSE`.
+- Photographs of rooms, food, jewellery, buildings and classrooms: Unsplash, under the Unsplash License. The model photographs and the bag are our own 3D pictures.

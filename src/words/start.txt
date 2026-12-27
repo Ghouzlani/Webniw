@@ -1,0 +1,200 @@
+## start start.js
+
+Start a project. Webniw
+Lancer un projet. Webniw
+
+Tell us what you need in three short steps. We reply within one working day, by email or by phone.
+Dites-nous ce qu’il vous faut en trois étapes. Réponse sous un jour ouvré, par email ou par téléphone.
+
+Start a project with Webniw
+Lancez un projet avec Webniw
+
+This form needs JavaScript. You can also write to us at
+Ce formulaire a besoin de JavaScript. Vous pouvez aussi nous écrire à
+
+What do you need?
+Que vous faut-il ?
+
+An academy
+Une académie
+
+For schools and learning centres
+Écoles et centres de formation
+
+A model portfolio
+Un portfolio de mannequin
+
+For models and agencies
+Mannequins et agences
+
+A professional website
+Un site professionnel
+
+For teachers, lawyers, architects
+Professeurs, avocats, architectes
+
+A store
+Une boutique
+
+For anything you sell
+Pour tout ce que vous vendez
+
+I’m not sure yet
+Je ne sais pas encore
+
+Tell us a little more
+Un peu plus de détails
+
+What do you do, and what should the website do for you?
+Que faites-vous, et que doit faire le site pour vous ?
+
+When would you like to start?
+Quand voulez-vous commencer ?
+
+Soon
+Bientôt
+
+In a month or two
+Dans un ou deux mois
+
+I’m only looking
+Je me renseigne
+
+How can we reach you?
+Comment vous joindre ?
+
+Your name
+Votre nom
+
+Your email
+Votre email
+
+Your phone, if you prefer a call
+Votre téléphone, si vous préférez un appel
+
+What happens to what you write
+Ce que nous faisons de vos réponses
+
+Thank you. We will write to you soon.
+Merci. Nous vous écrirons bientôt.
+
+We reply to
+Nous répondrons à
+
+within one working day.
+sous un jour ouvré.
+
+Back to the website
+Revenir au site
+
+Your message is ready. Open it in your email app and press send.
+Votre message est prêt. Ouvrez-le dans votre messagerie et envoyez-le.
+
+Open my email app
+Ouvrir ma messagerie
+
+Copy the message
+Copier le message
+
+You can also send it yourself to
+Vous pouvez aussi l’envoyer vous-même à
+
+Change my details
+Modifier mes coordonnées
+
+Back
+Retour
+
+Send
+Envoyer
+
+Please add your name.
+Indiquez votre nom.
+
+Please add your email, so we can reply.
+Indiquez votre email pour que nous puissions répondre.
+
+This email looks incomplete.
+Cet email semble incomplet.
+
+Sending
+Envoi
+
+One last tap to send it.
+Plus qu’un geste pour l’envoyer.
+
+Copied
+Copié
+
+Your browser blocked copying
+Votre navigateur a bloqué la copie
+
+## 404
+
+Page not found. Webniw
+Page introuvable. Webniw
+
+This page does not exist.
+Cette page n’existe pas.
+
+The link may be old or mistyped.
+Le lien est peut-être ancien ou mal écrit.
+
+Go to the home page
+Aller à l’accueil
+
+## privacy
+
+Privacy. Webniw
+Confidentialité. Webniw
+
+What this website knows about you: only what you send us. No adverts, no cookies, no tracking.
+Ce que ce site sait de vous : seulement ce que vous nous envoyez. Ni publicité, ni cookies, ni pistage.
+
+Privacy at Webniw
+La confidentialité chez Webniw
+
+This website only knows what you send us. It has no adverts, sets no cookies and does not follow you to other sites.
+Ce site ne sait que ce que vous nous envoyez. Il n’a pas de publicité, ne pose aucun cookie et ne vous suit pas ailleurs.
+
+When you start a project
+Quand vous lancez un projet
+
+We receive your name, your email address, your message and your phone number if you give one. They reach us as an email. The website keeps no copy.
+Nous recevons votre nom, votre adresse email, votre message et votre numéro de téléphone si vous le donnez. Ils nous arrivent par email. Le site n’en garde aucune copie.
+
+Before you send it
+Avant l’envoi
+
+Your answers stay in your own browser tab. They are cleared when you send them or close the tab.
+Vos réponses restent dans l’onglet de votre navigateur. Elles sont effacées quand vous les envoyez ou fermez l’onglet.
+
+What we use it for
+À quoi cela sert
+
+To reply to you and to plan your project. We do not sell it or add you to a mailing list.
+À vous répondre et à préparer votre projet. Nous ne vendons rien et ne vous inscrivons à aucune liste.
+
+Names and orders you try in our examples
+Les noms et commandes essayés dans nos exemples
+
+They never leave your browser.
+Ils ne quittent jamais votre navigateur.
+
+Who helps us run the website
+Qui nous aide à faire tourner le site
+
+Cloudflare serves the pages, delivers your message and counts visits without cookies. To do that it handles your IP address, which also stops anyone from sending the form too many times.
+Cloudflare affiche les pages, transmet votre message et compte les visites sans cookies. Pour cela, il traite votre adresse IP, ce qui empêche aussi d’envoyer le formulaire trop de fois.
+
+Your choice
+Votre choix
+
+Ask us for a copy of what you sent, a correction or its deletion. Write to
+Demandez-nous une copie de votre envoi, une correction ou sa suppression. Écrivez à
+
+Who we are
+Qui nous sommes
+
+Webniw is part of Billquiry and is run by BillQuiry LLC.
+Webniw fait partie de Billquiry et est géré par BillQuiry LLC.

@@ -33,6 +33,9 @@ const ATTR = /\b(alt|aria-label|placeholder|title|content)="([^"]*)"/g;
 /* things that read the same everywhere: addresses, the wordmark, codes */
 const SAME = /^(web|n|i|w|webniw|Webniw\.?|WhatsApp|[\w.+-]+@[\w.-]+|(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?|[A-Z]{2}-[\d-]+|website|summary_large_image|width=device-width.*|image\/\S+|#[0-9a-f]{6}|noindex|[a-z]{2}_[A-Z]{2}|\{\{\w+\}\})$/;
 
+/* prices and sizes only change their spaces */
+const AMOUNT = /^\d{1,3}(,\d{3})* (MAD|cm|cm²)$/;
+
 export function translator(words, lang) {
   const col = COL[lang], miss = [], maps = (name) => [words.files[name], words.files.all].filter(Boolean);
   const find = (s, name) => { for (const m of maps(name)) { const e = m.get(s); if (e) { e.used.add(lang); return tidy[lang](e.all[col]); } } return null; };
@@ -40,7 +43,7 @@ export function translator(words, lang) {
   /* exact pieces first, so a sentence inside them is left alone */
   const swap = (src, name, hold) => { for (const m of [words.code[name], words.code.all].filter(Boolean)) for (const [en, e] of [...m].sort((a, b) => b[0].length - a[0].length)) if (src.includes(en)) { e.used.add(lang); src = src.replaceAll(en, () => hold(tidy[lang](e.all[col]))); } return src; };
   const holder = () => { const kept = []; return { hold: (s) => `${OPEN}${kept.push(s) - 1}${SHUT}`, back: (s) => { while (s.includes(OPEN)) s = s.replace(/\u0001(\d+)\u0002/g, (_, i) => kept[i]); return s; } }; };
-  const one = (s, name) => { const t = s.trim(); if (!t) return s; const f = find(t, name); if (f !== null) return s.replace(t, () => f); if (letters(t) && !SAME.test(t)) miss.push(`${name}: ${t}`); return s; };
+  const one = (s, name) => { const t = s.trim(); if (!t) return s; const f = find(t, name); if (f !== null) return s.replace(t, () => f); if (AMOUNT.test(t)) return s.replace(t, () => tidy[lang](t.replaceAll(',', ' '))); if (letters(t) && !SAME.test(t)) miss.push(`${name}: ${t}`); return s; };
 
   return {
     miss,

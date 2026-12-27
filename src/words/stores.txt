@@ -1,0 +1,241 @@
+## stores stores.js
+
+Online stores. Webniw
+Boutiques en ligne. Webniw
+
+We design and build online stores that look like yours and are easy to buy from. Try a working one here.
+Nous créons des boutiques en ligne à votre image, où acheter est facile. Essayez-en une ici.
+
+A store people love to shop in
+Une boutique où l’on aime acheter
+
+A store people love to shop in.
+Une boutique où l’on aime acheter.
+
+Designed for what you sell.
+Pensée pour ce que vous vendez.
+
+Start my store
+Créer ma boutique
+
+Try one
+Essayer
+
+Four example stores: furniture, a bakery, jewellery and fashion.
+Quatre exemples de boutiques : meubles, boulangerie, bijoux et mode.
+
+Alba
+=
+
+Rings
+Bagues
+
+Necklaces
+Colliers
+
+Earrings
+Boucles
+
+Made to be given
+Faits pour être offerts
+
+Halo ring
+Bague Halo
+
+Rose bracelet
+Bracelet Rose
+
+Moon necklace
+Collier Lune
+
+Azur earrings
+Boucles Azur
+
+New in
+Nouveautés
+
+Capes
+=
+
+Bags
+Sacs
+
+The new season is here
+La nouvelle saison est là
+
+White cape
+Cape blanche
+
+Medina bag
+Sac Médina
+
+Saffron cape
+Cape safran
+
+Ruby bag
+Sac rubis
+
+Jewellery
+Bijoux
+
+Bakery
+Boulangerie
+
+Fashion
+Mode
+
+Home
+Maison
+
+Go ahead, buy something
+Essayez cette boutique
+
+This store works. Place an order and watch it reach the owner’s phone.
+Passez commande et regardez-la arriver chez le vendeur.
+
+Kind of product
+Type de produit
+
+All
+Tout
+
+Seats
+Assises
+
+Decor
+Déco
+
+Open the basket
+Ouvrir le panier
+
+Your store
+Votre boutique
+
+Sold today
+Vendu aujourd’hui
+
+Orders
+Commandes
+
+Cash on delivery
+À la livraison
+
+This is a sample. Nothing is sent and nothing is paid.
+Ceci est un exemple. Rien n’est envoyé ni payé.
+
+A ruby leather handbag
+Un sac à main en cuir rubis
+
+A handbag in 3D. Drag it, or use the arrow keys, to turn it.
+Un sac à main en 3D. Faites-le glisser, ou utilisez les flèches, pour le tourner.
+
+Let them turn it around
+À voir sous tous les angles
+
+We can show your products in 3D. Drag the bag and change its colour.
+Nous pouvons montrer vos produits en 3D. Tournez le sac et changez sa couleur.
+
+Colour
+Couleur
+
+What you can sell
+Ce que vous pouvez vendre
+
+Furniture
+Meubles
+
+Clothes
+Vêtements
+
+Flowers
+Fleurs
+
+Cosmetics
+Cosmétiques
+
+Ceramics
+Céramique
+
+Books
+Livres
+
+Toys
+Jouets
+
+Shall we open your store?
+On ouvre votre boutique ?
+
+Tell us what you sell. We reply within one working day.
+Dites-nous ce que vous vendez. Réponse sous un jour ouvré.
+
+Forest sofa
+Canapé forêt
+
+Little aloe
+Petit aloès
+
+Ash stool
+Tabouret en frêne
+
+Clay vases
+Vases en terre
+
+Add to basket:
+Ajouter au panier :
+
+In the basket:
+Dans le panier :
+
+Basket
+Panier
+
+Your basket is empty.
+Votre panier est vide.
+
+Keep looking
+Continuer
+
+Payment
+Paiement
+
+One less
+Un de moins
+
+One more
+Un de plus
+
+Order for
+Commander pour
+
+Order
+La commande
+
+is confirmed.
+est confirmée.
+
+Thank you!
+Merci !
+
+Ordered
+Commandé
+
+Packed
+Emballé
+
+On its way
+En route
+
+Ruby
+Rubis
+
+Saffron
+Safran
+
+Bottle green
+Vert bouteille
+
+Ink
+Encre
+
+Bone
+Os
