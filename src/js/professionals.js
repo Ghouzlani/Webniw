@@ -6,7 +6,7 @@ turner($('#deck'), { every: 7000 });
 
 /* ---------- one day with the website. Scrolling moves the sun; the sun can also be dragged ---------- */
 const day = $('#does'), scenes = $$('.day__p', day), lines = $$('.day__t li', day), clock = $('#day-c'), range = $('#day-r'), ask = $('#day-q'), HOURS = [450, 660, 920, 1365, 1365], SEARCH = ask.textContent;
-let now = -1, typed = 0, sun = 0;
+let now = -1, typed = 0, sun = 0, aim = null, rest = 0;
 const soft = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
 function type() { clearInterval(typed); if (still) return; let n = 0; ask.textContent = ''; typed = setInterval(() => { ask.textContent = SEARCH.slice(0, ++n); if (n >= SEARCH.length) clearInterval(typed); }, 55); }
 function draw(x) {
@@ -17,7 +17,7 @@ function draw(x) {
 }
 const go = (x, how) => { const r = day.getBoundingClientRect(); scrollTo({ top: scrollY + r.top + (r.height - innerHeight) * x / 3, behavior: how }); };
 on(range, 'input', () => go(+range.value, 'instant'));
-on(range, 'keydown', (e) => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); go(Math.max(0, Math.min(3, Math.round(sun) + d)), still ? 'instant' : 'smooth'); } });
+on(range, 'keydown', (e) => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); aim = Math.max(0, Math.min(3, (aim ?? Math.round(sun)) + d)); clearTimeout(rest); rest = setTimeout(() => { aim = null; }, 900); go(aim, still ? 'instant' : 'smooth'); } });
 draw(0); progress(day, (p) => draw(p * 3));
 
 /* ---------- one large quote beside a photo ---------- */

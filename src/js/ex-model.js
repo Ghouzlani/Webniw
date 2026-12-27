@@ -15,7 +15,7 @@ const now = new Date(), taken = (d) => (d.getDate() * 7 + d.getMonth() * 3) % 5 
 const long = (d) => date(d, { weekday: 'long', day: 'numeric', month: 'long' });
 function draw() {
   $('#month').textContent = date(month, { month: 'long', year: 'numeric' }); $('#cal-p').disabled = month <= now; const first = (month.getDay() + 6) % 7, size = new Date(month.getFullYear(), month.getMonth() + 1, 0).getDate();
-  $('#days').innerHTML = Array.from({ length: 7 }, (_, k) => `<i aria-hidden="true">${date(new Date(2024, 0, k + 1), { weekday: 'narrow' })}</i>`).join('') + Array.from({ length: size }, (_, k) => { const d = new Date(month.getFullYear(), month.getMonth(), k + 1), off = d <= now || taken(d); return `<button type="button"${k ? '' : ` style="grid-column:${first + 1}"`}${off ? ' disabled' : ''} aria-label="${long(d)}" aria-pressed="${pick && +d === +pick}" data-t="${+d}">${k + 1}</button>`; }).join('');
+  $('#days').innerHTML = Array.from({ length: 7 }, (_, k) => `<i aria-hidden="true">${date(new Date(2024, 0, k + 1), { weekday: 'narrow' })}</i>`).join('') + Array.from({ length: size }, (_, k) => { const d = new Date(month.getFullYear(), month.getMonth(), k + 1), off = d <= now || taken(d); return `<button type="button"${k ? '' : ` style="grid-column:${first + 1}"`}${off ? ' disabled' : ''} aria-label="${long(d)}" aria-pressed="${!!pick && +d === +pick}" data-t="${+d}">${k + 1}</button>`; }).join('');
   $$('[data-t]').forEach((b) => on(b, 'click', () => { pick = new Date(+b.dataset.t); $$('[data-t]').forEach((o) => o.setAttribute('aria-pressed', o === b)); ready(); }));
 }
 const kind = () => $('input[name=kind]:checked').value, SAID = { Runway: 'Runway', Campaign: 'Campaign', Fitting: 'Fitting' };
