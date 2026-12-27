@@ -217,7 +217,7 @@ Bust
 Poitrine
 
 Waist
-Tour de taille
+Ceinture
 
 Hips
 Hanches
@@ -255,9 +255,6 @@ Lina Berrada
 Lawyer
 Avocate
 
-Clear legal advice, from the first call.
-Des conseils clairs, dès le premier appel.
-
 “She explained everything in plain words.”
 « Elle m’a tout expliqué simplement. »
 
@@ -288,9 +285,6 @@ Maison Safran
 Maison Nour
 =
 
-Fournil Amina
-=
-
 Bread
 Pain
 
@@ -315,17 +309,8 @@ Six cupcakes
 House coffee
 Café maison
 
-Chairs
-Chaises
-
 Lamps
 Lampes
-
-Tableware
-Vaisselle
-
-A home you want to come back to
-Une maison où l’on aime rentrer
 
 Tilda chair
 Chaise Tilda

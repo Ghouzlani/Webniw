@@ -25,7 +25,7 @@ Commit `public/` together with your change.
 | Where | What |
 | --- | --- |
 | `src/pages` | One file per page: the text and structure |
-| `src/partials` | Logo, header, footer, the closing question, and the example websites (`ui-*.html`) shown on several pages |
+| `src/partials` | Logo, header, footer, the closing question, the example websites (`ui-*.html`), and the full-screen examples that open each page (`scene-*.html`) |
 | `src/icons` | The icons, from Lucide |
 | `src/styles` | `base.css` holds the colours, type and buttons. `ui.css` holds the example websites. The others belong to one page each |
 | `src/words` | The French wording |
@@ -71,4 +71,4 @@ Links can choose the kind of project in advance: `/start?for=academy`, `model`, 
 - Fonts: Mona Sans, Bodoni Moda and Caveat, under the SIL Open Font License. See `public/assets/fonts/LICENSE.txt`.
 - 3D in the browser uses three.js (MIT).
 - Icons: Lucide (ISC). See `src/icons/LICENSE`.
-- Photographs of rooms, food, jewellery, buildings and classrooms: Unsplash, under the Unsplash License. The model photographs and the bag are our own 3D pictures.
+- Photographs of rooms, desks, food, jewellery, buildings, libraries and classrooms: Unsplash, under the Unsplash License. The model photographs and the bag are our own 3D pictures.

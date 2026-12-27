@@ -1,5 +1,8 @@
 ## academy !code
 
+An example academy: courses, a live class, a lesson, a quiz, an AI tutor and the student’s progress.
+Un exemple d’académie : des cours, une classe en direct, une leçon, un quiz, un tuteur IA et les progrès de l’élève.
+
 <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
 <span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span>
 
@@ -7,9 +10,6 @@ chapter-3.pdf
 chapitre-3.pdf
 
 ## all
-
-Hello, Salma
-Bonjour, Salma
 
 12 days in a row
 12 jours de suite
@@ -22,9 +22,6 @@ Physique avec M. Karim
 
 Join
 Rejoindre
-
-My courses
-Mes cours
 
 Maths
 =
@@ -41,9 +38,6 @@ Physique
 French
 Anglais
 
-Next up
-À suivre
-
 Final exam, Maths
 Examen final, maths
 
@@ -58,9 +52,6 @@ Aujourd’hui
 
 This week
 Cette semaine
-
-Quiz
-=
 
 Exam
 Examen
@@ -159,9 +150,6 @@ Parlons-en
 
 Look inside
 Voir l’intérieur
-
-An example academy on a computer and a phone: courses, a live class, progress and a quiz.
-Un exemple d’académie sur ordinateur et sur téléphone : cours, classe en direct, progrès et quiz.
 
 Parts of the academy
 Les parties de l’académie

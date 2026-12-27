@@ -1,5 +1,8 @@
 ## stores stores.js
 
+Four example stores: jewellery, a bakery, fashion and furniture.
+Quatre exemples de boutiques : bijoux, boulangerie, mode et meubles.
+
 Online stores. Webniw
 Boutiques en ligne. Webniw
 
@@ -21,24 +24,6 @@ Créer ma boutique
 Try one
 Essayer
 
-Four example stores: furniture, a bakery, jewellery and fashion.
-Quatre exemples de boutiques : meubles, boulangerie, bijoux et mode.
-
-Alba
-=
-
-Rings
-Bagues
-
-Necklaces
-Colliers
-
-Earrings
-Boucles
-
-Made to be given
-Faits pour être offerts
-
 Halo ring
 Bague Halo
 
@@ -50,18 +35,6 @@ Collier Lune
 
 Azur earrings
 Boucles Azur
-
-New in
-Nouveautés
-
-Capes
-=
-
-Bags
-Sacs
-
-The new season is here
-La nouvelle saison est là
 
 White cape
 Cape blanche

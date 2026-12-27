@@ -15,6 +15,11 @@ S = {
  'amber':   dict(sex='female', turn=-38, back='#d98f10', cloth=('#2b0814', .30), skin='#4a291b', drop='cape', size=(2.3, 2.9), shift=(0, .1), cam=(0, -6.4, 1.05), aim=(0, 0, .90), lens=70, suit='#2b0814'),
  'emerald': dict(sex='female', turn=-22, back='#0a4a40', cloth=('#e8a21c', .38), skin='#8a5239', drop='cape', size=(1.7, 1.7), cam=(0, -3.3, 1.60), aim=(.0, 0, 1.44), lens=88, suit='#0a4a40', key=.62),
  'bronze':  dict(sex='male', turn=-82, back='#3a1f16', skin='#6b3d28', cam=(0, -2.5, 1.72), aim=(-.02, 0, 1.70), lens=92, suit='#14161c', key=1.3),
+ # full-screen pictures for the first screens: wide for laptops, tall for phones
+ 'big-cape':   dict(sex='female', turn=-26, back='#a3052f', cloth=('#f1ece6', .5), skin='#5a3222', drop='cape', size=(2.0, 2.2), cam=(-.305, -4, 1.31), aim=(-.305, 0, 1.25), lens=52, suit='#14060b', res=(2200, 1287)),
+ 'big-cape-s': dict(sex='female', turn=-26, back='#a3052f', cloth=('#f1ece6', .5), skin='#5a3222', drop='cape', size=(2.0, 2.2), cam=(0, -2.75, 1.70), aim=(0, 0, 1.82), lens=85, suit='#14060b', res=(900, 1400)),
+ 'big-safran': dict(sex='female', turn=-22, back='#0a4a40', cloth=('#e8a21c', .38), skin='#8a5239', drop='cape', size=(1.9, 2.0), cam=(-.305, -4, 1.31), aim=(-.305, 0, 1.25), lens=52, suit='#0a4a40', key=.8, res=(2200, 1287)),
+ 'big-safran-s': dict(sex='female', turn=-22, back='#0a4a40', cloth=('#e8a21c', .38), skin='#8a5239', drop='cape', size=(1.9, 2.0), cam=(0, -2.75, 1.60), aim=(0, 0, 1.72), lens=85, suit='#0a4a40', key=.8, res=(900, 1400)),
 }[shot]
 d = np.load(f"/home/claude/lab/fig/{S['sex']}.npz", allow_pickle=True); a = math.radians(S['turn']); c, s = math.cos(a), math.sin(a)
 def conv(v): return np.c_[v[:, 0] * c + v[:, 2] * s, v[:, 0] * s - v[:, 2] * c, v[:, 1]]
@@ -77,6 +82,6 @@ K = S.get('key', 1)
 if not S.get('drop'): area((-1.6, -1.2, 2.5), (0, 0, 1.55), .7, 42 * K); area((1.8, .9, 1.9), (0, 0, 1.6), .5, 26); area((0, -.5, 6), (0, 2, 1), 3, 110)
 else: area((-2.6, -3.0, 3.4), (0, 0, 1.0), 1.1, 330 * K); area((2.6, .7, 2.6), (0, 0, 1.2), .8, 150); area((.6, -4.5, 5.0), (0, 1.5, .8), 3, 90)
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.75, .78, .85, 1); w.node_tree.nodes['Background'].inputs[1].default_value = .18
-cam = bpy.data.objects.new('c', bpy.data.cameras.new('c')); sc.collection.objects.link(cam); sc.camera = cam; cam.location = S['cam']; cam.data.lens = S['lens']; cam.rotation_euler = (Vector(S['aim']) - cam.location).to_track_quat('-Z', 'Y').to_euler()
-sc.render.engine = 'CYCLES'; sc.cycles.samples = 72; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; sc.render.resolution_x, sc.render.resolution_y = [int(x * scale) for x in (1000, 1250)]
+cam = bpy.data.objects.new('c', bpy.data.cameras.new('c')); sc.collection.objects.link(cam); sc.camera = cam; cam.location = S['cam']; cam.data.sensor_fit = 'HORIZONTAL'; cam.data.lens = S['lens']; cam.rotation_euler = (Vector(S['aim']) - cam.location).to_track_quat('-Z', 'Y').to_euler()
+sc.render.engine = 'CYCLES'; sc.cycles.samples = 72; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; sc.render.resolution_x, sc.render.resolution_y = [int(x * scale) for x in S.get('res', (1000, 1250))]
 sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - High Contrast'; sc.view_settings.exposure = -.12; sc.render.filepath = out; bpy.ops.render.render(write_still=True)

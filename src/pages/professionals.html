@@ -1,17 +1,15 @@
-<!--{"title":"Websites for teachers, lawyers, architects and freelancers. Webniw","description":"A website where clients find you, read your reviews and book you. You can even teach from it.","og":"Get found. Get booked.","scripts":["professionals"]}-->
-<section class="hero hh">
-  <div class="wrap hero__in">
-    <div class="hero__t"><h1>Get found. Get&nbsp;booked.</h1><p class="lead">A website for everyone who offers a service.</p><div class="row"><a class="btn" href="/start?for=professional">Start my website</a><a class="btn btn--line" href="#does">See what it does</a></div></div>
-    <div class="hero__v hh__v" id="deck">
-      <p class="sr">Four example websites: a teacher, a lawyer, an architect and a yoga coach. Each one shows the services, the reviews and a calendar for booking.</p>
-      <div class="hh__stage" aria-hidden="true" data-live>
-        <div class="hh__one is-on" data-panel>{{>win--big url=karimbennis.com}}{{>ui-pro name=Karim Bennis|look=up--teach|job=English teacher|line=Speak English without being afraid of it.|quote=I passed my interview in English.|who=Salma I.|pic=pro-desk}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Karim Bennis|look=up--teach|job=English teacher|line=Speak English without being afraid of it.|quote=I passed my interview in English.|who=Salma I.|pic=pro-desk}}</div></div></div>
-        <div class="hh__one" data-panel>{{>win--big url=linaberrada.com}}{{>ui-pro name=Lina Berrada|look=up--law|job=Lawyer|line=Clear legal advice, from the first call.|quote=She explained everything in plain words.|who=Omar T.|pic=pro-law}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Lina Berrada|look=up--law|job=Lawyer|line=Clear legal advice, from the first call.|quote=She explained everything in plain words.|who=Omar T.|pic=pro-law}}</div></div></div>
-        <div class="hh__one" data-panel>{{>win--big url=adamtazi.com}}{{>ui-pro name=Adam Tazi|look=up--arch|job=Architect|line=Homes drawn around the way you live.|quote=He listened, then he drew.|who=Nadia E.|pic=pro-building}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Adam Tazi|look=up--arch|job=Architect|line=Homes drawn around the way you live.|quote=He listened, then he drew.|who=Nadia E.|pic=pro-building}}</div></div></div>
-        <div class="hh__one" data-panel>{{>win--big url=nadiaelamrani.com}}{{>ui-pro name=Nadia El Amrani|look=up--coach|job=Yoga coach|line=Breathe, stretch and start again.|quote=The best hour of my week.|who=Hiba K.|pic=pro-yoga}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Nadia El Amrani|look=up--coach|job=Yoga coach|line=Breathe, stretch and start again.|quote=The best hour of my week.|who=Hiba K.|pic=pro-yoga}}</div></div></div>
-      </div>
-      <div class="pills" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Teacher</button><button type="button" data-turn aria-pressed="false">Lawyer</button><button type="button" data-turn aria-pressed="false">Architect</button><button type="button" data-turn aria-pressed="false">Coach</button><button class="pills__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
-    </div>
+<!--{"title":"Websites for teachers, lawyers, architects and freelancers. Webniw","description":"A website where clients find you, read your reviews and book you. You can even teach from it.","og":"Get found. Get booked.","scripts":["professionals"],"body":"over"}-->
+<section class="big" id="deck">
+  <p class="sr">Four example websites: a teacher, a lawyer, an architect and a yoga coach. Each one shows the services, the reviews and a calendar for booking.</p>
+  <div class="big__s" aria-hidden="true" data-live>
+    {{>scene-pro look=up--teach|pic=desk|url=karimbennis.com|name=Karim Bennis|job=English teacher|when=fetchpriority="high"|on=is-on}}
+    {{>scene-pro look=up--law|pic=library|url=linaberrada.com|name=Lina Berrada|job=Lawyer|when=loading="lazy" fetchpriority="low"|on=}}
+    {{>scene-pro look=up--arch|pic=house|url=adamtazi.com|name=Adam Tazi|job=Architect|when=loading="lazy" fetchpriority="low"|on=}}
+    {{>scene-pro look=up--coach|pic=yoga|url=nadiaelamrani.com|name=Nadia El Amrani|job=Yoga coach|when=loading="lazy" fetchpriority="low"|on=}}
+  </div>
+  <div class="big__in">
+    <div class="big__t"><h1>Get found. Get&nbsp;booked.</h1><p class="lead">A website for everyone who offers a service.</p><div class="row"><a class="btn" href="/start?for=professional">Start my website</a><a class="btn btn--glass" href="#does">See what it does</a></div></div>
+    <div class="big__tabs" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Teacher</button><button type="button" data-turn aria-pressed="false">Lawyer</button><button type="button" data-turn aria-pressed="false">Architect</button><button type="button" data-turn aria-pressed="false">Coach</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
   </div>
 </section>
 

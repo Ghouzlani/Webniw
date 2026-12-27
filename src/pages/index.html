@@ -1,21 +1,15 @@
-<!--{"title":"Webniw. Websites for academies, models, professionals and stores","description":"We design and build online academies, model portfolios, websites for professionals and online stores. Start with a chat or a call.","og":"Your website, designed and built for you","share":"home","scripts":["home"],"ld":{"@context":"https://schema.org","@type":"Organization","name":"Webniw","url":"https://webniw.com","logo":"https://webniw.com/apple-touch-icon.png","email":"contact@webniw.com","description":"We design and build online academies, model portfolios, websites for professionals and online stores."}}-->
-<section class="hero hh">
-  <div class="wrap hero__in">
-    <div class="hero__t">
-      <h1>Your website, designed and built for you.</h1>
-      <p class="lead">Online academies, portfolios and stores.</p>
-      <div class="row"><a class="btn" href="/start">Start a project</a><a class="btn btn--line" href="#build">See what we build</a></div>
-    </div>
-    <div class="hero__v hh__v" id="deck">
-      <p class="sr">Four example websites: an academy, a model, a lawyer and a store.</p>
-      <div class="hh__stage" aria-hidden="true" data-live>
-        <div class="hh__one is-on" data-panel>{{>win--big url=atlas-academy.com}}{{>ui-academy name=Atlas|initial=A}}</div></div><div class="phone"><div class="phone__in">{{>ui-academy name=Atlas|initial=A}}</div></div></div>
-        <div class="hh__one" data-panel>{{>win--big url=imanesefrioui.com}}{{>ui-model name=Imane Sefrioui}}</div></div><div class="phone"><div class="phone__in">{{>ui-model name=Imane Sefrioui}}</div></div></div>
-        <div class="hh__one" data-panel>{{>win--big url=linaberrada.com}}{{>ui-pro name=Lina Berrada|look=up--law|job=Lawyer|line=Clear legal advice, from the first call.|quote=She explained everything in plain words.|who=Omar T.|pic=pro-law}}</div></div><div class="phone"><div class="phone__in">{{>ui-pro name=Lina Berrada|look=up--law|job=Lawyer|line=Clear legal advice, from the first call.|quote=She explained everything in plain words.|who=Omar T.|pic=pro-law}}</div></div></div>
-        <div class="hh__one" data-panel>{{>win--big url=maisonnour.com}}{{>ui-store name=Maison Nour|look=us--home|m1=Chairs|m2=Lamps|m3=Tableware|line=A home you want to come back to|hero=home-room|p1=home-chair|n1=Tilda chair|c1=890|p2=home-lamp|n2=Reading lamp|c2=640|p3=home-pendant|n3=Copper pendant|c3=1,150|p4=home-cups|n4=Stoneware cups|c4=280}}</div></div><div class="phone"><div class="phone__in">{{>ui-store name=Maison Nour|look=us--home|m1=Chairs|m2=Lamps|m3=Tableware|line=A home you want to come back to|hero=home-room|p1=home-chair|n1=Tilda chair|c1=890|p2=home-lamp|n2=Reading lamp|c2=640|p3=home-pendant|n3=Copper pendant|c3=1,150|p4=home-cups|n4=Stoneware cups|c4=280}}</div></div></div>
-      </div>
-      <div class="pills" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Academy</button><button type="button" data-turn aria-pressed="false">Model</button><button type="button" data-turn aria-pressed="false">Lawyer</button><button type="button" data-turn aria-pressed="false">Store</button><button class="pills__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
-    </div>
+<!--{"title":"Webniw. Websites for academies, models, professionals and stores","description":"We design and build online academies, model portfolios, websites for professionals and online stores. Start with a chat or a call.","og":"Your website, designed and built for you","share":"home","scripts":["home"],"ld":{"@context":"https://schema.org","@type":"Organization","name":"Webniw","url":"https://webniw.com","logo":"https://webniw.com/apple-touch-icon.png","email":"contact@webniw.com","description":"We design and build online academies, model portfolios, websites for professionals and online stores."},"body":"over"}-->
+<section class="big big--slim" id="deck">
+  <p class="sr">Four example websites: an academy, a model, a lawyer and a store.</p>
+  <div class="big__s" aria-hidden="true" data-live>
+    {{>scene-academy}}
+    {{>scene-model}}
+    {{>scene-pro look=up--law|pic=library|url=linaberrada.com|name=Lina Berrada|job=Lawyer|when=loading="lazy" fetchpriority="low"|on=}}
+    {{>scene-store look=us--home|pic=room|url=maisonnour.com|p1=home-chair|n1=Tilda chair|c1=890|p2=home-lamp|n2=Reading lamp|c2=640|p3=home-pendant|n3=Copper pendant|c3=1,150|p4=home-cups|n4=Stoneware cups|c4=280|when=loading="lazy" fetchpriority="low"|on=}}
+  </div>
+  <div class="big__in">
+    <div class="big__t"><h1>Your website, designed and built for you.</h1><p class="lead">Online academies, portfolios and stores.</p><div class="row"><a class="btn" href="/start">Start a project</a><a class="btn btn--glass" href="#build">See what we build</a></div></div>
+    <div class="big__tabs" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Academy</button><button type="button" data-turn aria-pressed="false">Model</button><button type="button" data-turn aria-pressed="false">Lawyer</button><button type="button" data-turn aria-pressed="false">Store</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
   </div>
 </section>
 

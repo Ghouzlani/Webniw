@@ -1,5 +1,14 @@
 ## index home.js !code
 
+a²
+=
+
+b²
+=
+
+c²
+=
+
 hello@yourname.com
 bonjour@votrenom.com
 
@@ -33,7 +42,7 @@ See what we build
 Découvrir
 
 Four example websites: an academy, a model, a lawyer and a store.
-Quatre exemples de sites : une académie, une mannequin, une avocate et une boutique.
+Quatre exemples de sites : une académie, un mannequin, une avocate et une boutique.
 
 Model
 Mannequin
