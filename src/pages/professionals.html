@@ -13,26 +13,30 @@
   </div>
 </section>
 
-<section class="sec sec--mist" id="does" aria-labelledby="do-h">
-  <div class="wrap">
-    <div class="head" data-in><h2 id="do-h">It works while you work</h2></div>
-    <ul class="does">
-      <li class="does__1" data-in data-live><div aria-hidden="true"><div class="does__cal"><b>March</b><ol><li>9</li><li>10</li><li>11</li><li class="is-on">12</li><li>13</li></ol><p><span>09:00</span><span class="is-on">10:30</span><span>14:00</span><span>16:30</span></p></div><p class="does__ok">{{i:calendar-check}}<span><b>New booking</b><small>Thursday, 10:30</small></span></p><p class="does__rm">{{i:bell}}<span>Reminder sent to your client</span></p></div><h3>Clients book you online</h3></li>
-      <li class="does__2" data-in data-live style="--i:1"><div aria-hidden="true"><figure><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>“She explained everything in plain words.”</blockquote><figcaption>Omar T.</figcaption></figure><figure><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>“I passed my interview in English.”</blockquote><figcaption>Salma I.</figcaption></figure><figure><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>“He listened, then he drew.”</blockquote><figcaption>Nadia E.</figcaption></figure></div><h3>Your reviews speak for you</h3></li>
-      <li class="does__3" data-in data-live><div aria-hidden="true"><p class="say say--in">Are you free on Thursday?</p><p class="say say--out">Yes, at 10:30.{{i:check}}</p></div><h3>They write to you directly</h3></li>
-      <li class="does__4" data-in data-live style="--i:1"><div aria-hidden="true"><p><span>First meeting<small>30 minutes</small></span><b>300 MAD</b></p><p class="is-on"><span>Consultation<small>1 hour</small></span><b>600 MAD</b></p></div><h3>Your services and prices</h3></li>
-      <li class="does__5" data-in data-live style="--i:2"><div aria-hidden="true"><p>{{i:credit-card}}<b>600 MAD</b></p><span>{{i:circle-check}}Paid</span></div><h3>Payment online, if you want it</h3></li>
-    </ul>
+<section class="big day" id="does" aria-labelledby="do-h" data-s="0">
+  <div class="big__s" aria-hidden="true">
+    <div class="scene day__p">{{>pic pic=dawn|when=loading="lazy"}}<div class="tk"><p class="tk__q">{{i:search}}<span id="day-q" data-text="yoga coach near me">yoga coach near me</span></p><div class="tk__c"><b>Nadia El Amrani</b><span>Yoga coach</span><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><i>nadiaelamrani.com</i></div></div></div>
+    <div class="scene day__p">{{>pic pic=plans|when=loading="lazy"}}<div class="tk"><div class="tk__c"><small>New booking</small><b>Thursday, 10:30</b><span>First meeting, 30 minutes</span><p class="tk__d"><i>9</i><i>10</i><i>11</i><i class="is-on">12</i><i>13</i></p></div><p class="tk__ok">{{i:calendar-check}}Added to your calendar</p></div></div>
+    <div class="scene day__p">{{>pic pic=care|when=loading="lazy"}}<div class="tk"><p class="tk__m">See you tomorrow at 10:30. Can you still come?</p><p class="tk__m tk__m--you">Yes, thank you for the reminder!</p></div></div>
+    <div class="scene day__p">{{>pic pic=night|when=loading="lazy"}}<div class="tk"><div class="tk__c"><small>New payment</small><strong>600 MAD</strong><span>Consultation, one hour</span></div><p class="tk__ok">{{i:circle-check}}Paid by card</p></div></div>
   </div>
+  <div class="day__in"><h2 id="do-h">Your website works all day</h2>
+    <p class="day__c" id="day-c" aria-hidden="true">07:30</p>
+    <ul class="cls__l"><li class="is-on">Someone finds you.</li><li>Someone books you.</li><li>Nobody forgets.</li><li>You sleep. It still sells.</li></ul>
+    <div class="day__r"><div class="day__t"><input type="range" id="day-r" min="0" max="3" step="any" value="0" aria-label="Time of day"><p aria-hidden="true"><span>07:30</span><span>11:00</span><span>15:20</span><span>22:45</span></p></div><button class="big__p" type="button" id="day-p" aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div></div>
 </section>
 
-<section class="sec" aria-labelledby="te-h">
-  <div class="wrap tch">
-    <div class="tch__t"><div class="head" data-in><h2 id="te-h">Do you teach? Teach from your website.</h2><p class="lead">Your students get their own space, with your name on it.</p></div><ul class="bk__s"><li data-in style="--i:0">{{i:video}}<span>Live lessons</span></li><li data-in style="--i:1">{{i:file-text}}<span>Exercises and files</span></li><li data-in style="--i:2">{{i:trending-up}}<span>Progress for each student</span></li></ul></div>
-    <div class="tch__v" data-in data-live aria-hidden="true">{{>win url=karimbennis.com}}{{>ui-lesson}}</div></div></div>
-  </div>
+<section class="rev" id="reviews" aria-labelledby="rv-h">
+  <div class="rev__in"><h2 id="rv-h">Your reviews speak for you</h2>
+    <div class="rev__q"><figure data-panel class="is-on"><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>She explained everything in plain words.</blockquote><figcaption>Omar T.<small>Client of a lawyer</small></figcaption></figure><figure data-panel><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>He listened first. Then he drew our house.</blockquote><figcaption>Nadia E.<small>Client of an architect</small></figcaption></figure><figure data-panel><span class="up__stars">{{i:star}}{{i:star}}{{i:star}}{{i:star}}{{i:star}}</span><blockquote>I passed my interview in English.</blockquote><figcaption>Salma I.<small>Student of a teacher</small></figcaption></figure></div>
+    <div class="big__tabs big__tabs--3" role="group" aria-label="Reviews"><button type="button" data-turn aria-pressed="true">Omar</button><button type="button" data-turn aria-pressed="false">Nadia</button><button type="button" data-turn aria-pressed="false">Salma</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div></div>
 </section>
 
-<section class="mq" aria-labelledby="mq-h"><h2 class="sr" id="mq-h">Who it is for</h2><div class="mq__in" data-live><ul><li>Teachers</li><li>Lawyers</li><li>Architects</li><li>Doctors</li><li>Coaches</li><li>Consultants</li><li>Photographers</li><li>Therapists</li><li>Designers</li><li>Accountants</li></ul><ul aria-hidden="true"><li>Teachers</li><li>Lawyers</li><li>Architects</li><li>Doctors</li><li>Coaches</li><li>Consultants</li><li>Photographers</li><li>Therapists</li><li>Designers</li><li>Accountants</li></ul></div></section>
+<section class="lsn" id="teach" aria-labelledby="te-h" data-s="0">
+  <div class="lsn__in"><div class="lsn__h"><h2 id="te-h">Do you teach? Teach from your website.</h2><button class="snd" type="button" id="hear">{{i:volume-2}}<span>Listen</span></button></div>
+    <div class="lsn__m"><p class="lsn__s" id="lsn-s" lang="en" aria-live="off">She <i class="gap">has worked</i> here since 2020.</p><p class="lsn__n" id="lsn-n" aria-live="polite"></p></div>
+    <div class="lsn__a" id="lsn-a" role="group" aria-label="Choose the missing word" lang="en"></div>
+    <div class="lsn__f"><p class="lsn__b" id="lsn-b" aria-hidden="true"><i></i><i></i><i></i></p><ul><li>{{i:video}}Live lessons</li><li>{{i:file-text}}Exercises</li><li>{{i:trending-up}}Progress</li></ul></div></div>
+</section>
 
-{{>cta title=Ready to welcome new clients?|text=Tell us what you do. We reply within one working day.|for=?for=professional|label=Start my website}}
+{{>cta pic=seats|for=professional|title=Your next client is looking for you.|x1=I’m a teacher|x2=I’m a lawyer|x3=I’m a coach|text=We reply within one working day.}}

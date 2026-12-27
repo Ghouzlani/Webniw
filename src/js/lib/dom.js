@@ -6,6 +6,8 @@ export const lang = document.documentElement.lang || 'en';
 export const num = (n) => (lang === 'en' ? n.toLocaleString('en-US') : n.toLocaleString('en-US').replaceAll(',', '\u00a0'));
 export const day = (d) => d.toLocaleDateString({ fr: 'fr-FR' }[lang] || 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 export const on = (el, ev, fn, o) => (el && el.addEventListener(ev, fn, o), el);
+/* someone really takes hold of it: a mouse press or a finger moving sideways, not a finger scrolling the page */
+export const grab = (el, fn) => { let x = 0, y = 0; on(el, 'pointerdown', (e) => e.pointerType === 'mouse' && fn()); on(el, 'touchstart', (e) => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, { passive: true }); on(el, 'touchmove', (e) => { const t = e.touches[0]; if (Math.abs(t.clientX - x) > 8 && Math.abs(t.clientX - x) > Math.abs(t.clientY - y)) fn(); }, { passive: true }); };
 export const seen = (el, fn, o = { threshold: .25 }) => { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); fn(); } }, o); io.observe(el); };
 export const press = (group, b) => $$('button', group).forEach((o) => o.setAttribute(o.hasAttribute('aria-selected') ? 'aria-selected' : 'aria-pressed', o === b));
 export const fill = (r) => r.style.setProperty('--v', ((r.value - r.min) / (r.max - r.min)) * 100 + '%');

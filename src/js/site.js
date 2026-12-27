@@ -1,5 +1,6 @@
 /* Shared by every page: the menu, things that come in when reached, and the language offer. */
 import { $, $$, still, lang, on } from './lib/dom.js';
+import { ending } from './lib/end.js';
 
 const nav = $('#nav'), sheet = $('#sheet'), burger = $('.burger'), root = document.documentElement;
 if (nav) { const place = () => nav.classList.toggle('is-stuck', scrollY > 8); addEventListener('scroll', place, { passive: true }); place(); }
@@ -20,6 +21,7 @@ $$('[data-in]').forEach((e) => io.observe(e));
 const live = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('live', e.isIntersecting)), { threshold: .1 });
 $$('[data-live]').forEach((e) => live.observe(e));
 
+ending();
 $$('[data-year]').forEach((e) => { e.textContent = Math.max(2026, new Date().getFullYear()); });
 
 /* changing language keeps the question or the part of the page you were on */

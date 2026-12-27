@@ -1,5 +1,5 @@
-<div class="scene scene--board is-on" data-panel>
-  <svg class="board" viewBox="24 14 190 190"><g><path class="ua__sq ua__sq1" d="M96 132h60v60h-60z"/><path class="ua__sq ua__sq2" d="M51 87h45v45H51z"/><path class="ua__sq ua__sq3" d="M96 87l45-60 60 45-45 60z"/><path class="ua__tri" d="M96 87v45h60z"/></g><text class="board__a" x="73.500" y="115">a²</text><text class="board__a" x="126" y="167.500">b²</text><text class="board__a board__c" x="148.500" y="85">c²</text></svg>
+<div class="scene scene--board" data-panel>{{>pic pic=chalk|when=loading="lazy" fetchpriority="low"}}
+  {{>pythagoras look=py--scene}}
   <div class="scene__ui"><p class="adr">{{i:lock}}atlas-academy.com</p>
     <div class="ask"><small>Quick quiz</small><b>3² + 4² = ?</b><p><span>12</span><span class="is-right">25{{i:check}}</span><span>49</span></p></div>
     <div class="ask ask--ai"><small>{{i:sparkles}}AI tutor</small><p class="ask__q">Why squares?</p><p class="ask__a">Picture a tile on each side. The two small ones fill the big one.</p></div></div>

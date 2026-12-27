@@ -1,14 +1,15 @@
+@font-face{font-family:Caveat;src:url(/assets/fonts/caveat.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Mona Sans";src:url(/assets/fonts/mona.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Mona Sans";src:url(/assets/fonts/mona-ext.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
 @font-face{font-family:"Bodoni Moda";src:url(/assets/fonts/bodoni.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{
   --ink:#1d0a12;--soft:#6a5760;--line:#1d0a121a;--paper:#fff;--mist:#f7f3f4;--ruby:#b3093a;--ruby-2:#8d052d;--pink:#ff9fb2;--blush:#ffe8ed;--ok:#0f7a57;--ok-2:#dff5ec;
-  --font:"Mona Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--nav:4.5rem;
+  --font:"Mona Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--view:calc(100svh - var(--nav));--nav:4.5rem;
   --pad:clamp(1.15rem,4vw,4rem);--gap:clamp(2.6rem,4.6vw,4.25rem);--r:1.5rem;--out:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.3,1.5,.5,1);--shade:0 1.6rem 3rem -1.6rem #1d0a1238,0 .2rem .7rem -.3rem #1d0a121f
 }
 @view-transition{navigation:auto}
 *,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:420 1.0625rem/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure,fieldset,blockquote{margin:0;padding:0}fieldset{border:0;min-width:0}
 ul,ol{list-style:none}img,svg,canvas{display:block;max-width:100%}img{height:auto}
@@ -93,10 +94,23 @@ html:not(.menu-open) .over--ruby .nav:not(.is-stuck) .logo rect{fill:#fff}html:n
 @media (max-width:60rem) and (max-height:38rem){.adr{display:none}}
 @media (max-width:22rem){.big__t .btn+.btn{display:none}}
 
-/* last word on every page */
-.cta{padding-block:var(--gap)}.sec:not(.sec--mist)+.cta{padding-top:0}.cta__in{position:relative;isolation:isolate;overflow:hidden;display:grid;justify-items:start;gap:1.1rem;padding:clamp(2.2rem,5vw,4.5rem) clamp(1.4rem,5vw,4.5rem);border-radius:clamp(1.6rem,2.6vw,2.4rem);background:var(--ruby);color:#fff;--focus:#fff}.cta__in h2{max-width:12em}.cta__in p{font-size:clamp(1.0625rem,1.3vw,1.25rem);color:#ffe3e9;max-width:28em}.cta__in .btn{margin-top:.5rem}
-.cta__w{position:absolute;z-index:-1;right:-3%;top:50%;height:150%;width:auto;transform:translateY(-46%);max-width:none}.cta__w path{fill:none;stroke:var(--ruby-2);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.cta__w circle{fill:#d4204f;transform-box:fill-box;transform-origin:center}.on .cta__w circle{animation:hop 1.6s 1s var(--spring) 2}
-@media (max-width:48rem){.cta__w{right:-30%;top:auto;bottom:-32%;height:95%;transform:none}.cta__in{padding-bottom:2.6rem}}
+/* the drawing of the lesson: nine tiles and sixteen tiles fill twenty-five */
+.defs{position:absolute}.py{overflow:visible;display:block}.py__o{filter:url(#chalk)}.py__s{fill:none;stroke:#f6f1e4;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1}.tl{fill:#ff9fb2;transform:translate(var(--a),var(--b)) rotate(36.870deg)}.tl--b{fill:#ffd166}.py__t{fill:#f6f1e4;font:600 17px "Caveat",cursive;text-anchor:middle}.py__t--c{font-size:22px}
+.live .tl{animation:tile 11s calc(var(--n)*55ms) infinite var(--out) both}@keyframes tile{0%{opacity:0;transform:translate(var(--x),var(--y)) scale(.3)}5%,30%{opacity:1;transform:translate(var(--x),var(--y))}44%,84%{opacity:1;transform:translate(var(--a),var(--b)) rotate(36.870deg)}88%,100%{opacity:0;transform:translate(var(--a),var(--b)) rotate(36.870deg) scale(.3)}}
+
+/* sentences that arrive word by word, and the button that lets them speak */
+.wd{display:inline-block}.js .wd{animation:word .42s calc(var(--w)*var(--pace,105ms)) var(--out) both}@keyframes word{from{opacity:0;transform:translateY(.35em)}}
+.snd{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.1rem 0 .95rem;border-radius:2rem;background:#ffffff24;color:#fff;font-size:1rem;transition:background-color .2s}.snd:hover{background:#ffffff3d}.snd b{font-weight:600}.snd span{display:flex;align-items:center;gap:.55rem}.snd .ico{width:1.15rem;height:1.15rem}.snd[aria-pressed=false] .snd__b,.snd[aria-pressed=true] .snd__a{display:none}.snd[aria-pressed=true]{background:#fff;color:var(--ink)}
+@media (max-width:60rem){.snd{flex:none;width:2.9rem;padding:0;justify-content:center;background:#ffffff38}.snd b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+
+/* the last scene of every page: a picture, a line to write in, and the footer on top of it */
+.end{position:relative;isolation:isolate;display:grid;align-items:center;min-height:min(100svh,60rem);padding:clamp(4rem,12svh,8rem) var(--pad) var(--footh);color:#fff;background:var(--ink);overflow:clip;--focus:#fff;--footh:10.5rem}.end .scene__bg{z-index:-2}.end::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#12050be0 0,#12050b99 36%,#12050b1f 66%,#12050b00 80%),linear-gradient(0deg,#12050bf0 0,#12050bb3 14%,#12050b00 38%)}
+.end__in{width:100%;max-width:104rem;margin-inline:auto;display:grid;gap:clamp(1rem,2.6svh,1.7rem);justify-items:start}.end h2{font-size:clamp(2.4rem,min(5.4vw,11svh),6rem);line-height:.98;letter-spacing:-.045em;max-width:9.5em}
+.end__f{display:flex;align-items:flex-end;gap:.5rem;width:min(100%,41rem);padding:.5rem;border-radius:1.7rem;background:#fff;box-shadow:0 2rem 4rem -1.6rem #000c;transition:box-shadow .3s}.end__f:focus-within{box-shadow:0 0 0 .3rem #ff9fb2,0 2rem 4rem -1.6rem #000c}.end__f textarea{flex:1;min-width:0;border:0;outline:0;background:none;resize:none;color:var(--ink);font-size:clamp(1.0625rem,1.5vw,1.3rem);font-weight:520;line-height:1.4;padding:.75rem .5rem .75rem 1.1rem;max-height:9rem}.end__f textarea::placeholder{color:#6a5760;opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.end__f .btn{flex:none;border-radius:1.25rem;min-height:3.2rem;padding-inline:1.3rem}.end__f .btn:hover .ico{transform:translateY(-.2rem)}
+.end__x{display:flex;flex-wrap:wrap;gap:.5rem;max-width:44rem}.end__x button{min-height:2.75rem;padding:.35rem 1.1rem;border-radius:2rem;background:#12050b80;box-shadow:inset 0 0 0 1.5px #ffffff73;font-weight:560;font-size:1rem;line-height:1.25;text-align:left;transition:background-color .2s,color .2s}.end__x button:hover{background:#fff;color:var(--ink)}.end__p{font-size:1.0625rem;color:#ffffffe6}.end__p a{text-underline-offset:.2em}
+body:has(.end){position:relative}body:has(.end) .foot{position:absolute;left:0;right:0;bottom:0;border-color:#ffffff33;color:#fff;--focus:#fff}body:has(.end) .foot :is(p,.langs a){color:#ffffffd9}body:has(.end) .foot .langs a:hover{background:#ffffff24}body:has(.end) .foot .langs [aria-current]{color:#fff}
+@media (max-width:60rem){.end{align-items:end;min-height:0;padding-top:min(36svh,22rem);--footh:12.6rem}.end .scene__bg{height:min(66svh,38rem);bottom:auto;mask-image:linear-gradient(#000 38%,#0000 92%)}.end::before{background:linear-gradient(180deg,#1d0a1200 0,#1d0a1200 12svh,#1d0a12b3 42svh,#1d0a12 66svh)}.end h2{font-size:clamp(2.2rem,10.4vw,4.4rem)}.end__f .btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.end__f .btn{width:3.2rem;padding:0}.end__f .ico{width:1.5rem;height:1.5rem}}
+@media (max-width:40rem){.end{--footh:14.6rem}}
 
 .foot{border-top:1px solid var(--line)}.foot__in{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.75rem;padding-block:1.4rem}.foot .brand{font-size:1.2rem;gap:.5rem;min-height:2.75rem}.foot .logo{width:1.85rem;height:1.85rem}.foot__links{display:flex;flex-wrap:wrap;gap:0 1.5rem;margin-right:auto}.foot__links a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none;font-size:.9375rem;font-weight:540}.foot__links a:hover{text-decoration:underline}.foot p{flex-basis:100%;font-size:.875rem;color:var(--soft)}
 @media (max-width:40rem){.foot__in{gap:0 1rem}.foot__links{order:3;flex-basis:100%;margin:0}.foot .brand{margin-right:auto}.foot p{order:4;margin-top:.4rem}}

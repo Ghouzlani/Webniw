@@ -1,6 +1,35 @@
-import { $, $$, still } from './lib/dom.js';
+import { $, $$, on, still } from './lib/dom.js';
 import { turner } from './lib/turns.js';
-turner($('#work'), { every: 4500 });
+
+/* ---------- the book: three leaves that turn ---------- */
+const make = $('#make'), book = $('#book'), leaves = $$('.lf', book);
+turner(make, { every: 4600, change: (i) => { book.dataset.s = i; leaves.forEach((l, k) => l.classList.toggle('is-over', k < i)); $$('.cls__l li', make).forEach((l, k) => l.classList.toggle('is-on', k === i)); } });
+
+/* ---------- past work: four places, and a camera for the visitor ---------- */
+const work = $('#work'), stage = $('#stage'), snaps = []; turner(work, { every: 6500 });
+function snap(x, y) {
+  const box = stage.getBoundingClientRect(), img = $('.is-on .scene__bg img', stage), w = Math.min(190, box.width * .34), h = w * 1.12, s = document.createElement('div'); s.className = 'snap';
+  x = Math.max(w / 2 + 8, Math.min(box.width - w / 2 - 8, x)); y = Math.max(h / 2 + 8, Math.min(box.height - h / 2 - 84, y));
+  s.style.cssText = `left:${x - w / 2}px;top:${y - h / 2}px;width:${w}px;--r:${(Math.random() * 16 - 8).toFixed(1)}deg;--dx:${((snaps.length % 2 ? 1 : -1) * w * .18).toFixed(0)}px`;
+  s.innerHTML = `<div style="height:${w - 18}px"><img src="${img.currentSrc}" alt="" style="width:${box.width}px;height:${box.height}px;left:${-(x - w / 2 + 9)}px;top:${-(y - h / 2 + 9)}px;object-position:${getComputedStyle(img).objectPosition}"></div>`;
+  stage.append(s); snaps.push(s); if (snaps.length > 5) snaps.shift().remove(); if (!still) { stage.classList.remove('is-flash'); void stage.offsetWidth; stage.classList.add('is-flash'); }
+}
+on(stage, 'click', (e) => { const b = stage.getBoundingClientRect(); snap(e.clientX - b.left, e.clientY - b.top); });
+on($('#snap'), 'click', () => { const b = stage.getBoundingClientRect(), p = [[.62, .28], [.5, .4], [.72, .4], [.58, .55], [.8, .3]][snaps.length % 5]; snap(b.width * p[0], b.height * p[1]); });
+$$('[data-turn]', work).forEach((b) => on(b, 'click', () => snaps.splice(0).forEach((s) => s.remove())));
+if (!still && matchMedia('(hover:hover)').matches) on(work, 'pointermove', (e) => { stage.style.setProperty('--mx', (e.clientX / innerWidth - .5).toFixed(3)); stage.style.setProperty('--my', (e.clientY / innerHeight - .5).toFixed(3)); });
+
+/* ---------- the calendar: pick a day, then accept it on the model's phone. Shows itself until someone picks ---------- */
+const cal = $('#book-me'), cells = $$('[data-d]', cal), ok = $('#cal-ok'), says = $('#cal-s'); let auto = !still, near = false, t = 0, day = null;
+const SAY = ['Pick a free day.', 'The request lands on your phone.', 'One tap, and it is booked.'];
+const state = (n) => { cal.dataset.s = n; if (says.textContent !== SAY[n]) says.textContent = SAY[n]; $('#cal-n').textContent = n === 1 ? 1 : 0; ok.tabIndex = n === 1 ? 0 : -1; };
+const clear = () => { cells.forEach((c) => { c.classList.remove('is-on', 'is-ok'); }); day = null; state(0); };
+function pick(b) { clear(); day = b; b.classList.add('is-on'); $('#cal-day').textContent = b.dataset.d; state(1); }
+function accept() { if (!day) return; day.classList.add('is-ok'); state(2); }
+const mine = () => { auto = false; clearTimeout(t); says.setAttribute('aria-live', 'polite'); };
+cells.forEach((b) => on(b, 'click', () => { mine(); pick(b); })); on(ok, 'click', () => { mine(); accept(); });
+function show(k = 0) { clearTimeout(t); if (!auto || !near) return; clear(); t = setTimeout(() => { pick(cells[[11, 5, 17][k % 3]]); t = setTimeout(() => { ok.classList.add('is-hit'); t = setTimeout(() => { ok.classList.remove('is-hit'); accept(); t = setTimeout(() => show(k + 1), 4200); }, 320); }, 2600); }, 1700); }
+new IntersectionObserver((es) => { const was = near; near = es[es.length - 1].isIntersecting; cal.classList.toggle('live', near); if (near && !was) show(); if (!near) clearTimeout(t); }, { threshold: .35 }).observe(cal);
 
 /* the character turns, and each detail points at the part of the body it describes */
 (async () => {

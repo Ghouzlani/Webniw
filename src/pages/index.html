@@ -1,15 +1,16 @@
 <!--{"title":"Webniw. Websites for academies, models, professionals and stores","description":"We design and build online academies, model portfolios, websites for professionals and online stores. Start with a chat or a call.","og":"Your website, designed and built for you","share":"home","scripts":["home"],"ld":{"@context":"https://schema.org","@type":"Organization","name":"Webniw","url":"https://webniw.com","logo":"https://webniw.com/apple-touch-icon.png","email":"contact@webniw.com","description":"We design and build online academies, model portfolios, websites for professionals and online stores."},"body":"over"}-->
 <section class="big big--slim" id="deck">
-  <p class="sr">Four example websites: an academy, a model, a lawyer and a store.</p>
+  {{>chalk}}
+  <p class="sr">Four example websites: a model, an academy, an architect and a store.</p>
   <div class="big__s" aria-hidden="true" data-live>
-    {{>scene-academy}}
     {{>scene-model}}
-    {{>scene-pro look=up--law|pic=library|url=linaberrada.com|name=Lina Berrada|job=Lawyer|when=loading="lazy" fetchpriority="low"|on=}}
+    {{>scene-academy}}
+    {{>scene-pro look=up--arch|pic=house|url=adamtazi.com|name=Adam Tazi|job=Architect|when=loading="lazy" fetchpriority="low"|on=}}
     {{>scene-store look=us--home|pic=room|url=maisonnour.com|p1=home-chair|n1=Tilda chair|c1=890|p2=home-lamp|n2=Reading lamp|c2=640|p3=home-pendant|n3=Copper pendant|c3=1,150|p4=home-cups|n4=Stoneware cups|c4=280|when=loading="lazy" fetchpriority="low"|on=}}
   </div>
   <div class="big__in">
     <div class="big__t"><h1>Your website, designed and built for you.</h1><p class="lead">Online academies, portfolios and stores.</p><div class="row"><a class="btn" href="/start">Start a project</a><a class="btn btn--glass" href="#build">See what we build</a></div></div>
-    <div class="big__tabs" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Academy</button><button type="button" data-turn aria-pressed="false">Model</button><button type="button" data-turn aria-pressed="false">Lawyer</button><button type="button" data-turn aria-pressed="false">Store</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
+    <div class="big__tabs" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Model</button><button type="button" data-turn aria-pressed="false">Academy</button><button type="button" data-turn aria-pressed="false">Professional</button><button type="button" data-turn aria-pressed="false">Store</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
   </div>
 </section>
 
@@ -17,9 +18,9 @@
   <div class="wrap">
     <div class="head" data-in><h2 id="build-h">What we build</h2></div>
     <ul class="kinds">
-      <li data-in style="--i:0"><a class="kind" href="/academy"><div class="bit bit--a ua" aria-hidden="true" data-live><div class="bit__in">
-        <div class="bit__vid"><svg viewBox="30 14 210 192" preserveAspectRatio="xMidYMid meet"><g><path class="ua__sq ua__sq1" d="M96 132h60v60h-60z"/><path class="ua__sq ua__sq2" d="M51 87h45v45H51z"/><path class="ua__sq ua__sq3" d="M96 87l45-60 60 45-45 60z"/><path class="ua__tri" d="M96 87v45h60z"/></g></svg><span class="ua__play">{{i:play}}</span></div>
-        <div class="bit__q ua__quiz"><small>Quick quiz</small><b>3² + 4² = ?</b><p><span>12</span><span class="is-right">25{{i:check}}</span></p></div>
+      <li data-in style="--i:0"><a class="kind" href="/academy"><div class="bit bit--a" aria-hidden="true" data-live><img class="bit__bg" src="/assets/img/big-chalk-s.webp" alt="" loading="lazy" width="900" height="1400"><div class="bit__in">
+        {{>pythagoras look=py--bit}}
+        <div class="ask bit__q"><small>Quick quiz</small><b>3² + 4² = ?</b><p><span>12</span><span class="is-right">25{{i:check}}</span></p></div>
         <div class="bit__c">{{i:award}}<span><b>Certificate</b><small>Level 2 passed</small></span></div>
       </div></div><div class="kind__t"><h3>Academies{{i:arrow-right}}</h3><p>Your own learning platform, with videos, quizzes and certificates.</p></div></a></li>
       <li data-in style="--i:1"><a class="kind" href="/models"><div class="bit bit--m" aria-hidden="true" data-live><div class="bit__in">
@@ -39,48 +40,48 @@
   </div>
 </section>
 
-<section class="sec nm" id="name" aria-labelledby="name-h">
-  <div class="wrap">
-    <div class="nm__top" data-in><h2 id="name-h">See your name on it</h2><p class="nm__in"><label class="sr" for="nm-i">Your name or your brand</label><input id="nm-i" class="in" type="text" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Type your name"></p></div>
-    <div class="nm__box" id="names" data-in>
-      <div class="tabs" role="group" aria-label="Kind of website"><button type="button" data-turn aria-pressed="true">Academy</button><button type="button" data-turn aria-pressed="false">Model</button><button type="button" data-turn aria-pressed="false">Professional</button><button type="button" data-turn aria-pressed="false">Store</button></div>
-      <div class="nm__stage" data-live>
-        <p class="sr" id="nm-say" aria-live="polite"></p>
-        <div class="nm__w" aria-hidden="true">{{>win url=amina.com}}<div class="nm__p is-on" data-panel>{{>ui-academy name=Amina|initial=A}}</div><div class="nm__p" data-panel>{{>ui-model name=Amina}}</div><div class="nm__p" data-panel>{{>ui-pro name=Amina|look=up--arch|job=Architect|line=Homes drawn around the way you live.|quote=He listened, then he drew.|who=Nadia E.|pic=pro-building}}</div><div class="nm__p" data-panel>{{>ui-store name=Amina|look=us--food|m1=Bread|m2=Cakes|m3=Coffee|line=Baked this morning, at your door by noon|hero=food-bread|p1=food-croissant|n1=Butter croissant|c1=12|p2=food-cookies|n2=Cookie box|c2=85|p3=food-cupcake|n3=Six cupcakes|c3=90|p4=food-coffee|n4=House coffee|c4=70}}</div></div></div></div>
+<section class="talk" id="talk" aria-labelledby="talk-h" data-kind="">
+  <div class="talk__amb" aria-hidden="true"><img data-for="model" src="/assets/img/big-cape-s.webp" alt="" loading="lazy" width="900" height="1400"><img data-for="academy" src="/assets/img/big-chalk-s.webp" alt="" loading="lazy" width="900" height="1400"><img data-for="professional" src="/assets/img/big-seats-s.webp" alt="" loading="lazy" width="900" height="1400"><img data-for="store" src="/assets/img/big-room-s.webp" alt="" loading="lazy" width="900" height="1400"></div>
+  <div class="talk__in">
+    <div class="talk__l">
+      <div class="talk__h"><h2 id="talk-h">It starts with a chat</h2>{{>sound}}</div>
+      <div class="talk__log" id="talk-log" role="log" aria-live="off" tabindex="-1"><p class="is-now">Hi! What do you do?</p></div>
+      <div class="talk__a" id="talk-a" role="group" aria-label="Your answer"></div>
+      <noscript><a class="btn btn--white" href="/start">Start a project</a></noscript>
+    </div>
+    <div class="mini" id="mini" aria-hidden="true">
+      <p class="mini__bar"><i></i><span>{{i:lock}}<b>yourname.com</b></span></p>
+      <div class="mini__in">
+        <div class="mini__pic"><img data-for="model" src="/assets/img/big-cape.webp" alt="" loading="lazy" width="2200" height="1287"><img data-for="academy" src="/assets/img/big-hall.webp" alt="" loading="lazy" width="2200" height="1287"><img data-for="professional" src="/assets/img/big-seats.webp" alt="" loading="lazy" width="2200" height="1287"><img data-for="store" src="/assets/img/big-room.webp" alt="" loading="lazy" width="2200" height="1287"></div>
+        <svg class="mini__wire" viewBox="0 0 100 62" preserveAspectRatio="none"><path pathLength="1" d="M4 5h14v5H4z"/><path pathLength="1" d="M66 5h30v5H66z"/><path pathLength="1" d="M4 20h40v9H4z"/><path pathLength="1" d="M4 32h30v9H4z"/><path pathLength="1" d="M4 47h16v8H4z"/><path pathLength="1" d="M56 18h40v38H56z"/><path pathLength="1" d="M56 18l40 38M96 18L56 56"/></svg>
+        <div class="mini__t"><b id="mini-n"></b><span id="mini-w"></span><i id="mini-b"></i></div>
+        <div class="mini__c" id="mini-c"></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec sec--mist" aria-labelledby="how-h">
-  <div class="wrap">
-    <div class="head" data-in><h2 id="how-h">It starts with a chat</h2></div>
-    <ol class="how">
-      <li class="how__i" data-in data-live style="--i:0"><div class="how__v how__v--1" aria-hidden="true"><p class="say say--in">Hi! I need a website for my school.</p><p class="say say--out">Great. How many students?</p><p class="say say--in">About 200.</p><p class="how__call">{{i:phone}}<span>Or call us</span></p></div><h3><span>1</span>We talk</h3><p>By chat or by phone, whichever you prefer.</p></li>
-      <li class="how__i" data-in data-live style="--i:1"><div class="how__v how__v--2" aria-hidden="true"><div class="wire"><i class="w1"></i><i class="w2"></i><i class="w3"></i><i class="w4"></i><i class="w5"></i><i class="w6"></i><img src="/assets/img/pro-house.webp" alt="" loading="lazy" width="1400" height="788"></div><p class="how__love">{{i:heart}}<span>Love this one</span></p></div><h3><span>2</span>We design</h3><p>You see it first and change what you like.</p></li>
-      <li class="how__i" data-in data-live style="--i:2"><div class="how__v how__v--3" aria-hidden="true"><p class="how__url">{{i:globe}}<b>yourname.com</b><em>Live</em></p><p class="how__n how__n1">{{i:calendar-check}}<span>New booking</span></p><p class="how__n how__n2">{{i:graduation-cap}}<span>New student</span></p><p class="how__n how__n3">{{i:shopping-bag}}<span>New order</span></p></div><h3><span>3</span>You go live</h3><p>We stay with you for updates and new ideas.</p></li>
-    </ol>
+<section class="spk" id="site" aria-labelledby="inc-h">
+  <div class="spk__in">
+    <div class="spk__t">
+      <div class="spk__h"><h2 id="inc-h">Included with every website</h2>{{>sound}}</div>
+      <svg class="spk__w" viewBox="0 0 48 40" aria-hidden="true"><path d="M9 9.500v13a7.5 7.5 0 0 0 15 0V10m0 12.500a7.5 7.5 0 0 0 15 0V18"/><circle cx="39" cy="8.500" r="4.400"/></svg>
+      <ul class="spk__l"><li class="is-on">I live at your own address, with your own email.</li><li>I look right on every screen.</li><li>I open fast, and I keep your visitors safe.</li><li>When people look for you, they find me.</li><li>I speak your clients’ languages.</li><li>Need a change? Just send a message.</li></ul>
+    </div>
+    <div class="spk__v" id="dev" data-s="0" aria-hidden="true"><div class="dev"><p class="dev__bar"><i></i><span>{{i:lock}}<b>yourname.com</b></span></p>
+        <div class="dev__in"><div class="dev__p"><img src="/assets/img/big-croissant.webp" alt="" loading="lazy" width="2200" height="1287"><div class="dev__t"><p class="dev__w"><b>Welcome</b><b>Bienvenue</b><b>Bienvenidos</b><b lang="ar">مرحبا</b></p><p class="dev__c"><span>Butter croissant</span><b class="dev__o">12 MAD</b><b class="dev__n">14 MAD</b></p><i>Order</i></div></div>
+          <div class="dev__g"><p>{{i:search}}<b>your name</b></p><ol><li><b>yourname.com</b><span></span><span></span></li><li><span></span><span></span></li><li><span></span><span></span></li></ol></div>
+          <div class="dev__k">{{i:lock}}</div></div></div>
+      <p class="spk__m">{{i:mail}}<span><b>hello@yourname.com</b><small>New message</small></span></p>
+      <div class="spk__c"><p>The croissant is 14 MAD now.</p><p>Done{{i:check}}</p></div></div>
+    <div class="big__tabs big__tabs--6" role="group" aria-label="Included with every website"><button type="button" data-turn aria-pressed="true">Address</button><button type="button" data-turn aria-pressed="false">Screens</button><button type="button" data-turn aria-pressed="false">Speed</button><button type="button" data-turn aria-pressed="false">Google</button><button type="button" data-turn aria-pressed="false">Languages</button><button type="button" data-turn aria-pressed="false">Changes</button><button class="big__p" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="inc-h">
+<section class="qa" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="head" data-in><h2 id="inc-h">Included with every website</h2></div>
-    <ul class="inc">
-      <li class="inc__1" data-in data-live><div aria-hidden="true"><p class="inc__url">{{i:lock}}<b>yourname.com</b></p><p class="inc__mail">{{i:mail}}<span>hello@yourname.com</span></p></div><h3>Your own address and email</h3></li>
-      <li class="inc__2" data-in data-live style="--i:1"><div aria-hidden="true"><i class="d1"></i><i class="d2"></i><i class="d3"></i></div><h3>Made for every screen</h3></li>
-      <li class="inc__3" data-in data-live style="--i:2"><div aria-hidden="true"><svg viewBox="0 0 120 70"><path d="M14 62a46 46 0 0 1 92 0"/><path class="g" d="M14 62a46 46 0 0 1 92 0" pathLength="100"/><path class="n" d="M60 62V28"/></svg></div><h3>Fast and secure</h3></li>
-      <li class="inc__4" data-in data-live><div aria-hidden="true"><p class="inc__s">{{i:search}}<span>your name</span></p><p class="inc__g"><b>Your Name</b><small>yourname.com</small><i></i><i></i></p></div><h3>Found on Google</h3></li>
-      <li class="inc__5" data-in data-live style="--i:1"><div aria-hidden="true"><p>Hello</p><p>Bonjour</p><p>Hola</p></div><h3>In your languages</h3></li>
-      <li class="inc__6" data-in data-live style="--i:2"><div aria-hidden="true"><p class="say say--in">Can you change the price?</p><p class="say say--out">Done{{i:check}}</p></div><h3>Changes when you need them</h3></li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec sec--mist" aria-labelledby="faq-h">
-  <div class="wrap faq">
-    <div class="faq__h" data-in><h2 id="faq-h">Good questions</h2><p class="lead">Something else on your mind?</p><a class="btn btn--line" href="mailto:{{email}}">{{i:mail}}Ask us</a></div>
-    <div class="faq__l" data-in>
+    <h2 id="faq-h" data-in>Good questions</h2>
+    <div class="qa__l" data-in>
       <details name="faq" open><summary>How much does it cost?</summary><p>It depends on what you need. After our first talk you get one fixed price in writing, before any work starts.</p></details>
       <details name="faq"><summary>How long does it take?</summary><p>You get the dates together with the price, so you know them before you say yes.</p></details>
       <details name="faq"><summary>I already have a website. Can you improve it?</summary><p>Yes. We redesign it and keep your address, your texts and your place on Google.</p></details>
@@ -90,4 +91,4 @@
   </div>
 </section>
 
-{{>cta title=Let’s talk about your project|text=Tell us what you do. We reply within one working day.|for=|label=Start a project}}
+{{>cta pic=cafe|for=|title=Coffee is ready. Tell us your idea.|x1=I’m a model and I need a portfolio|x2=We want to open an online school|x3=I want to sell what I make|text=We reply within one working day.}}

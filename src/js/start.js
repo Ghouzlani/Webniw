@@ -2,8 +2,9 @@
 import { $, $$, on, still } from './lib/dom.js';
 import { KIND, blank, isEmail, plain } from './lib/brief.js';
 import { LANGUAGE, letter, subject } from './lib/letter.js';
+import { KEY } from './lib/carry.js';
 
-const TO = 'contact@webniw.com', KEY = 'webniw-project', A = blank(), form = $('#st'), steps = $$('.st__s', form), dots = $$('.st__d i', form), back = $('#st-back'), next = $('#st-next'), foot = $('.st__f', form), DONE = 3;
+const TO = 'contact@webniw.com', A = blank(), form = $('#st'), steps = $$('.st__s', form), dots = $$('.st__d i', form), back = $('#st-back'), next = $('#st-next'), foot = $('.st__f', form), DONE = 3;
 let step = 0, busy = false, sent = false;
 try { const k = JSON.parse(sessionStorage.getItem(KEY) || '{}'); for (const n in A) if (typeof k[n] === 'string') A[n] = k[n]; } catch { /* a private window: start fresh */ }
 const want = new URLSearchParams(location.search).get('for'); if (Object.hasOwn(KIND, want)) { A.kind = want; step = 1; }

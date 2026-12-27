@@ -13,31 +13,24 @@
   </div>
 </section>
 
-<section class="sec sec--mist" id="try" aria-labelledby="try-h">
-  <div class="wrap">
-    <div class="head" data-in><h2 id="try-h">Go ahead, buy something</h2><p class="lead">This store works. Place an order and watch it reach the owner’s phone.</p></div>
-    <div class="buy" data-in>
-      <div class="win buy__w"><p class="win__bar"><i></i><span class="win__url">{{i:lock}}<b>maisonnour.com</b></span></p>
-        <div class="shop" id="shop">
-          <div class="shop__top"><b>Maison Nour</b><div class="shop__f" role="group" aria-label="Kind of product"><button type="button" data-f="" aria-pressed="true">All</button><button type="button" data-f="seat" aria-pressed="false">Seats</button><button type="button" data-f="lamp" aria-pressed="false">Lamps</button><button type="button" data-f="deco" aria-pressed="false">Decor</button></div><button class="shop__bag" type="button" id="bag-b">{{i:shopping-bag}}<span class="sr">Open the basket</span><em id="bag-n">0</em></button></div>
-          <ul class="shop__g" id="goods"></ul>
-          <div class="shop__d" id="drawer" role="dialog" aria-modal="false" aria-labelledby="dr-h" hidden></div>
-          <p class="sr" id="shop-say" aria-live="polite"></p>
-        </div>
-      </div>
-      <div class="phone buy__p" aria-hidden="true"><div class="phone__in"><div class="ui uo"><p class="uo__h"><b>Your store</b><span>{{i:bell}}</span></p><div class="uo__t"><small>Sold today</small><b id="sold">3,650 MAD</b><p class="uc__bars"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.62" class="is-on" id="bar"></i></p></div><b class="uo__l">Orders</b><ul id="orders"><li>{{i:package}}<span><b>1040</b><small>Card</small></span><em>640 MAD</em></li><li>{{i:truck}}<span><b>1039</b><small>Cash on delivery</small></span><em>1,120 MAD</em></li><li>{{i:circle-check}}<span><b>1038</b><small>Card</small></span><em>1,890 MAD</em></li><li>{{i:circle-check}}<span><b>1037</b><small>Card</small></span><em>450 MAD</em></li></ul></div></div></div>
-    </div>
-    <p class="fine buy__f">This is a sample. Nothing is sent and nothing is paid.</p>
-  </div>
+<section class="room" id="try" aria-labelledby="try-h" data-s="0">
+  <div class="room__v" id="room"><div class="room__p"><picture><source media="(max-width:60rem)" srcset="/assets/img/shop-room-s.webp"><img src="/assets/img/shop-room.webp" alt="A living room with a leather sofa, two white armchairs, an oak table, lamps and plants" width="2400" height="1350" loading="lazy"></picture><ul id="dots"><li style="left:86%;top:72%" class="dot dot--l"><button type="button" data-add="sofa"><i>{{i:plus}}</i><span><b>Leather sofa</b><em>7,900 MAD</em></span></button></li><li style="left:27.5%;top:57%" class="dot"><button type="button" data-add="chair"><i>{{i:plus}}</i><span><b>White armchair</b><em>2,900 MAD</em></span></button></li><li style="left:50%;top:67%" class="dot"><button type="button" data-add="table"><i>{{i:plus}}</i><span><b>Oak table</b><em>1,950 MAD</em></span></button></li><li style="left:31.6%;top:39%" class="dot"><button type="button" data-add="lamp"><i>{{i:plus}}</i><span><b>Table lamp</b><em>640 MAD</em></span></button></li><li style="left:62%;top:31%" class="dot"><button type="button" data-add="plant"><i>{{i:plus}}</i><span><b>Fiddle-leaf fig</b><em>480 MAD</em></span></button></li><li style="left:71.5%;top:50%" class="dot dot--l"><button type="button" data-add="cushion"><i>{{i:plus}}</i><span><b>Wool cushion</b><em>320 MAD</em></span></button></li></ul></div></div>
+  <div class="room__t"><h2 id="try-h">Try a working store</h2>
+    <p class="room__s" id="room-s" aria-live="off">Go ahead, buy something.</p>
+    <button class="btn" type="button" id="again" hidden>Buy something else</button>
+    <p class="fine">This is a sample. Nothing is sent and nothing is paid.</p></div>
+  <div class="bsk" id="bsk" inert><p class="bsk__h"><b>Basket</b><span id="bsk-n"></span></p><ul id="bsk-l"></ul>
+    <fieldset><legend class="sr">Payment</legend><label><input type="radio" name="pay" value="card" checked><span>Card</span></label><label><input type="radio" name="pay" value="cash"><span>Cash on delivery</span></label></fieldset>
+    <button class="btn" type="button" id="order"></button></div>
+  <div class="own" id="own" aria-hidden="true"><p class="own__h"><b>Your store</b>{{i:bell}}</p><p class="own__n"><small>Sold today</small><b id="sold">3,650 MAD</b></p><p class="own__b"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.42" id="bar"></i></p><p class="own__o">{{i:package}}<span><b id="own-o">Order 1041</b><small id="own-p">Card</small></span><em id="own-m"></em></p></div>
+  <p class="sr" id="shop-say" aria-live="polite"></p>
 </section>
 
-<section class="sec" aria-labelledby="td-h">
-  <div class="wrap"><div class="td" data-in>
-    <div class="td__v" id="bag3"><img class="td__s" src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
-    <div class="td__t"><h2 id="td-h">Let them turn it around</h2><p class="lead">We can show your products in 3D. Drag the bag and change its colour.</p><div class="td__c" id="cols" role="radiogroup" aria-label="Colour"></div></div>
-  </div></div>
+<section class="big bg3" id="bag" aria-labelledby="td-h" data-c="ruby">
+  <p class="bg3__w" aria-hidden="true"><b data-c="ruby" class="is-on">Ruby</b><b data-c="saffron">Saffron</b><b data-c="bottle">Emerald</b><b data-c="ink">Ink</b><b data-c="bone">Ivory</b></p>
+  <div class="bg3__v" id="bag3"><img src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
+  <div class="bg3__t"><h2 id="td-h">Let them turn it around</h2><p class="bg3__h" aria-hidden="true">{{i:move-horizontal}}Drag the bag</p>
+    <div class="bg3__c" id="cols" role="radiogroup" aria-label="Colour"></div></div>
 </section>
 
-<section class="mq" aria-labelledby="mq-h"><h2 class="sr" id="mq-h">What you can sell</h2><div class="mq__in" data-live><ul><li>Furniture</li><li>Bread</li><li>Jewellery</li><li>Clothes</li><li>Flowers</li><li>Coffee</li><li>Cosmetics</li><li>Ceramics</li><li>Books</li><li>Toys</li></ul><ul aria-hidden="true"><li>Furniture</li><li>Bread</li><li>Jewellery</li><li>Clothes</li><li>Flowers</li><li>Coffee</li><li>Cosmetics</li><li>Ceramics</li><li>Books</li><li>Toys</li></ul></div></section>
-
-{{>cta title=Shall we open your store?|text=Tell us what you sell. We reply within one working day.|for=?for=store|label=Start my store}}
+{{>cta pic=open|for=store|title=Open your store.|x1=I sell clothes|x2=I have a bakery|x3=I make things by hand|text=We reply within one working day.}}
