@@ -13,3 +13,5 @@
 @media (max-width:60rem){.bg3__w b{top:36%}.bg3__v{top:8.4rem;bottom:6.4rem}.bg3__t{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;justify-items:center;padding:calc(var(--nav) + .2rem) var(--pad) 1.4rem}.bg3__t h2{justify-self:start}.bg3__h{align-self:end;margin-bottom:.8rem}.bg3__c{place-self:center}}
 @media (min-width:60.01rem){#try .sec__t{width:min(30vw,30rem)}}
 @media (max-width:60rem) and (max-height:33.7rem){.bg3__w b{top:56%!important}}
+
+@media (min-width:60.01rem){.bg3__t h2{font-size:clamp(1.8rem,min(2.7vw,5.8svh),3.2rem)}}
