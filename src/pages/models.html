@@ -1,24 +1,26 @@
 <!--{"title":"Portfolios for models. Webniw","description":"Your model card, your book, your past work and a booking system, on your own website. We put in every detail about you.","og":"Everything about you, on one page","scripts":["models"],"theme":"#7d0026","body":"over"}-->
+<div id="film">
 <section class="big mo" id="fig" data-tone="dark">
   <p class="sr">A 3D model turning slowly, with the details we put on your page: height 176 cm, bust 84, waist 62, hips 90, black hair, brown eyes, shoe size 39.</p>
-  <div class="mo__b" aria-hidden="true" data-cue="Drag"><img class="mo__s" src="/assets/img/still-models.webp" alt="" width="900" height="900" fetchpriority="high"><canvas></canvas><svg class="mo__l"></svg>
+  <div class="mo__b" aria-hidden="true"><img class="mo__s" src="/assets/img/still-models.webp" alt="" width="900" height="900" fetchpriority="high"><canvas></canvas><svg class="mo__l"></svg>
         <p class="mo__t" data-t="hair"><small>Hair</small><b>Black</b></p><p class="mo__t" data-t="height"><small>Height</small><b>176 cm</b></p><p class="mo__t" data-t="shoes"><small>Shoes</small><b>39</b></p>
         <p class="mo__t" data-t="eyes"><small>Eyes</small><b>Brown</b></p><p class="mo__t" data-t="bust"><small>Bust</small><b>84 cm</b></p><p class="mo__t" data-t="waist"><small>Waist</small><b>62 cm</b></p><p class="mo__t" data-t="hips"><small>Hips</small><b>90 cm</b></p></div>
   <div class="mo__strip" aria-hidden="true" data-live><div><img src="/assets/img/ed-emerald.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-cape.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-profile.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-gown.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-amber.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-bronze.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-emerald.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-cape.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-profile.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-gown.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-amber.webp" alt="" width="880" height="1100"><img src="/assets/img/ed-bronze.webp" alt="" width="880" height="1100"></div></div>
-  <div class="big__in"><div class="big__t"><h1 class="rise">Everything about you, on one page.</h1><p class="lead">Your card, your book, your bookings.</p><div class="row"><a class="btn" href="/start?for=model">Start a project</a><a class="lnk" href="/example-model"><span>See an example</span></a></div></div></div>
+  <div class="big__in"><div class="big__t"><h1 class="rise">Everything about you, on one page.</h1>{{>go to=?for=model|see=/example-model|what=See an example}}</div></div>
 </section>
 
-<section class="calm"><p>The casting ends. Your page stays.</p></section>
-
-<section class="bok" id="make" data-tone="dark" aria-labelledby="mk-h">
-  <div class="bok__t"><h2 id="mk-h">What we make for you</h2>
-    <ul class="says"><li class="is-on" data-panel>A cover with your name on it.</li><li data-panel>Your best photos, page by page.</li><li data-panel>Every job, with its credits.</li><li data-panel>And your card, ready to send.</li></ul>
-    {{>steps label=What we make for you}}</div>
-  <div class="bok__v" id="book" data-cue="Turn" data-s="0" aria-hidden="true"><div class="pg pg--name"><p>Imane<br>Sefrioui</p><small>Casablanca</small></div><div class="pg pg--facts"><dl><div><dt>Height</dt><dd>176</dd></div><div><dt>Bust</dt><dd>84</dd></div><div><dt>Waist</dt><dd>62</dd></div><div><dt>Hips</dt><dd>90</dd></div><div><dt>Shoes</dt><dd>39</dd></div><div><dt>Eyes</dt><dd>Brown</dd></div></dl><p class="pg__ok">{{i:check}}Sent to the agency</p></div><div class="lf" style="--k:0"><div class="pg "><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"></div><div class="pg "><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"></div></div><div class="lf" style="--k:1"><div class="pg "><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><p class="pg__c">Maison Safran<small>Runway, Casablanca</small></p></div><div class="pg pg--four"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-bronze.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"></div></div><div class="lf" style="--k:2"><div class="pg "><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><p class="pg__c">Revue Ocre<small>Editorial, Milan</small></p></div><div class="pg pg--card"><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"><p>Imane Sefrioui</p></div></div></div>
+<section class="story bok" id="make" data-tone="dark" data-beats="4" data-pass="gate" aria-labelledby="mk-h">
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true"><div class="story__r bok__v" id="book" data-s="0"><div class="pg pg--name"><p>Imane<br>Sefrioui</p><small>Casablanca</small></div><div class="pg pg--facts"><dl><div><dt>Height</dt><dd>176</dd></div><div><dt>Bust</dt><dd>84</dd></div><div><dt>Waist</dt><dd>62</dd></div><div><dt>Hips</dt><dd>90</dd></div><div><dt>Shoes</dt><dd>39</dd></div><div><dt>Eyes</dt><dd>Brown</dd></div></dl><p class="pg__ok">{{i:check}}Sent to the agency</p></div><div class="lf" style="--k:0"><div class="pg "><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"></div><div class="pg "><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"></div></div><div class="lf" style="--k:1"><div class="pg "><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><p class="pg__c">Maison Safran<small>Runway, Casablanca</small></p></div><div class="pg pg--four"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-bronze.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><img src="/assets/img/ed-emerald.webp" alt="" loading="lazy" width="880" height="1100"></div></div><div class="lf" style="--k:2"><div class="pg "><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><p class="pg__c">Revue Ocre<small>Editorial, Milan</small></p></div><div class="pg pg--card"><img src="/assets/img/ed-profile.webp" alt="" loading="lazy" width="880" height="1100"><p>Imane Sefrioui</p></div></div></div></div>
+    <div class="story__t">
+      <h2 id="mk-h" class="rise">What we make for you</h2>
+      <ol class="story__l"><li><b>Your cover</b><p>Your name, your city and one strong photo.</p></li><li><b>Your book</b><p>Your best photos, page by page.</p></li><li><b>Your jobs</b><p>Every show and every campaign, with its credits.</p></li><li><b>Your card</b><p>Your measurements, ready to send to an agency.</p></li></ol>
+    </div>
+  </div>
 </section>
 
-<section class="big work" id="work" data-tone="dark" aria-labelledby="xp-h">
-  <div class="scenes" id="stage" aria-hidden="true" data-live data-cue="Photo">
+<section class="big work" id="work" data-tone="dark" data-pass="gate" aria-labelledby="xp-h">
+  <div class="scenes" id="stage" aria-hidden="true" data-live>
     <div class="scene job job--runway is-on" data-panel>{{>pic pic=runway|when=loading="lazy"}}<i class="job__fx"></i>
       <div class="job__t"><p class="job__n">Maison Safran</p><p class="lead">Runway, Casablanca, 2026</p><dl><div><dt>Role</dt><dd>Opening look</dd></div><div><dt>Photos</dt><dd>12</dd></div></dl></div></div>
     <div class="scene job job--wall" data-panel>{{>pic pic=wall|when=loading="lazy"}}<i class="job__fx"></i>
@@ -28,26 +30,25 @@
     <div class="scene job job--marrakech" data-panel>{{>pic pic=marrakech|when=loading="lazy"}}<i class="job__fx"></i>
       <div class="job__t"><p class="job__n">Studio Lin</p><p class="lead">Lookbook, Marrakech, 2024</p><dl><div><dt>Looks</dt><dd>14</dd></div><div><dt>Photos</dt><dd>28</dd></div></dl></div></div>
   </div>
-  <div class="work__in"><h2 id="xp-h">All your past work, in one place</h2><div class="work__f">{{>steps label=Past work}}<button class="lnk" type="button" id="snap">{{i:camera}}<span>Take a photo</span></button></div></div>
+  <div class="work__in"><h2 id="xp-h" class="rise">All your past work, in one place</h2><div class="big__tabs" role="group" aria-label="Past work"><button type="button" data-turn aria-pressed="true">Runway</button><button type="button" data-turn aria-pressed="false">Campaign</button><button type="button" data-turn aria-pressed="false">Magazine</button><button type="button" data-turn aria-pressed="false">Lookbook</button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div></div>
 </section>
 
-<section class="cal" id="book-me" aria-labelledby="bk-h" data-s="0">
-  <div class="cal__in">
-    <div class="cal__t"><h2 id="bk-h">Clients book you from your own page</h2><p class="cal__s" id="cal-s" aria-live="off">Pick a free day.</p></div>
-    <div class="cal__g"><p class="cal__m">June</p><ol class="cal__d" aria-hidden="true"><li>M</li><li>T</li><li>W</li><li>T</li><li>F</li><li>S</li><li>S</li></ol><ol class="cal__c" id="cal-c" aria-label="June"><li><button type="button" data-d="1">1</button></li><li class="off"><span>2</span></li><li><button type="button" data-d="3">3</button></li><li class="has"><img src="/assets/img/ed-bronze.webp" alt="" loading="lazy" width="880" height="1100"><span>4</span></li><li><button type="button" data-d="5">5</button></li><li><button type="button" data-d="6">6</button></li><li class="off"><span>7</span></li><li><button type="button" data-d="8">8</button></li><li><button type="button" data-d="9">9</button></li><li class="has"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><span>10</span></li><li class="has"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><span>11</span></li><li><button type="button" data-d="12">12</button></li><li><button type="button" data-d="13">13</button></li><li class="off"><span>14</span></li><li><button type="button" data-d="15">15</button></li><li><button type="button" data-d="16">16</button></li><li><button type="button" data-d="17">17</button></li><li><button type="button" data-d="18">18</button></li><li class="off"><span>19</span></li><li><button type="button" data-d="20">20</button></li><li class="has"><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><span>21</span></li><li><button type="button" data-d="22">22</button></li><li><button type="button" data-d="23">23</button></li><li><button type="button" data-d="24">24</button></li><li><button type="button" data-d="25">25</button></li><li class="has"><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><span>26</span></li><li><button type="button" data-d="27">27</button></li><li class="off"><span>28</span></li><li><button type="button" data-d="29">29</button></li><li><button type="button" data-d="30">30</button></li></ol></div>
-    <div class="cal__p"><div class="cal__ph"><p class="cal__h"><b id="cal-h">Requests</b><i id="cal-n">0</i></p>
-        <div class="cal__r" id="cal-r"><small>Atelier Nord</small><b>Campaign, Paris</b><p>{{i:calendar-days}}<span><span id="cal-day">16</span> June</span></p><p>{{i:clock}}09:00 to 17:00</p><button class="btn" type="button" id="cal-ok" tabindex="-1">Accept</button></div>
+<section class="story story--light cal" id="book-me" data-beats="3" data-pass="lift" aria-labelledby="bk-h">
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true"><div class="story__r cal__in">
+    <div class="cal__g"><p class="cal__m">June</p><ol class="cal__d"><li>M</li><li>T</li><li>W</li><li>T</li><li>F</li><li>S</li><li>S</li></ol><ol class="cal__c" id="cal-c"><li><span data-d="1">1</span></li><li class="off"><span>2</span></li><li><span data-d="3">3</span></li><li class="has"><img src="/assets/img/ed-bronze.webp" alt="" loading="lazy" width="880" height="1100"><span>4</span></li><li><span data-d="5">5</span></li><li><span data-d="6">6</span></li><li class="off"><span>7</span></li><li><span data-d="8">8</span></li><li><span data-d="9">9</span></li><li class="has"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><span>10</span></li><li class="has"><img src="/assets/img/ed-cape.webp" alt="" loading="lazy" width="880" height="1100"><span>11</span></li><li><span data-d="12">12</span></li><li><span data-d="13">13</span></li><li class="off"><span>14</span></li><li><span data-d="15">15</span></li><li><span data-d="16">16</span></li><li><span data-d="17">17</span></li><li><span data-d="18">18</span></li><li class="off"><span>19</span></li><li><span data-d="20">20</span></li><li class="has"><img src="/assets/img/ed-amber.webp" alt="" loading="lazy" width="880" height="1100"><span>21</span></li><li><span data-d="22">22</span></li><li><span data-d="23">23</span></li><li><span data-d="24">24</span></li><li><span data-d="25">25</span></li><li class="has"><img src="/assets/img/ed-gown.webp" alt="" loading="lazy" width="880" height="1100"><span>26</span></li><li><span data-d="27">27</span></li><li class="off"><span>28</span></li><li><span data-d="29">29</span></li><li><span data-d="30">30</span></li></ol></div>
+    <div class="cal__p"><div class="cal__ph"><p class="cal__h"><b id="cal-h">Requests</b></p>
+        <div class="cal__r" id="cal-r"><small>Atelier Nord</small><b>Campaign, Paris</b><p>{{i:calendar-days}}<span>17 June</span></p><p>{{i:clock}}09:00 to 17:00</p><b class="cal__go">Accept</b></div>
         <p class="cal__ok">{{i:check}}Booked. Your calendar is up to date.</p>
         <p class="cal__u"><b>21</b><span>Lookbook<small>Studio Lin</small></span></p><p class="cal__u"><b>26</b><span>Runway<small>Maison Safran</small></span></p></div></div>
+    </div></div>
+    <div class="story__t">
+      <h2 id="bk-h" class="rise">Clients book you from your own page</h2>
+      <ol class="story__l"><li><b>They pick a free day</b><p>Your calendar shows when you are free.</p></li><li><b>You get the request</b><p>It reaches your phone with the place and the hours.</p></li><li><b>You accept</b><p>One tap, and the day is booked.</p></li></ol>
+    </div>
   </div>
 </section>
 
-{{>demo pic=safran|href=/example-model|title=Walk through a finished portfolio.|go=Open Imane Sefrioui}}
-
-<section class="end end--model" data-tone="dark" aria-labelledby="end-h">
-  {{>pic pic=gown|when=loading="lazy"}}
-  <div class="end__in">
-    <h2 id="end-h" class="rise">Your turn to be seen.</h2>
-    {{>say for=model|x1=I’m just starting out|x2=I already have photos|x3=I work with an agency}}
-  </div>
-</section>
+{{>demo pic=safran|href=/example-model|title=See a finished portfolio.}}
+{{>end look=model|pic=gown|title=Let’s build your portfolio.|for=model}}
+</div>

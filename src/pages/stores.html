@@ -1,4 +1,5 @@
 <!--{"title":"Online stores. Webniw","description":"We design and build online stores that look like yours and are easy to buy from. Try a working one here.","og":"A store people love to shop in","scripts":["stores"],"theme":"#16060c","body":"over"}-->
+<div id="film">
 <section class="big big--slim" id="deck" data-tone="dark">
   <p class="sr">Four example stores: jewellery, fashion, furniture and a bakery.</p>
   <div class="scenes" aria-hidden="true" data-live>
@@ -8,39 +9,32 @@
     {{>scene-store look=scene--fall|pic=croissant|name=Fournil Amina|n1=Butter croissant|c1=14|n2=Cookie box|c2=85|n3=House coffee|c3=70|when=loading="lazy"|on=}}
   </div>
   <div class="big__in">
-    <div class="big__t"><h1 class="rise">A store people love to shop in.</h1><p class="lead">Designed for what you sell.</p><div class="row"><a class="btn" href="/start?for=store">Start a project</a><a class="lnk" href="/example-store"><span>See an example</span></a></div></div>
+    <div class="big__t"><h1 class="rise">A store people love to shop in.</h1>{{>go to=?for=store|see=/example-store|what=See an example}}</div>
     <div class="big__tabs" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Jewellery</button><button type="button" data-turn aria-pressed="false">Fashion</button><button type="button" data-turn aria-pressed="false">Home</button><button type="button" data-turn aria-pressed="false">Bakery</button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div>
   </div>
 </section>
 
-<section class="calm"><p>A beautiful shop window, open to the whole country.</p></section>
-
-<section class="room" id="try" aria-labelledby="try-h" data-s="0">
-  <div class="room__v" id="room"><div class="room__p"><picture><source media="(max-width:60rem)" srcset="/assets/img/shop-room-s.webp"><img src="/assets/img/shop-room.webp" alt="A living room with a leather sofa, two white armchairs, an oak table, lamps and plants" width="2400" height="1350" loading="lazy"></picture><ul id="dots"><li style="left:85%;top:62%" class="dot dot--l"><button type="button" data-add="sofa"><i>{{i:plus}}</i><span><b>Leather sofa</b><em>7,900 MAD</em></span></button></li><li style="left:27.5%;top:57%" class="dot"><button type="button" data-add="chair"><i>{{i:plus}}</i><span><b>White armchair</b><em>2,900 MAD</em></span></button></li><li style="left:50%;top:67%" class="dot"><button type="button" data-add="table"><i>{{i:plus}}</i><span><b>Oak table</b><em>1,950 MAD</em></span></button></li><li style="left:31.6%;top:39%" class="dot"><button type="button" data-add="lamp"><i>{{i:plus}}</i><span><b>Table lamp</b><em>640 MAD</em></span></button></li><li style="left:62%;top:31%" class="dot"><button type="button" data-add="plant"><i>{{i:plus}}</i><span><b>Fiddle-leaf fig</b><em>480 MAD</em></span></button></li><li style="left:71.5%;top:50%" class="dot dot--l"><button type="button" data-add="cushion"><i>{{i:plus}}</i><span><b>Wool cushion</b><em>320 MAD</em></span></button></li></ul></div></div>
-  <div class="room__t"><h2 id="try-h">Try a working store</h2>
-    <p class="room__s" id="room-s" aria-live="off">Go ahead, buy something.</p>
-    <button class="btn" type="button" id="again" hidden>Buy something else</button>
-    <p class="fine">This is a sample. Nothing is sent and nothing is paid.</p></div>
-  <div class="bsk" id="bsk" inert><p class="bsk__h"><b>Basket</b><span id="bsk-n"></span></p><ul id="bsk-l"></ul>
-    <fieldset><legend class="sr">Payment</legend><label><input type="radio" name="pay" value="card" checked><span>Card</span></label><label><input type="radio" name="pay" value="cash"><span>Cash on delivery</span></label></fieldset>
-    <button class="btn" type="button" id="order"></button></div>
-  <div class="own" id="own" aria-hidden="true"><p class="own__h">Your store</p><p class="own__n"><small>Sold today</small><b id="sold">3,650 MAD</b></p><p class="own__b"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.42" id="bar"></i></p><p class="own__o"><span><b id="own-o">Order 1041</b><small id="own-p">Card</small></span><em id="own-m"></em></p></div>
-  <p class="sr" id="shop-say" aria-live="polite"></p>
+<section class="story story--light room" id="try" data-beats="3" data-pass="lift" aria-labelledby="try-h">
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true">
+      <div class="room__v"><div class="room__p"><picture><source media="(max-width:60rem)" srcset="/assets/img/shop-room-s.webp"><img src="/assets/img/shop-room.webp" alt="" width="2400" height="1350" loading="lazy"></picture><ul><li class="dot" data-k="chair" style="left:27.5%;top:57%"><i>{{i:plus}}</i><span><b>White armchair</b><em>2,900 MAD</em></span></li><li class="dot" data-k="lamp" style="left:31.6%;top:39%"><i>{{i:plus}}</i><span><b>Table lamp</b><em>640 MAD</em></span></li><li class="dot" data-k="plant" style="left:62%;top:31%"><i>{{i:plus}}</i><span><b>Fiddle-leaf fig</b><em>480 MAD</em></span></li><li class="dot" data-k="table" style="left:50%;top:67%"><i>{{i:plus}}</i><span><b>Oak table</b><em>1,950 MAD</em></span></li></ul></div></div>
+      <div class="bsk"><p class="bsk__h"><b>Basket</b><span>2</span></p><ul><li><i data-cut="chair"></i>White armchair<em>2,900 MAD</em></li><li><i data-cut="lamp"></i>Table lamp<em>640 MAD</em></li></ul><p class="bsk__go">Order for 3,540 MAD</p></div>
+      <div class="own"><p class="own__h">New order</p><p class="own__o"><span><b>Order 1041</b><small>Paid by card</small></span><em>3,540 MAD</em></p><p class="own__b"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.62"></i><i style="--h:.9"></i></p><p class="own__n"><small>Sold today</small><b id="sold">7,190 MAD</b></p></div>
+    </div>
+    <div class="story__t">
+      <h2 id="try-h" class="rise">How your store sells</h2>
+      <ol class="story__l"><li><b>They choose</b><p>Your products in real rooms, each with its price.</p></li><li><b>They order</b><p>They pay by card, or in cash on delivery.</p></li><li><b>You get paid</b><p>Every order reaches your phone at once.</p></li></ol>
+    </div>
+  </div>
 </section>
 
-<section class="big bg3" id="bag" data-tone="dark" aria-labelledby="td-h" data-c="ruby">
+<section class="big bg3" id="bag" data-tone="dark" data-pass="gate" aria-labelledby="td-h" data-c="ruby">
   <p class="bg3__w" aria-hidden="true"><b data-c="ruby" class="is-on">Ruby</b><b data-c="saffron">Saffron</b><b data-c="bottle">Emerald</b><b data-c="ink">Ink</b><b data-c="bone">Ivory</b></p>
-  <div class="bg3__v" id="bag3" data-cue="Drag"><img src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
-  <div class="bg3__t"><h2 id="td-h">Let them turn it around</h2><p class="bg3__h" aria-hidden="true">{{i:move-horizontal}}Drag the bag</p>
+  <div class="bg3__v" id="bag3"><img src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
+  <div class="bg3__t"><h2 id="td-h" class="rise">Your products, from every side</h2><p class="bg3__h" aria-hidden="true">{{i:move-horizontal}}Drag the bag</p>
     <div class="bg3__c" id="cols" role="radiogroup" aria-label="Colour"></div></div>
 </section>
 
-{{>demo pic=diam|href=/example-store|title=Walk through a finished store.|go=Open Alba}}
-
-<section class="end end--store" data-tone="dark" aria-labelledby="end-h">
-  {{>pic pic=front|when=loading="lazy"}}
-  <div class="end__in" data-tone="light">
-    <h2 id="end-h" class="rise">Open your store.</h2>
-    {{>say for=store|x1=I sell clothes|x2=I have a bakery|x3=I make jewellery}}
-  </div>
-</section>
+{{>demo pic=diam|href=/example-store|title=See a finished store.}}
+{{>end look=store|pic=front|title=Let’s build your store.|for=store}}
+</div>
