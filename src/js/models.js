@@ -1,17 +1,8 @@
 import { $, $$, still } from './lib/dom.js';
 import { turner } from './lib/turns.js';
 import { progress } from './lib/scroll.js';
-import { story } from './lib/story.js';
 
-/* ---------- the book: three leaves that turn ---------- */
-const book = $('#book'), leaves = $$('.lf', book);
-story($('#make'), (x, k) => { book.dataset.s = k; leaves.forEach((l, n) => l.classList.toggle('is-over', n < k)); });
-
-/* ---------- past work: four places ---------- */
-turner($('#work'), { every: 8000 });
-
-/* ---------- a booking, from the calendar to the phone ---------- */
-story($('#book-me'));
+turner($('#work'), { auto: false });
 
 /* the character turns, and each detail points at the part of the body it describes */
 (async () => {

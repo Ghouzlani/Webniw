@@ -42,9 +42,6 @@ Mode
 Home
 Maison
 
-Sold today
-Vendu aujourd’hui
-
 A ruby leather handbag
 Un sac à main en cuir rubis
 
@@ -53,9 +50,6 @@ Un sac à main en 3D. Faites-le glisser, ou utilisez les flèches, pour le tourn
 
 Colour
 Couleur
-
-Basket
-Panier
 
 Ruby
 Rubis
@@ -78,9 +72,6 @@ Lampe de table
 Fiddle-leaf fig
 Figuier lyre
 
-Order 1041
-N° 1041
-
 Emerald
 Émeraude
 
@@ -95,15 +86,6 @@ Quatre exemples de boutiques : bijoux, mode, meubles et boulangerie.
 
 Fournil Amina
 =
-
-Order for 3,540 MAD
-Commander, 3 540 MAD
-
-New order
-Nouvelle commande
-
-Paid by card
-Payé par carte
 
 How your store sells
 Comment votre boutique vend

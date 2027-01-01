@@ -28,12 +28,11 @@ Commit `public/` together with your change.
 | `src/pages/example-*.html` | Four finished websites to walk through: Imane Sefrioui, Atlas Academy, Lina Berrada and Alba. Each has its own `src/styles/ex-*.css`, `src/js/ex-*.js` and fonts, and several views in one page (`src/js/lib/views.js`) |
 | `src/partials` | Logo, header, footer, the full-screen examples that open a page (`scene-*.html`) and small pieces the pages share |
 | `src/icons` | The icons, from Lucide |
-| `src/styles` | `base.css` holds the colours, type, buttons and menu. `film.css` holds the passages, the stories and the closings. `ui.css` holds the scenes and what lies on them. The others belong to one page each |
+| `src/styles` | `base.css` holds the colours, type, buttons and menu. `sections.css` holds the sections every page shares and the closings. `ui.css` holds the scenes and what lies on them. The others belong to one page each |
 | `src/words` | The French wording |
 | `src/js` | One script per page. `site.js` runs everywhere |
-| `src/js/lib/turns.js` | Scenes that change under a sweep of ruby silk, by themselves until someone chooses one |
-| `src/js/lib/film.js` | The passage from one section to the next, by wheel, finger and keyboard |
-| `src/js/lib/story.js` | Sections told in a few steps, each with its own picture |
+| `src/js/lib/turns.js` | Scenes that fade into each other, by themselves until someone chooses one |
+| `src/js/lib/film.js`, `story.js` | Not used any more: an earlier version moved from section to section like a film. Safe to delete |
 | `src/js/lib/brief.js` | The project form: its answers and the letter they write |
 | `worker` | The endpoint that emails the letter |
 | `src/js/three` | The 3D pieces: studio light, figure and bag |
@@ -69,15 +68,19 @@ Do not turn on Email Routing for `webniw.com`. The mailbox is on Namecheap Priva
 
 Links can choose the kind of project in advance: `/start?for=academy`, `model`, `professional` or `store`.
 
-## Moving through a page
+## The sections of a page
 
-On every main page the sections are the children of `<div id="film">`. One turn of the wheel, one swipe or one key shows the next picture, and the passage between two sections is animated (`src/js/lib/film.js`). On a section:
+Pages scroll normally and every section shows everything at once. Most of them use the same pattern, in `src/styles/sections.css`:
 
-- `data-pass="gate"`, `lift`, `silk` or `panels` chooses how it arrives.
-- `data-beats="3"` gives it pictures of its own. `src/js/lib/story.js` lights the matching line of its list and lets the page's script draw the picture.
+```html
+<section class="sec sec--two" data-tone="dark">
+  <div class="sec__t"><h2>Title</h2><ul class="sec__l"><li><b>A few words</b><p>One sentence.</p></li></ul></div>
+  <div class="sec__p">The picture</div>
+</section>
+```
+
+- `sec--two` puts the picture beside the words, `sec--photo` puts a photograph behind them. On a phone they follow each other: title, picture, lines.
 - `data-tone="dark"` tells the menu that it lies on something dark.
-
-On low windows, with reduced motion and without JavaScript, the same sections simply follow each other.
 
 ## Credits
 

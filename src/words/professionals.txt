@@ -36,47 +36,8 @@ Prof
 Coach
 =
 
-Thursday, 10:30
-Jeudi, 10:30
-
-yoga coach near me
-coach de yoga près de moi
-
-First meeting, 30 minutes
-Premier rendez-vous, 30 minutes
-
-Added to your calendar
-Ajouté à votre agenda
-
-See you tomorrow at 10:30. Can you still come?
-À demain, 10:30. Vous venez toujours ?
-
-Yes, thank you for the reminder!
-Oui, merci pour le rappel !
-
-New payment
-Nouveau paiement
-
-Consultation, one hour
-Consultation, une heure
-
-Paid by card
-Payé par carte
-
 Your website works all day
 Votre site travaille toute la journée
-
-Someone finds you.
-On vous trouve.
-
-Someone books you.
-On prend rendez-vous.
-
-Nobody forgets.
-Personne n’oublie.
-
-You sleep. It still sells.
-Vous dormez. Il vend encore.
 
 She explained everything in plain words.
 Elle m’a tout expliqué simplement.
@@ -99,17 +60,8 @@ Student of a teacher
 Four example websites: a lawyer, an architect, a teacher and a yoga coach. Each one shows the person, the free days and a way to book.
 Quatre exemples de sites : une avocate, un architecte, une professeure et une coach de yoga. Chacun montre la personne, les jours libres et comment réserver.
 
-Your website
-Votre site
-
-Your client
-Votre client
-
 Your clients speak for you
 Vos clients parlent pour vous
-
-Thursday, 10:30
-Jeudi, 10:30
 
 Made for your profession
 Pensé pour votre métier
@@ -140,3 +92,27 @@ Vos séances, la réservation et le paiement.
 
 See a finished website.
 Voyez un site terminé.
+
+Someone finds you
+On vous trouve
+
+They search for what you do, and there you are.
+On cherche votre métier, et vous êtes là.
+
+Someone books you
+On vous réserve
+
+They choose a free hour, and it is in your calendar.
+On choisit une heure libre, et elle est dans votre agenda.
+
+Nobody forgets
+Personne n’oublie
+
+Your client gets a reminder before the appointment.
+Votre client reçoit un rappel avant le rendez-vous.
+
+You sleep. It still sells
+Vous dormez. Il vend encore
+
+A client pays by card for the next meeting.
+Un client paie par carte sa prochaine séance.

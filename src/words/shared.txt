@@ -60,9 +60,6 @@ M
 a
 =
 
-c
-=
-
 Academy
 Académie
 
@@ -114,9 +111,6 @@ Yeux
 Brown
 Marron
 
-Reviews
-Avis
-
 Book a time
 Prendre rendez-vous
 
@@ -155,9 +149,6 @@ Chaise Tilda
 
 Reading lamp
 Lampe de lecture
-
-New booking
-Nouvelle réservation
 
 Adam Tazi
 =

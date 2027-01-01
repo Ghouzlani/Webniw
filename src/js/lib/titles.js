@@ -1,6 +1,5 @@
 /* Titles rise line by line when they are reached. Afterwards the title is plain text again, so it wraps freely. */
 import { $$, still, html } from './dom.js';
-import { film } from './scroll.js';
 
 const root = document.documentElement;
 export function rise(el) {
@@ -14,6 +13,6 @@ export function rise(el) {
 export const lettering = Promise.race([document.fonts?.ready, new Promise((r) => setTimeout(r, 1200))]).then(() => (root.classList.contains('intro') ? new Promise((r) => setTimeout(r, 1500)) : 0));
 export function titles() {
   const all = $$('.rise'); root.classList.add('ready'); if (still) return all.forEach((e) => e.classList.add('is-up'));
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting && !(film.on && e.target.closest('#film'))) { io.unobserve(e.target); rise(e.target); } }), { threshold: .3, rootMargin: '0px 0px -8% 0px' });
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); rise(e.target); } }), { threshold: .3, rootMargin: '0px 0px -8% 0px' });
   lettering.then(() => all.forEach((e) => io.observe(e)));
 }

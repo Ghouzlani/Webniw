@@ -71,20 +71,8 @@ En direct
 Quiz
 =
 
-No. 0419
-N° 0419
-
 Your whole school on one screen
 Toute votre école sur un écran
-
-Oh! Now I see it.
-Ah ! Là, je comprends.
-
-why squares??
-pourquoi au carré ??
-
-→ show the tiles
-→ montrer les carreaux
 
 Live, 28 students are here
 En direct, 28 élèves sont là
@@ -125,18 +113,6 @@ Leçon
 Mark
 Note
 
-I don’t get why it doesn’t fall down.
-Je ne comprends pas pourquoi ça tient debout.
-
-Each stone leans on the next one. Take one out, and what happens?
-Chaque pierre s’appuie sur la suivante. Si on en enlève une, que se passe-t-il ?
-
-Oh! Now I see it.
-Ah ! Maintenant je vois.
-
-has passed the theorem of Pythagoras
-a réussi le théorème de Pythagore
-
 One lesson, from start to finish
 Une leçon, du début à la fin
 
@@ -167,14 +143,8 @@ Leçons, progrès et notes, toujours à jour.
 The AI tutor helps
 Le tuteur IA aide
 
-Nadia is stuck on lesson 4. The tutor explains it the same evening.
-Nadia bloque sur la leçon 4. Le tuteur la lui explique le soir même.
-
 Nobody falls behind
 Personne ne décroche
-
-By morning Nadia is back on track, and you know it.
-Au matin, Nadia a rattrapé son retard, et vous le savez.
 
 You send your notes
 Vous envoyez vos notes
@@ -193,3 +163,9 @@ Voyez une académie terminée.
 
 Let’s build your academy.
 Créons votre académie.
+
+When someone is stuck, it explains the lesson again, at any hour.
+Quand un élève bloque, il réexplique la leçon, à toute heure.
+
+You see at once who needs you.
+Vous voyez tout de suite qui a besoin de vous.

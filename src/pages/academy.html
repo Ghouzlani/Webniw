@@ -1,5 +1,4 @@
 <!--{"title":"Online academies for schools and learning centres. Webniw","description":"Your own learning platform: video lessons, quizzes, exams, live classes, certificates and AI tutors. We can even film the lessons from your notes.","og":"Open your own online academy","scripts":["academy"],"theme":"#12050b","body":"over","preload":[]}-->
-<div id="film">
 <section class="big big--slim" id="deck" data-tone="dark">
   <p class="sr">Four moments in an online academy: a live class, a quiz, an AI tutor and a certificate.</p>
   <div class="scenes" aria-hidden="true" data-live>
@@ -18,46 +17,33 @@
   </div>
 </section>
 
-<section class="story les" id="lesson" data-tone="dark" data-beats="3" data-pass="gate" aria-labelledby="les-h">
+<section class="sec sec--photo les" id="lesson" data-tone="dark" aria-labelledby="les-h">
   {{>chalk}}
-  <div class="story__v">
-    <div class="story__p" aria-hidden="true">{{>pic pic=chalk|when=loading="lazy"}}
-      <div class="story__r les__b" id="board" data-s="0" data-live>
-        {{>pythagoras look=py--les}}
-        <svg class="les__s les__q" viewBox="-66 -146 212 232"><g><path pathLength="1" d="M-20 -78V42H140Z"/><path pathLength="1" d="M-20 26H-4V42"/></g><text x="-38" y="-10">6</text><text x="58" y="68">8</text><text class="q" x="76" y="-34">?</text><text class="r" x="80" y="-34">10</text></svg>
-        <ul class="les__o"><li>12</li><li>10</li><li>14</li></ul>
-        <div class="cert les__cert"><p class="cert__l">Atlas Academy</p><small>This certifies that</small><b>Salma Idrissi</b><small>has passed the theorem of Pythagoras</small><p class="cert__f"><span>12 June 2026</span><span>No. 0419</span></p>{{>seal}}</div>
-      </div></div>
-    <div class="story__t">
-      <h2 id="les-h" class="rise">One lesson, from start to finish</h2>
-      <ol class="story__l"><li><b>They watch</b><p>Short videos they can pause and see again.</p></li><li><b>They practise</b><p>A quiz after each lesson shows what they have understood.</p></li><li><b>They pass</b><p>At the end, a certificate with their name.</p></li></ol>
-    </div>
+  <div class="sec__t">
+    <h2 id="les-h" class="rise">One lesson, from start to finish</h2>
+    <ul class="sec__l" data-in><li><b>They watch</b><p>Short videos they can pause and see again.</p></li><li><b>They practise</b><p>A quiz after each lesson shows what they have understood.</p></li><li><b>They pass</b><p>At the end, a certificate with their name.</p></li></ul>
   </div>
+  <div class="sec__p" aria-hidden="true">{{>pic pic=chalk|when=loading="lazy"}}<div class="sec__r les__b" data-live>{{>pythagoras look=py--les}}<p class="les__bar">{{i:play}}<i></i><span>06:40</span></p></div></div>
 </section>
 
-<section class="story story--light" id="school" data-beats="3" data-pass="lift" aria-labelledby="reg-h">
-  <div class="story__v">
-    <div class="story__p" aria-hidden="true"><div class="story__r reg" id="class" data-s="0"><div class="reg__v"><p class="reg__h"><span>History of architecture</span><span>Lesson</span><span></span><span>Mark</span></p><ul id="reg"></ul></div></div></div>
-    <div class="story__t">
-      <h2 id="reg-h" class="rise">Your whole school on one screen</h2>
-      <ol class="story__l"><li><b>You see every student</b><p>Lessons, progress and marks, always up to date.</p></li><li><b>The AI tutor helps</b><p>Nadia is stuck on lesson 4. The tutor explains it the same evening.</p></li><li><b>Nobody falls behind</b><p>By morning Nadia is back on track, and you know it.</p></li></ol>
-    </div>
+<section class="sec sec--two" id="school" aria-labelledby="reg-h">
+  <div class="sec__t">
+    <h2 id="reg-h" class="rise">Your whole school on one screen</h2>
+    <ul class="sec__l" data-in><li><b>You see every student</b><p>Lessons, progress and marks, always up to date.</p></li><li><b>The AI tutor helps</b><p>When someone is stuck, it explains the lesson again, at any hour.</p></li><li><b>Nobody falls behind</b><p>You see at once who needs you.</p></li></ul>
   </div>
+  <div class="sec__p reg" aria-hidden="true"><p class="reg__h"><span>History of architecture</span><span>Lesson</span><span></span><span>Mark</span></p><ul id="reg"></ul></div>
 </section>
 
-<section class="story notes" id="premium" data-tone="dark" data-beats="2" data-pass="gate" aria-labelledby="pr-h">
-  <div class="story__v">
-    <div class="story__p" aria-hidden="true"><div class="story__r sheet1">
-      <div class="sheet1__a"><p class="pen pen--1">Pythagoras</p><p class="pen pen--2">a² + b² = c²</p><p class="pen pen--3">why squares??<br>→ show the tiles</p>{{>pythagoras look=py--pen}}</div>
-      <div class="sheet1__b" data-live><img src="/assets/img/big-chalk.avif" alt="" loading="lazy" width="2000" height="1170">{{>pythagoras look=py--film}}<ul><li>Video lesson</li><li>10 questions</li><li>24 flashcards</li><li>Summary to print</li></ul></div>
-    </div></div>
-    <div class="story__t">
-      <h2 id="pr-h" class="rise">Send us your notes. We make the lessons.</h2>
-      <ol class="story__l"><li><b>You send your notes</b><p>Slides, a textbook chapter or a voice message work too.</p></li><li><b>We make the lesson</b><p>With Premium we film it and write the quiz, the flashcards and the summary. You approve everything first.</p></li></ol>
-    </div>
+<section class="sec sec--two notes" id="premium" data-tone="dark" aria-labelledby="pr-h">
+  <div class="sec__t">
+    <h2 id="pr-h" class="rise">Send us your notes. We make the lessons.</h2>
+    <ul class="sec__l" data-in><li><b>You send your notes</b><p>Slides, a textbook chapter or a voice message work too.</p></li><li><b>We make the lesson</b><p>With Premium we film it and write the quiz, the flashcards and the summary. You approve everything first.</p></li></ul>
+  </div>
+  <div class="sec__p notes__v" aria-hidden="true">
+    <div class="notes__a"><p class="pen pen--1">Pythagoras</p><p class="pen pen--2">a² + b² = c²</p>{{>pythagoras look=py--pen}}</div>
+    <div class="notes__b" data-live><img src="/assets/img/big-chalk.avif" alt="" loading="lazy" width="2000" height="1170">{{>pythagoras look=py--film}}<ul><li>Video lesson</li><li>10 questions</li><li>24 flashcards</li><li>Summary to print</li></ul></div>
   </div>
 </section>
 
 {{>demo pic=meet|href=/example-academy|title=See a finished academy.}}
 {{>end look=academy|pic=books|title=Let’s build your academy.|for=academy}}
-</div>

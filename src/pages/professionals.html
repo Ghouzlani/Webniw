@@ -1,5 +1,4 @@
 <!--{"title":"Websites for teachers, lawyers, architects and freelancers. Webniw","description":"A website where clients find you, read your reviews and book you. You can even teach from it.","og":"Get found. Get booked.","scripts":["professionals"],"body":"over"}-->
-<div id="film">
 <section class="big" id="deck" data-tone="dark">
   <p class="sr">Four example websites: a lawyer, an architect, a teacher and a yoga coach. Each one shows the person, the free days and a way to book.</p>
   <div class="scenes" aria-hidden="true" data-live>
@@ -14,33 +13,18 @@
   </div>
 </section>
 
-<section class="day" id="does" data-tone="dark" data-beats="4" data-pass="gate" aria-labelledby="do-h" data-s="0">
-  <div class="day__v">
-    <div class="scenes" aria-hidden="true">
-      <div class="scene day__p">{{>pic pic=dawn|when=loading="lazy"}}<div class="tk"><p class="tk__q">{{i:search}}<span id="day-q">yoga coach near me</span></p><div><b>Nadia El Amrani</b><span>Yoga coach</span><u>nadiaelamrani.com</u></div></div></div>
-      <div class="scene day__p">{{>pic pic=plans|when=loading="lazy"}}<div class="tk"><div><small>New booking</small><b>Thursday, 10:30</b><span>First meeting, 30 minutes</span></div><p class="tk__ok">{{i:check}}Added to your calendar</p></div></div>
-      <div class="scene day__p">{{>pic pic=care|when=loading="lazy"}}<div class="tk"><div><small>Your website</small><b>See you tomorrow at 10:30. Can you still come?</b></div><div><small>Your client</small><span>Yes, thank you for the reminder!</span></div></div></div>
-      <div class="scene day__p">{{>pic pic=night|when=loading="lazy"}}<div class="tk"><div><small>New payment</small><b class="tk__s">600 MAD</b><span>Consultation, one hour</span></div><p class="tk__ok">{{i:check}}Paid by card</p></div></div>
-    </div>
-    <i class="day__l" aria-hidden="true"></i>
-    <div class="day__in"><h2 id="do-h" class="rise">Your website works all day</h2>
-      <p class="day__c" id="day-c" aria-hidden="true">07:30</p>
-      <ul class="day__t says"><li class="is-on">Someone finds you.</li><li>Someone books you.</li><li>Nobody forgets.</li><li>You sleep. It still sells.</li></ul>
-      <div class="day__r" aria-hidden="true"><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100Q500 -100 1000 100"/><path d="M0 100Q500 -100 1000 100"/></svg><i class="day__o" aria-hidden="true"></i><p aria-hidden="true"><span>07:30</span><span>11:00</span><span>15:20</span><span>22:45</span></p></div></div>
-  </div>
+<section class="day" id="does" data-tone="dark" aria-labelledby="do-h">
+  {{>pic pic=dawn|when=loading="lazy"}}
+  <h2 id="do-h" class="rise">Your website works all day</h2>
+  <ul class="day__l" data-in><li><span>07:30</span><b>Someone finds you</b><p>They search for what you do, and there you are.</p></li><li><span>11:00</span><b>Someone books you</b><p>They choose a free hour, and it is in your calendar.</p></li><li><span>15:20</span><b>Nobody forgets</b><p>Your client gets a reminder before the appointment.</p></li><li><span>22:45</span><b>You sleep. It still sells</b><p>A client pays by card for the next meeting.</p></li></ul>
 </section>
 
-<section class="rev" id="reviews" data-tone-s="dark" data-pass="lift" aria-labelledby="rv-h">
-  <div class="rev__p" aria-hidden="true"><div class="scenes">
-    <div class="scene is-on" data-photo><picture class="scene__bg"><source srcset="/assets/img/big-glass-s.avif" type="image/avif"><img src="/assets/img/big-glass-s.webp" alt="" loading="lazy" width="900" height="1400"></picture></div>
-    <div class="scene" data-photo><picture class="scene__bg"><source srcset="/assets/img/big-villa-s.avif" type="image/avif"><img src="/assets/img/big-villa-s.webp" alt="" loading="lazy" width="900" height="1400"></picture></div>
-    <div class="scene" data-photo><picture class="scene__bg"><source srcset="/assets/img/note.avif" type="image/avif"><img src="/assets/img/note.webp" alt="" loading="lazy" width="1000" height="1111"></picture></div></div></div>
-  <div class="rev__t"><h2 id="rv-h" class="rise">Your clients speak for you</h2>
-    <div class="rev__q"><figure class="is-on" data-quote><blockquote>She explained everything in plain words.</blockquote><figcaption>Omar T.<span>Client of a lawyer</span></figcaption></figure><figure data-quote><blockquote>He listened first. Then he drew our house.</blockquote><figcaption>Nadia E.<span>Client of an architect</span></figcaption></figure><figure data-quote><blockquote>I passed my interview in English.</blockquote><figcaption>Salma I.<span>Student of a teacher</span></figcaption></figure></div>
-    <div class="big__tabs" role="group" aria-label="Reviews"><button type="button" data-turn aria-pressed="true">Lawyer</button><button type="button" data-turn aria-pressed="false">Architect</button><button type="button" data-turn aria-pressed="false">Teacher</button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause">{{i:pause}}{{i:play}}</button></div></div>
+<section class="rev" id="reviews" aria-labelledby="rv-h">
+  <h2 id="rv-h" class="rise">Your clients speak for you</h2>
+  <div class="rev__l" data-in><figure><blockquote>She explained everything in plain words.</blockquote><figcaption>Omar T.<span>Client of a lawyer</span></figcaption></figure><figure><blockquote>He listened first. Then he drew our house.</blockquote><figcaption>Nadia E.<span>Client of an architect</span></figcaption></figure><figure><blockquote>I passed my interview in English.</blockquote><figcaption>Salma I.<span>Student of a teacher</span></figcaption></figure></div>
 </section>
 
-<section class="four four--all" id="jobs" data-tone="dark" data-pass="panels" aria-labelledby="wk-h">
+<section class="four" id="jobs" data-tone="dark" aria-labelledby="wk-h">
   <h2 id="wk-h" class="rise">Made for your profession</h2>
   <ul>
     <li><div class="pan"><img src="/assets/img/big-library-s.avif" alt="" loading="lazy" width="900" height="1400"><span><b>Lawyers</b><span>Clients ask their first question and choose an appointment.</span></span></div></li>
@@ -52,4 +36,3 @@
 
 {{>demo pic=glass|href=/example-professional|title=See a finished website.}}
 {{>end look=pro|pic=villa|title=Let’s build your website.|for=professional}}
-</div>

@@ -1,17 +1,16 @@
-/* Shared by every page: the menu, the passage between sections, titles, things that come in when reached, and the language offer. */
+/* Shared by every page: the menu, titles, things that come in when reached, and the language offer. */
 import { $, $$, still, lang, on, html } from './lib/dom.js';
-import { film, onScroll } from './lib/scroll.js';
-import './lib/film.js';
+import { onScroll } from './lib/scroll.js';
 import { titles } from './lib/titles.js';
 
 const nav = $('#nav'), sheet = $('#sheet'), burger = $('.burger'), root = document.documentElement, main = $('main');
 if (nav) {
   /* the menu takes the tone of the section under it, and leaves while someone reads on */
-  const tones = $$('#film > section, main > section'); const small = matchMedia('(max-width:60rem)'); let was = scrollY, turn = scrollY;
+  const tones = $$('main > section'); let was = scrollY, turn = scrollY;
   onScroll(() => {
     const y = scrollY, down = y > was; if (down !== (was > turn)) turn = was; was = y;
-    nav.classList.toggle('is-over', film.on && film.now?.over > 0); nav.classList.toggle('is-stuck', film.on ? film.now !== tones[0] : y > 8); if (film.on || Math.abs(y - turn) > 24 || y < 60) nav.classList.toggle('is-away', !film.on && down && y > 90 && !root.classList.contains('menu-open'));
-    const under = film.on ? film.now : tones.find((s) => { const r = s.getBoundingClientRect(); return r.top <= 36 && r.bottom > 36; }); nav.dataset.on = (small.matches && under?.dataset.toneS) || under?.dataset.tone || (under ? 'light' : nav.dataset.on || (y < 60 ? $('main > *')?.dataset.tone || 'light' : 'light'));
+    nav.classList.toggle('is-stuck', y > 8); if (Math.abs(y - turn) > 24 || y < 60) nav.classList.toggle('is-away', down && y > 90 && !root.classList.contains('menu-open'));
+    const under = tones.find((s) => { const r = s.getBoundingClientRect(); return r.top <= 36 && r.bottom > 36; }); nav.dataset.on = under?.dataset.tone || (under ? 'light' : nav.dataset.on || (y < 60 ? $('main > *')?.dataset.tone || 'light' : 'light'));
   });
   on(nav, 'focusin', () => nav.classList.remove('is-away'));
 }
@@ -29,13 +28,9 @@ if (sheet) {
 titles();
 /* data-in: comes in once. data-live: its loops only run while it is on screen */
 const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
-$$('[data-in]').forEach((e) => (film.on && e.closest('#film')) || io.observe(e));
+$$('[data-in]').forEach((e) => io.observe(e));
 const live = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('live', e.isIntersecting)), { threshold: .1 });
 $$('[data-live]').forEach((e) => live.observe(e));
-
-/* a panel, or the door to an example, grows into the page it opens */
-$$('.pan,.demo a').forEach((a) => on(a, 'click', (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button || still) return; $('img', a).style.viewTransitionName = 'hero'; try { sessionStorage.setItem('webniw-grow', '1'); } catch { /* a private window: silk instead */ } }));
-on(window, 'pageshow', () => $$('.pan img,.demo img').forEach((i) => { i.style.viewTransitionName = ''; }));
 
 $$('[data-year]').forEach((e) => { e.textContent = Math.max(2026, new Date().getFullYear()); });
 
