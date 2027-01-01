@@ -25,10 +25,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mona.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=a6332b5f">
+<link rel="stylesheet" href="/assets/site.css?v=7904c552">
 <script>(d=>{d.classList.add('js');addEventListener('pagereveal',e=>{let g;try{g=sessionStorage.getItem('webniw-grow');sessionStorage.removeItem('webniw-grow')}catch{}const h=g&&e.viewTransition&&document.querySelector('.scene.is-on .scene__bg,.home .scene__bg');if(h){h.style.viewTransitionName='hero';d.classList.add('grow');e.viewTransition.finished.finally(()=>{h.style.viewTransitionName='';d.classList.remove('grow')})}})})(document.documentElement)</script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/api/*"}}]},"eagerness":"moderate"}]}</script>
-<link rel="modulepreload" href="/assets/js/c-HGY7P5IN.js"><link rel="modulepreload" href="/assets/js/c-QUFRFD2K.js"><link rel="modulepreload" href="/assets/js/stores-5QB3VBNT.js"><link rel="modulepreload" href="/assets/js/c-KYIVGITJ.js"><link rel="modulepreload" href="/assets/js/c-YVAF2NEY.js"><script type="module" src="/assets/js/site-X3GUOT3W.js"></script><script type="module" src="/assets/js/stores-5QB3VBNT.js"></script>
+<link rel="modulepreload" href="/assets/js/c-XQ7X2NCQ.js"><link rel="modulepreload" href="/assets/js/stores-ENC2LQFP.js"><link rel="modulepreload" href="/assets/js/c-ISVEUD6E.js"><link rel="modulepreload" href="/assets/js/c-DF5C43BA.js"><script type="module" src="/assets/js/site-DWAONFI6.js"></script><script type="module" src="/assets/js/stores-ENC2LQFP.js"></script>
 
 </head>
 <body class="over">
@@ -36,7 +36,7 @@
 <header class="nav" id="nav">
   <div class="nav__in">
     <a class="brand" href="/" aria-label="Webniw, home"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48"/><g transform="translate(5.28 5.91) scale(.78)"><path d="M9 13.5v13a7.5 7.5 0 0 0 15 0V14m0 12.500a7.5 7.5 0 0 0 15 0V22"/><circle cx="39" cy="12.5" r="4.4"/></g></svg>
-<span aria-hidden="true">Webniw</span></a>
+</a>
     <nav class="nav__links" aria-label="Main"><ul><li><a href="/academy">Academies</a></li><li><a href="/models">Models</a></li><li><a href="/professionals">Professionals</a></li><li><a href="/stores" aria-current="page">Stores</a></li></ul></nav>
     <div class="nav__end">
       <ul class="langs" aria-label="Language"><li><a href="/stores" lang="en" hreflang="en" data-lang data-ask="Read in English" data-shut="Close" aria-current="true">English</a></li><li><a href="/fr/stores" lang="fr" hreflang="fr" data-lang data-ask="Lire en français" data-shut="Fermer">Français</a></li></ul>
@@ -51,6 +51,7 @@
 </div>
 
 <main id="main" tabindex="-1">
+<div id="film">
 <section class="big big--slim" id="deck" data-tone="dark">
   <p class="sr">Four example stores: jewellery, fashion, furniture and a bakery.</p>
   <div class="scenes" aria-hidden="true" data-live>
@@ -84,60 +85,54 @@
 
   </div>
   <div class="big__in">
-    <div class="big__t"><h1 class="rise">A store people love to shop in.</h1><p class="lead">Designed for what you sell.</p><div class="row"><a class="btn" href="/start?for=store">Start a project</a><a class="lnk" href="/example-store"><span>See an example</span></a></div></div>
+    <div class="big__t"><h1 class="rise">A store people love to shop in.</h1><div class="row"><a class="btn" href="/start?for=store">Start a project<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
+</svg></a><a class="lnk" href="/example-store"><span>See an example</span></a></div></div>
     <div class="big__tabs" role="group" aria-label="Choose an example"><button type="button" data-turn aria-pressed="true">Jewellery</button><button type="button" data-turn aria-pressed="false">Fashion</button><button type="button" data-turn aria-pressed="false">Home</button><button type="button" data-turn aria-pressed="false">Bakery</button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></button></div>
   </div>
 </section>
 
-<section class="calm"><p>A beautiful shop window, open to the whole country.</p></section>
-
-<section class="room" id="try" aria-labelledby="try-h" data-s="0">
-  <div class="room__v" id="room"><div class="room__p"><picture><source media="(max-width:60rem)" srcset="/assets/img/shop-room-s.webp"><img src="/assets/img/shop-room.webp" alt="A living room with a leather sofa, two white armchairs, an oak table, lamps and plants" width="2400" height="1350" loading="lazy"></picture><ul id="dots"><li style="left:85%;top:62%" class="dot dot--l"><button type="button" data-add="sofa"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Leather sofa</b><em>7,900 MAD</em></span></button></li><li style="left:27.5%;top:57%" class="dot"><button type="button" data-add="chair"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>White armchair</b><em>2,900 MAD</em></span></button></li><li style="left:50%;top:67%" class="dot"><button type="button" data-add="table"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Oak table</b><em>1,950 MAD</em></span></button></li><li style="left:31.6%;top:39%" class="dot"><button type="button" data-add="lamp"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Table lamp</b><em>640 MAD</em></span></button></li><li style="left:62%;top:31%" class="dot"><button type="button" data-add="plant"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Fiddle-leaf fig</b><em>480 MAD</em></span></button></li><li style="left:71.5%;top:50%" class="dot dot--l"><button type="button" data-add="cushion"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Wool cushion</b><em>320 MAD</em></span></button></li></ul></div></div>
-  <div class="room__t"><h2 id="try-h">Try a working store</h2>
-    <p class="room__s" id="room-s" aria-live="off">Go ahead, buy something.</p>
-    <button class="btn" type="button" id="again" hidden>Buy something else</button>
-    <p class="fine">This is a sample. Nothing is sent and nothing is paid.</p></div>
-  <div class="bsk" id="bsk" inert><p class="bsk__h"><b>Basket</b><span id="bsk-n"></span></p><ul id="bsk-l"></ul>
-    <fieldset><legend class="sr">Payment</legend><label><input type="radio" name="pay" value="card" checked><span>Card</span></label><label><input type="radio" name="pay" value="cash"><span>Cash on delivery</span></label></fieldset>
-    <button class="btn" type="button" id="order"></button></div>
-  <div class="own" id="own" aria-hidden="true"><p class="own__h">Your store</p><p class="own__n"><small>Sold today</small><b id="sold">3,650 MAD</b></p><p class="own__b"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.85"></i><i style="--h:.42" id="bar"></i></p><p class="own__o"><span><b id="own-o">Order 1041</b><small id="own-p">Card</small></span><em id="own-m"></em></p></div>
-  <p class="sr" id="shop-say" aria-live="polite"></p>
+<section class="story story--light room" id="try" data-beats="3" data-pass="lift" aria-labelledby="try-h">
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true">
+      <div class="room__v"><div class="room__p"><picture><source media="(max-width:60rem)" srcset="/assets/img/shop-room-s.webp"><img src="/assets/img/shop-room.webp" alt="" width="2400" height="1350" loading="lazy"></picture><ul><li class="dot" data-k="chair" style="left:27.5%;top:57%"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>White armchair</b><em>2,900 MAD</em></span></li><li class="dot" data-k="lamp" style="left:31.6%;top:39%"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Table lamp</b><em>640 MAD</em></span></li><li class="dot" data-k="plant" style="left:62%;top:31%"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Fiddle-leaf fig</b><em>480 MAD</em></span></li><li class="dot" data-k="table" style="left:50%;top:67%"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></i><span><b>Oak table</b><em>1,950 MAD</em></span></li></ul></div></div>
+      <div class="bsk"><p class="bsk__h"><b>Basket</b><span>2</span></p><ul><li><i data-cut="chair"></i>White armchair<em>2,900 MAD</em></li><li><i data-cut="lamp"></i>Table lamp<em>640 MAD</em></li></ul><p class="bsk__go">Order for 3,540 MAD</p></div>
+      <div class="own"><p class="own__h">New order</p><p class="own__o"><span><b>Order 1041</b><small>Paid by card</small></span><em>3,540 MAD</em></p><p class="own__b"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.35"></i><i style="--h:.7"></i><i style="--h:.5"></i><i style="--h:.62"></i><i style="--h:.9"></i></p><p class="own__n"><small>Sold today</small><b id="sold">7,190 MAD</b></p></div>
+    </div>
+    <div class="story__t">
+      <h2 id="try-h" class="rise">How your store sells</h2>
+      <ol class="story__l"><li><b>They choose</b><p>Your products in real rooms, each with its price.</p></li><li><b>They order</b><p>They pay by card, or in cash on delivery.</p></li><li><b>You get paid</b><p>Every order reaches your phone at once.</p></li></ol>
+    </div>
+  </div>
 </section>
 
-<section class="big bg3" id="bag" data-tone="dark" aria-labelledby="td-h" data-c="ruby">
+<section class="big bg3" id="bag" data-tone="dark" data-pass="gate" aria-labelledby="td-h" data-c="ruby">
   <p class="bg3__w" aria-hidden="true"><b data-c="ruby" class="is-on">Ruby</b><b data-c="saffron">Saffron</b><b data-c="bottle">Emerald</b><b data-c="ink">Ink</b><b data-c="bone">Ivory</b></p>
-  <div class="bg3__v" id="bag3" data-cue="Drag"><img src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
-  <div class="bg3__t"><h2 id="td-h">Let them turn it around</h2><p class="bg3__h" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 8 4 4-4 4"/><path d="M2 12h20"/><path d="m6 8-4 4 4 4"/></svg>Drag the bag</p>
+  <div class="bg3__v" id="bag3"><img src="/assets/img/bag-ruby.webp" alt="A ruby leather handbag" loading="lazy" width="1200" height="905"><canvas tabindex="0" role="img" aria-label="A handbag in 3D. Drag it, or use the arrow keys, to turn it."></canvas></div>
+  <div class="bg3__t"><h2 id="td-h" class="rise">Your products, from every side</h2><p class="bg3__h" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 8 4 4-4 4"/><path d="M2 12h20"/><path d="m6 8-4 4 4 4"/></svg>Drag the bag</p>
     <div class="bg3__c" id="cols" role="radiogroup" aria-label="Colour"></div></div>
 </section>
 
-<section class="demo" data-tone="dark" aria-labelledby="demo-h"><a href="/example-store" data-cue="Open"><picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-diam-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-diam-s.webp"><source srcset="/assets/img/big-diam.avif" type="image/avif"><img src="/assets/img/big-diam.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
-<span class="demo__t"><b id="demo-h" role="heading" aria-level="2" class="rise">Walk through a finished store.</b><span class="lnk"><span>Open Alba</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
+<section class="demo" id="example" data-tone="dark" data-pass="lift" aria-labelledby="demo-h"><a href="/example-store"><picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-diam-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-diam-s.webp"><source srcset="/assets/img/big-diam.avif" type="image/avif"><img src="/assets/img/big-diam.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
+<span class="demo__t"><b id="demo-h" role="heading" aria-level="2" class="rise">See a finished store.</b><span class="btn" data-in style="--i:3">Open the example<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
 </svg></span></span></a></section>
 
-
-<section class="end end--store" data-tone="dark" aria-labelledby="end-h">
+<section class="end end--store" id="contact" data-tone="dark" data-pass="silk" aria-labelledby="end-h">
   <picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-front-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-front-s.webp"><source srcset="/assets/img/big-front.avif" type="image/avif"><img src="/assets/img/big-front.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
 
-  <div class="end__in" data-tone="light">
-    <h2 id="end-h" class="rise">Open your store.</h2>
-    <form class="say" action="/start" data-in><input type="hidden" name="for" value="store"><label class="sr" for="end-i">Tell us about your project</label><textarea id="end-i" rows="1" maxlength="4000" placeholder="Tell us about your project"></textarea><button class="btn" type="submit"><span>Send</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
-</svg></button></form>
-    <ul class="end__x" hidden><li>I sell clothes</li><li>I have a bakery</li><li>I make jewellery</li></ul>
-    <p class="end__p" data-in>We reply within one working day.</p>
-
+  <div class="end__in">
+    <h2 id="end-h" class="rise">Let’s build your store.</h2>
+    <p class="end__p" data-in style="--i:3">Tell us what you need in four short questions. We reply within one working day.</p>
+    <p data-in style="--i:4"><a class="btn btn--full" href="/start?for=store">Start a project<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
+</svg></a></p>
   </div>
 </section>
+</div>
 
 </main>
 <footer class="foot">
-  <div class="foot__in">
-    <a class="brand" href="/" aria-label="Webniw, home"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48"/><g transform="translate(5.28 5.91) scale(.78)"><path d="M9 13.5v13a7.5 7.5 0 0 0 15 0V14m0 12.500a7.5 7.5 0 0 0 15 0V22"/><circle cx="39" cy="12.5" r="4.4"/></g></svg>
-<span aria-hidden="true">Webniw</span></a>
-    <ul class="foot__links"><li><a href="mailto:contact@webniw.com">contact@webniw.com</a></li><li><a href="/privacy">Privacy</a></li></ul>
-    <ul class="langs" aria-label="Language"><li><a href="/stores" lang="en" hreflang="en" data-lang data-ask="Read in English" data-shut="Close" aria-current="true">English</a></li><li><a href="/fr/stores" lang="fr" hreflang="fr" data-lang data-ask="Lire en français" data-shut="Fermer">Français</a></li></ul>
-    <p>© <span data-year>2026</span> BillQuiry LLC. The people and brands in our examples are fictional.</p>
-  </div>
+  <p>© <span data-year>2026</span> Webniw. The people and brands in our examples are fictional.</p>
+  <ul class="foot__links"><li><a href="mailto:contact@webniw.com">contact@webniw.com</a></li><li><a href="/privacy">Privacy</a></li></ul>
+  <ul class="langs" aria-label="Language"><li><a href="/stores" lang="en" hreflang="en" data-lang data-ask="Read in English" data-shut="Close" aria-current="true">English</a></li><li><a href="/fr/stores" lang="fr" hreflang="fr" data-lang data-ask="Lire en français" data-shut="Fermer">Français</a></li></ul>
 </footer>
 
 <i class="veil" aria-hidden="true"></i>

@@ -25,10 +25,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mona.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=a6332b5f">
+<link rel="stylesheet" href="/assets/site.css?v=7904c552">
 <script>(d=>{d.classList.add('js');addEventListener('pagereveal',e=>{let g;try{g=sessionStorage.getItem('webniw-grow');sessionStorage.removeItem('webniw-grow')}catch{}const h=g&&e.viewTransition&&document.querySelector('.scene.is-on .scene__bg,.home .scene__bg');if(h){h.style.viewTransitionName='hero';d.classList.add('grow');e.viewTransition.finished.finally(()=>{h.style.viewTransitionName='';d.classList.remove('grow')})}})})(document.documentElement)</script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/api/*"}}]},"eagerness":"moderate"}]}</script>
-<link rel="modulepreload" href="/assets/js/c-HGY7P5IN.js"><link rel="modulepreload" href="/assets/js/c-QUFRFD2K.js"><link rel="modulepreload" href="/assets/js/academy-XI6O5ZHW.js"><link rel="modulepreload" href="/assets/js/c-6DDXRXGF.js"><link rel="modulepreload" href="/assets/js/c-YVAF2NEY.js"><script type="module" src="/assets/js/site-EEOGQ6EX.js"></script><script type="module" src="/assets/js/academy-XI6O5ZHW.js"></script>
+<link rel="modulepreload" href="/assets/js/c-XQ7X2NCQ.js"><link rel="modulepreload" href="/assets/js/academy-BOTGHWU5.js"><link rel="modulepreload" href="/assets/js/c-ISVEUD6E.js"><link rel="modulepreload" href="/assets/js/c-DF5C43BA.js"><script type="module" src="/assets/js/site-ETQGHDQM.js"></script><script type="module" src="/assets/js/academy-BOTGHWU5.js"></script>
 
 </head>
 <body class="over">
@@ -36,7 +36,7 @@
 <header class="nav" id="nav">
   <div class="nav__in">
     <a class="brand" href="/fr/" aria-label="Webniw, accueil"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48"/><g transform="translate(5.28 5.91) scale(.78)"><path d="M9 13.5v13a7.5 7.5 0 0 0 15 0V14m0 12.500a7.5 7.5 0 0 0 15 0V22"/><circle cx="39" cy="12.5" r="4.4"/></g></svg>
-<span aria-hidden="true">Webniw</span></a>
+</a>
     <nav class="nav__links" aria-label="Principal"><ul><li><a href="/fr/academy" aria-current="page">Académies</a></li><li><a href="/fr/models">Mannequins</a></li><li><a href="/fr/professionals">Professionnels</a></li><li><a href="/fr/stores">Boutiques</a></li></ul></nav>
     <div class="nav__end">
       <ul class="langs" aria-label="Langue"><li><a href="/academy" lang="en" hreflang="en" data-lang data-ask="Read in English" data-shut="Close">English</a></li><li><a href="/fr/academy" lang="fr" hreflang="fr" data-lang data-ask="Lire en français" data-shut="Fermer" aria-current="true">Français</a></li></ul>
@@ -51,6 +51,7 @@
 </div>
 
 <main id="main" tabindex="-1">
+<div id="film">
 <section class="big big--slim" id="deck" data-tone="dark">
   <p class="sr">Quatre moments d’une académie en ligne : un cours en direct, un quiz, un tuteur IA et un certificat.</p>
   <div class="scenes" aria-hidden="true" data-live>
@@ -68,95 +69,87 @@
       <div class="scene__ui"><div class="cert"><p class="cert__l">Académie Atlas</p><small>Nous certifions que</small><b>Salma Idrissi</b><small>a réussi Histoire de l’architecture</small><p class="cert__f"><span>12 juin 2026</span><span>N° 0418</span></p><svg class="cert__s" viewBox="0 0 80 80"><path d="M41 4c9-1 12 5 19 8s13 7 14 16-4 13-3 21-6 15-14 19-13 8-22 7-13-7-20-12S3 50 5 41s3-14 9-21S31 5 41 4z"/><circle cx="40" cy="40" r="23"/><path class="c" d="M29 35v8a5.500 5.500 0 0 0 11 0v-8m0 8a5.500 5.500 0 0 0 11 0v-3"/></svg></div></div></div>
   </div>
   <div class="big__in">
-    <div class="big__t"><h1 class="rise">Ouvrez votre académie en ligne.</h1><p class="lead">Pour les écoles et les centres de formation.</p><div class="row"><a class="btn" href="/fr/start?for=academy">Lancer un projet</a><a class="lnk" href="#lesson"><span>Suivre une leçon</span></a></div></div>
+    <div class="big__t"><h1 class="rise">Ouvrez votre académie en ligne.</h1><div class="row"><a class="btn" href="/fr/start?for=academy">Lancer un projet<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
+</svg></a><a class="lnk" href="/fr/example-academy"><span>Voir un exemple</span></a></div></div>
     <div class="big__tabs" role="group" aria-label="Les parties de l’académie"><button type="button" data-turn aria-pressed="true">En direct</button><button type="button" data-turn aria-pressed="false">Quiz</button><button type="button" data-turn aria-pressed="false">Tuteur IA</button><button type="button" data-turn aria-pressed="false">Certificat</button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></button></div>
   </div>
 </section>
 
-<section class="calm"><p>Une école qui reste ouverte bien après la dernière sonnerie.</p></section>
-
-<section class="les" id="lesson" data-tone="dark" aria-labelledby="les-h" data-step="0">
+<section class="story les" id="lesson" data-tone="dark" data-beats="3" data-pass="gate" aria-labelledby="les-h">
   <svg class="defs" width="0" height="0" aria-hidden="true"><filter id="chalk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.200" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.600 2.100" result="g"/><feComposite in="d" in2="g" operator="in"/></filter></svg>
 
-  <picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-chalk-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-chalk-s.webp"><source srcset="/assets/img/big-chalk.avif" type="image/avif"><img src="/assets/img/big-chalk.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true"><picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-chalk-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-chalk-s.webp"><source srcset="/assets/img/big-chalk.avif" type="image/avif"><img src="/assets/img/big-chalk.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
 
-  <div class="les__in">
-    <div class="les__h"><h2 id="les-h">Une leçon en une minute</h2><button class="snd" type="button" data-sound aria-pressed="false"><span class="snd__a"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"/><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></svg><b>Activer le son</b></span><span class="snd__b"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg><b>Son activé</b></span></button></div>
-    <div class="les__c" id="les-c" tabindex="-1"><p>Voilà ce que vivent vos élèves.</p></div>
-    <div class="les__a" id="les-a"><button class="btn" type="button" id="les-go" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>Lancer la leçon</button><noscript><a class="btn" href="/fr/start?for=academy">Parlons-en</a></noscript></div>
-    <div class="les__b" id="les-b" data-s="0" data-live aria-hidden="true">
-      <svg class="py py--les" viewBox="-66 -146 212 232" aria-hidden="true"><g class="py__o">
+      <div class="story__r les__b" id="board" data-s="0" data-live>
+        <svg class="py py--les" viewBox="-66 -146 212 232" aria-hidden="true"><g class="py__o">
 <path class="py__s" pathLength="1" d="M0 -60V0H80Z"/><path class="py__s" pathLength="1" d="M0 -60H-60V0H0"/><path class="py__s" pathLength="1" d="M0 0V80H80V0"/><path class="py__s" pathLength="1" d="M0 -60L60 -140L140 -80L80 0"/></g>
 <rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-50px;--a:14.0px;--b:-62.0px;--n:0"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-50px;--a:30.0px;--b:-50.0px;--n:1"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-50px;--a:46.0px;--b:-38.0px;--n:2"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-30px;--a:62.0px;--b:-26.0px;--n:3"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-30px;--a:78.0px;--b:-14.0px;--n:4"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-30px;--a:26.0px;--b:-78.0px;--n:5"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-10px;--a:42.0px;--b:-66.0px;--n:6"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-10px;--a:58.0px;--b:-54.0px;--n:7"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-10px;--a:74.0px;--b:-42.0px;--n:8"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:10px;--a:90.0px;--b:-30.0px;--n:9"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:10px;--a:38.0px;--b:-94.0px;--n:10"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:10px;--a:54.0px;--b:-82.0px;--n:11"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:10px;--a:70.0px;--b:-70.0px;--n:12"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:30px;--a:86.0px;--b:-58.0px;--n:13"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:30px;--a:102.0px;--b:-46.0px;--n:14"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:30px;--a:50.0px;--b:-110.0px;--n:15"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:30px;--a:66.0px;--b:-98.0px;--n:16"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:50px;--a:82.0px;--b:-86.0px;--n:17"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:50px;--a:98.0px;--b:-74.0px;--n:18"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:50px;--a:114.0px;--b:-62.0px;--n:19"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:50px;--a:62.0px;--b:-126.0px;--n:20"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:70px;--a:78.0px;--b:-114.0px;--n:21"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:70px;--a:94.0px;--b:-102.0px;--n:22"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:70px;--a:110.0px;--b:-90.0px;--n:23"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:70px;--a:126.0px;--b:-78.0px;--n:24"/>
 <text class="py__t" x="-30" y="-68">3²</text><text class="py__t" x="93" y="46">4²</text><text class="py__t py__t--c" x="128" y="-116">5²</text></svg>
 
-      <svg class="les__s les__l" viewBox="-66 -134 212 238"><g><path pathLength="1" d="M-34 70H136"/><path pathLength="1" d="M0 70V-118"/><path pathLength="1" d="M0 -50L90 70M9.6 -57.200L99.600 62.800"/><path pathLength="1" d="M7.2 -40.4l9.6 -7.2 M19.8 -23.6l9.6 -7.2 M32.4 -6.8l9.6 -7.2 M45.0 10.0l9.6 -7.2 M57.6 26.8l9.6 -7.2 M70.2 43.6l9.6 -7.2 M82.8 60.4l9.6 -7.2"/></g><text x="42" y="94">3</text><text x="-17" y="18">4</text><text class="q" x="70" y="-14">5</text></svg>
-      <svg class="les__s les__q" viewBox="-66 -146 212 232"><g><path pathLength="1" d="M-20 -78V42H140Z"/><path pathLength="1" d="M-20 26H-4V42"/></g><text x="-38" y="-10">6</text><text x="58" y="68">8</text><text class="q" x="76" y="-34">?</text><text class="r" x="80" y="-34">10</text></svg>
-      <div class="cert les__cert"><p class="cert__l">Académie Atlas</p><small>Nous certifions que</small><b>Vous</b><small>avez réussi Pythagore en une minute</small><p class="cert__f"><span data-today></span><span>N° 0419</span></p><svg class="cert__s" viewBox="0 0 80 80"><path d="M41 4c9-1 12 5 19 8s13 7 14 16-4 13-3 21-6 15-14 19-13 8-22 7-13-7-20-12S3 50 5 41s3-14 9-21S31 5 41 4z"/><circle cx="40" cy="40" r="23"/><path class="c" d="M29 35v8a5.500 5.500 0 0 0 11 0v-8m0 8a5.500 5.500 0 0 0 11 0v-3"/></svg></div>
+        <svg class="les__s les__q" viewBox="-66 -146 212 232"><g><path pathLength="1" d="M-20 -78V42H140Z"/><path pathLength="1" d="M-20 26H-4V42"/></g><text x="-38" y="-10">6</text><text x="58" y="68">8</text><text class="q" x="76" y="-34">?</text><text class="r" x="80" y="-34">10</text></svg>
+        <ul class="les__o"><li>12</li><li>10</li><li>14</li></ul>
+        <div class="cert les__cert"><p class="cert__l">Académie Atlas</p><small>Nous certifions que</small><b>Salma Idrissi</b><small>a réussi le théorème de Pythagore</small><p class="cert__f"><span>12 juin 2026</span><span>N° 0419</span></p><svg class="cert__s" viewBox="0 0 80 80"><path d="M41 4c9-1 12 5 19 8s13 7 14 16-4 13-3 21-6 15-14 19-13 8-22 7-13-7-20-12S3 50 5 41s3-14 9-21S31 5 41 4z"/><circle cx="40" cy="40" r="23"/><path class="c" d="M29 35v8a5.500 5.500 0 0 0 11 0v-8m0 8a5.500 5.500 0 0 0 11 0v-3"/></svg></div>
+      </div></div>
+    <div class="story__t">
+      <h2 id="les-h" class="rise">Une leçon, du début à la fin</h2>
+      <ol class="story__l"><li><b>Ils regardent</b><p>Des vidéos courtes, à mettre en pause et à revoir.</p></li><li><b>Ils s’exercent</b><p>Un quiz après chaque leçon montre ce qu’ils ont compris.</p></li><li><b>Ils réussissent</b><p>À la fin, un certificat à leur nom.</p></li></ol>
     </div>
-    <ol class="les__n"><li class="is-on">Regarder</li><li>Demander</li><li>Répondre</li><li>Certificat</li></ol>
   </div>
 </section>
 
-<section class="reg" id="school" aria-labelledby="reg-h" data-s="0">
-  <div class="reg__t"><h2 id="reg-h">Toute votre école sur un écran</h2>
-    <ul class="reg__l says"><li class="is-on" data-panel>28 élèves. Vous voyez chacun.</li><li data-panel>Nadia bloque sur la leçon 4.</li><li data-panel>Le tuteur IA l’aide le soir même.</li><li data-panel>Au matin, elle a rattrapé la classe.</li></ul>
-    <div class="reg__f"><div class="steps" role="group" aria-label="Toute votre école sur un écran"><button class="play" type="button" data-prev aria-label="Précédent"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M10 5l-7 7 7 7"/>
-</svg></button><button class="play" type="button" data-next aria-label="Suivant"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
-</svg></button><button class="play" type="button" data-pause aria-pressed="false" aria-label="Pause"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></button></div>
-<p class="fine">Aussi possible : paiement en ligne, espace parents, groupes et plusieurs langues.</p></div></div>
-  <div class="reg__v" aria-hidden="true"><p class="reg__h"><span>Histoire de l’architecture</span><span>Leçon</span><span></span><span>Note</span></p><ul id="reg"></ul></div>
+<section class="story story--light" id="school" data-beats="3" data-pass="lift" aria-labelledby="reg-h">
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true"><div class="story__r reg" id="class" data-s="0"><div class="reg__v"><p class="reg__h"><span>Histoire de l’architecture</span><span>Leçon</span><span></span><span>Note</span></p><ul id="reg"></ul></div></div></div>
+    <div class="story__t">
+      <h2 id="reg-h" class="rise">Toute votre école sur un écran</h2>
+      <ol class="story__l"><li><b>Vous voyez chaque élève</b><p>Leçons, progrès et notes, toujours à jour.</p></li><li><b>Le tuteur IA aide</b><p>Nadia bloque sur la leçon 4. Le tuteur la lui explique le soir même.</p></li><li><b>Personne ne décroche</b><p>Au matin, Nadia a rattrapé son retard, et vous le savez.</p></li></ol>
+    </div>
+  </div>
 </section>
 
-<section class="demo" data-tone="dark" aria-labelledby="demo-h"><a href="/fr/example-academy" data-cue="Ouvrir"><picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-meet-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-meet-s.webp"><source srcset="/assets/img/big-meet.avif" type="image/avif"><img src="/assets/img/big-meet.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
-<span class="demo__t"><b id="demo-h" role="heading" aria-level="2" class="rise">Visitez une académie terminée.</b><span class="lnk"><span>Ouvrir l’Académie Atlas</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
-</svg></span></span></a></section>
-
-
-<section class="prem" aria-labelledby="pr-h">
-  <div class="prem__t"><h2 id="pr-h" class="rise">Envoyez vos notes. Nous créons les cours.</h2><p class="lead" data-in>Avec Premium, vous enseignez. Nous faisons les vidéos, les quiz et les résumés.</p></div>
-  <div class="cmp" id="cmp" data-cue="Glissez" data-in>
-    <div class="cmp__a" aria-hidden="true"><p class="pen pen--1">Pythagore</p><p class="pen pen--2">a² + b² = c²</p><p class="pen pen--3">pourquoi au carré ??<br>→ montrer les carreaux</p><svg class="py py--pen" viewBox="-66 -146 212 232" aria-hidden="true"><g class="py__o">
+<section class="story notes" id="premium" data-tone="dark" data-beats="2" data-pass="gate" aria-labelledby="pr-h">
+  <div class="story__v">
+    <div class="story__p" aria-hidden="true"><div class="story__r sheet1">
+      <div class="sheet1__a"><p class="pen pen--1">Pythagore</p><p class="pen pen--2">a² + b² = c²</p><p class="pen pen--3">pourquoi au carré ??<br>→ montrer les carreaux</p><svg class="py py--pen" viewBox="-66 -146 212 232" aria-hidden="true"><g class="py__o">
 <path class="py__s" pathLength="1" d="M0 -60V0H80Z"/><path class="py__s" pathLength="1" d="M0 -60H-60V0H0"/><path class="py__s" pathLength="1" d="M0 0V80H80V0"/><path class="py__s" pathLength="1" d="M0 -60L60 -140L140 -80L80 0"/></g>
 <rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-50px;--a:14.0px;--b:-62.0px;--n:0"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-50px;--a:30.0px;--b:-50.0px;--n:1"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-50px;--a:46.0px;--b:-38.0px;--n:2"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-30px;--a:62.0px;--b:-26.0px;--n:3"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-30px;--a:78.0px;--b:-14.0px;--n:4"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-30px;--a:26.0px;--b:-78.0px;--n:5"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-10px;--a:42.0px;--b:-66.0px;--n:6"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-10px;--a:58.0px;--b:-54.0px;--n:7"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-10px;--a:74.0px;--b:-42.0px;--n:8"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:10px;--a:90.0px;--b:-30.0px;--n:9"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:10px;--a:38.0px;--b:-94.0px;--n:10"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:10px;--a:54.0px;--b:-82.0px;--n:11"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:10px;--a:70.0px;--b:-70.0px;--n:12"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:30px;--a:86.0px;--b:-58.0px;--n:13"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:30px;--a:102.0px;--b:-46.0px;--n:14"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:30px;--a:50.0px;--b:-110.0px;--n:15"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:30px;--a:66.0px;--b:-98.0px;--n:16"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:50px;--a:82.0px;--b:-86.0px;--n:17"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:50px;--a:98.0px;--b:-74.0px;--n:18"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:50px;--a:114.0px;--b:-62.0px;--n:19"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:50px;--a:62.0px;--b:-126.0px;--n:20"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:70px;--a:78.0px;--b:-114.0px;--n:21"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:70px;--a:94.0px;--b:-102.0px;--n:22"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:70px;--a:110.0px;--b:-90.0px;--n:23"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:70px;--a:126.0px;--b:-78.0px;--n:24"/>
 <text class="py__t" x="-30" y="-68">3²</text><text class="py__t" x="93" y="46">4²</text><text class="py__t py__t--c" x="128" y="-116">5²</text></svg>
 </div>
-    <div class="cmp__b" aria-hidden="true" data-live><picture><source srcset="/assets/img/big-chalk.avif" type="image/avif"><img src="/assets/img/big-chalk.webp" alt="" loading="lazy" width="2000" height="1170"></picture><svg class="py py--film" viewBox="-66 -146 212 232" aria-hidden="true"><g class="py__o">
+      <div class="sheet1__b" data-live><picture><source srcset="/assets/img/big-chalk.avif" type="image/avif"><img src="/assets/img/big-chalk.webp" alt="" loading="lazy" width="2000" height="1170"></picture><svg class="py py--film" viewBox="-66 -146 212 232" aria-hidden="true"><g class="py__o">
 <path class="py__s" pathLength="1" d="M0 -60V0H80Z"/><path class="py__s" pathLength="1" d="M0 -60H-60V0H0"/><path class="py__s" pathLength="1" d="M0 0V80H80V0"/><path class="py__s" pathLength="1" d="M0 -60L60 -140L140 -80L80 0"/></g>
 <rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-50px;--a:14.0px;--b:-62.0px;--n:0"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-50px;--a:30.0px;--b:-50.0px;--n:1"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-50px;--a:46.0px;--b:-38.0px;--n:2"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-30px;--a:62.0px;--b:-26.0px;--n:3"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-30px;--a:78.0px;--b:-14.0px;--n:4"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-30px;--a:26.0px;--b:-78.0px;--n:5"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-50px;--y:-10px;--a:42.0px;--b:-66.0px;--n:6"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-30px;--y:-10px;--a:58.0px;--b:-54.0px;--n:7"/><rect class="tl tl--a" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:-10px;--y:-10px;--a:74.0px;--b:-42.0px;--n:8"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:10px;--a:90.0px;--b:-30.0px;--n:9"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:10px;--a:38.0px;--b:-94.0px;--n:10"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:10px;--a:54.0px;--b:-82.0px;--n:11"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:10px;--a:70.0px;--b:-70.0px;--n:12"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:30px;--a:86.0px;--b:-58.0px;--n:13"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:30px;--a:102.0px;--b:-46.0px;--n:14"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:30px;--a:50.0px;--b:-110.0px;--n:15"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:30px;--a:66.0px;--b:-98.0px;--n:16"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:50px;--a:82.0px;--b:-86.0px;--n:17"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:50px;--a:98.0px;--b:-74.0px;--n:18"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:50px;--a:114.0px;--b:-62.0px;--n:19"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:50px;--a:62.0px;--b:-126.0px;--n:20"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:10px;--y:70px;--a:78.0px;--b:-114.0px;--n:21"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:30px;--y:70px;--a:94.0px;--b:-102.0px;--n:22"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:50px;--y:70px;--a:110.0px;--b:-90.0px;--n:23"/><rect class="tl tl--b" x="-8.6" y="-8.6" width="17.200" height="17.200" rx="1.500" style="--x:70px;--y:70px;--a:126.0px;--b:-78.0px;--n:24"/>
 <text class="py__t" x="-30" y="-68">3²</text><text class="py__t" x="93" y="46">4²</text><text class="py__t py__t--c" x="128" y="-116">5²</text></svg>
-
-      <ul class="cmp__o"><li>Cours vidéo</li><li>10 questions</li><li>24 cartes mémo</li><li>Résumé à imprimer</li></ul>
-      <p class="cmp__p"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg><span><i></i></span><b>06:24</b></p></div>
-    <p class="cmp__1" aria-hidden="true">Vos notes</p><p class="cmp__2" aria-hidden="true">Notre leçon</p>
-    <i class="ba__l" aria-hidden="true"></i><input id="cmp-r" type="range" min="4" max="96" value="46" aria-label="Vos notes, puis notre leçon">
+<ul><li>Cours vidéo</li><li>10 questions</li><li>24 cartes mémo</li><li>Résumé à imprimer</li></ul></div>
+    </div></div>
+    <div class="story__t">
+      <h2 id="pr-h" class="rise">Envoyez vos notes. Nous créons les cours.</h2>
+      <ol class="story__l"><li><b>Vous envoyez vos notes</b><p>Des diapositives, un chapitre ou un message vocal conviennent aussi.</p></li><li><b>Nous créons la leçon</b><p>Avec Premium, nous la filmons et rédigeons le quiz, les fiches et le résumé. Vous validez tout avant.</p></li></ol>
+    </div>
   </div>
-  <ol class="prem__s"><li data-in style="--i:0"><h3>Vous envoyez</h3><p>Notes, diapos, chapitre de manuel ou message vocal.</p></li><li data-in style="--i:1"><h3>Nous créons</h3><p>Vidéos, quiz, examens et résumés, dans votre style.</p></li><li data-in style="--i:2"><h3>Vous validez</h3><p>Rien n’arrive aux élèves sans votre accord.</p></li></ol>
 </section>
 
-<section class="end end--academy" data-tone="dark" aria-labelledby="end-h">
+<section class="demo" id="example" data-tone="dark" data-pass="lift" aria-labelledby="demo-h"><a href="/fr/example-academy"><picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-meet-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-meet-s.webp"><source srcset="/assets/img/big-meet.avif" type="image/avif"><img src="/assets/img/big-meet.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
+<span class="demo__t"><b id="demo-h" role="heading" aria-level="2" class="rise">Voyez une académie terminée.</b><span class="btn" data-in style="--i:3">Ouvrir l’exemple<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
+</svg></span></span></a></section>
+
+<section class="end end--academy" id="contact" data-tone="dark" data-pass="silk" aria-labelledby="end-h">
   <picture class="scene__bg"><source media="(max-width:60rem)" srcset="/assets/img/big-books-s.avif" type="image/avif"><source media="(max-width:60rem)" srcset="/assets/img/big-books-s.webp"><source srcset="/assets/img/big-books.avif" type="image/avif"><img src="/assets/img/big-books.webp" alt="" width="2000" height="1170" loading="lazy"></picture>
 
   <div class="end__in">
-    <h2 id="end-h" class="rise">Qu’apprendront vos élèves ?</h2>
-    <form class="say" action="/fr/start" data-in><input type="hidden" name="for" value="academy"><label class="sr" for="end-i">Parlez-nous de votre projet</label><textarea id="end-i" rows="1" maxlength="4000" placeholder="Parlez-nous de votre projet"></textarea><button class="btn" type="submit"><span>Envoyer</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
-</svg></button></form>
-    <ul class="end__x" hidden><li>Nous sommes une école privée</li><li>Nous sommes un centre de soutien</li><li>Nous enseignons les langues</li></ul>
-    <p class="end__p" data-in>Réponse sous un jour ouvré.</p>
-
-    <p class="end__p">Vous enseignez en solo ? <a href="/fr/professionals">Voir l’offre solo</a></p>
+    <h2 id="end-h" class="rise">Créons votre académie.</h2>
+    <p class="end__p" data-in style="--i:3">Dites-nous ce qu’il vous faut en quatre courtes questions. Nous répondons sous un jour ouvré.</p>
+    <p data-in style="--i:4"><a class="btn btn--full" href="/fr/start?for=academy">Lancer un projet<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/>
+</svg></a></p>
   </div>
 </section>
+</div>
 
 </main>
 <footer class="foot">
-  <div class="foot__in">
-    <a class="brand" href="/fr/" aria-label="Webniw, accueil"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48"/><g transform="translate(5.28 5.91) scale(.78)"><path d="M9 13.5v13a7.5 7.5 0 0 0 15 0V14m0 12.500a7.5 7.5 0 0 0 15 0V22"/><circle cx="39" cy="12.5" r="4.4"/></g></svg>
-<span aria-hidden="true">Webniw</span></a>
-    <ul class="foot__links"><li><a href="mailto:contact@webniw.com">contact@webniw.com</a></li><li><a href="/fr/privacy">Confidentialité</a></li></ul>
-    <ul class="langs" aria-label="Langue"><li><a href="/academy" lang="en" hreflang="en" data-lang data-ask="Read in English" data-shut="Close">English</a></li><li><a href="/fr/academy" lang="fr" hreflang="fr" data-lang data-ask="Lire en français" data-shut="Fermer" aria-current="true">Français</a></li></ul>
-    <p>© <span data-year>2026</span> BillQuiry LLC. Les personnes et les marques de nos exemples sont fictives.</p>
-  </div>
+  <p>© <span data-year>2026</span> Webniw. Les personnes et les marques de nos exemples sont fictives.</p>
+  <ul class="foot__links"><li><a href="mailto:contact@webniw.com">contact@webniw.com</a></li><li><a href="/fr/privacy">Confidentialité</a></li></ul>
+  <ul class="langs" aria-label="Langue"><li><a href="/academy" lang="en" hreflang="en" data-lang data-ask="Read in English" data-shut="Close">English</a></li><li><a href="/fr/academy" lang="fr" hreflang="fr" data-lang data-ask="Lire en français" data-shut="Fermer" aria-current="true">Français</a></li></ul>
 </footer>
 
 <i class="veil" aria-hidden="true"></i>

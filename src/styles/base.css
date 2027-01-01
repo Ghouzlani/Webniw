@@ -34,7 +34,7 @@ p{text-wrap:pretty}b{font-weight:600}i,em{font-style:normal}
 /* buttons: a fine line on the picture, not a block. Silk slides over them. Links: their line draws itself again */
 .btn{--b:#0000;--t:currentColor;--l:color-mix(in srgb,currentColor 55%,#0000);position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:2.9rem;padding:.4rem 1.45rem;border:1px solid var(--l);background:var(--b);color:var(--t);font-weight:500;font-size:.9688rem;line-height:1.2;text-decoration:none;text-align:center;transition:color .3s,border-color .3s}
 .btn::before{content:"";position:absolute;inset:-1px;z-index:-1;background:var(--ruby) url(/assets/img/silk-b.webp) 50%/cover;transform:translateX(-101%);transition:transform .75s var(--out)}
-.btn .ico{width:1.15em;height:1.15em;transition:transform .5s var(--out)}.btn:is(:hover,.is-hit){color:#fff;--l:#fff0}.btn:is(:hover,.is-hit)::before{transform:none}.btn:hover .ico{transform:translateX(.25rem)}.btn:active{opacity:.85}.btn[disabled]{opacity:.45;pointer-events:none}
+.btn .ico{width:1.15em;height:1.15em;transition:transform .5s var(--out)}.btn:hover{color:#fff;--l:#fff0}.btn:hover::before{transform:none}.btn:hover .ico{transform:translateX(.25rem)}.btn:active{opacity:.85}.btn[disabled]{opacity:.45;pointer-events:none}
 .btn--full{--b:var(--ink);--t:#fff;--l:#0000}[data-tone=dark] .btn--full{--b:#fff;--t:var(--ink)}.btn--sm{min-height:2.6rem;padding:.3rem 1.15rem;font-size:.9375rem}
 .lnk{display:inline-flex;align-items:center;gap:.6rem;min-height:2.75rem;font-weight:500;text-decoration:none;text-align:left}.lnk>span{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:.2rem}.lnk:hover>span{animation:draw .8s var(--out)}@keyframes draw{0%{background-size:0 1px}100%{background-size:100% 1px}}.lnk .ico{transition:transform .5s var(--out)}.lnk:hover .ico{transform:translateX(.25rem)}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.9rem}
@@ -65,7 +65,7 @@ html:not(.js) .nav{position:absolute}
 /* scenes: photographs from edge to edge. The next one is uncovered by silk */
 .scene,.scene__bg,.scene__bg img,.scenes{position:absolute;inset:0;width:100%;height:100%}.scene__bg img{object-fit:cover}.scenes{overflow:clip}
 .scene{visibility:hidden}.scene.is-on{z-index:2;visibility:visible}.scene.was-on{z-index:1;visibility:visible}.js .scene:not(.is-on,.was-on,.is-near){display:none}
-.scene::after{content:"";position:absolute;inset:0;background:var(--veil,linear-gradient(90deg,#16060cd9 0,#16060c99 32%,#16060c1f 62%,#16060c00 76%),linear-gradient(0deg,#16060cd9 0,#16060c00 28%),linear-gradient(180deg,#16060c99 0,#16060c00 24%))}
+.scene::after{content:"";position:absolute;inset:0;background:var(--veil,linear-gradient(90deg,#16060cd9 0,#16060c99 32%,#16060c1f 62%,#16060c00 76%),linear-gradient(0deg,#16060cd9 0,#16060c00 28%),linear-gradient(180deg,#16060cbf 0,#16060c66 11%,#16060c00 26%))}
 .live .is-on .scene__bg img{animation:drift 11s var(--out) both}@keyframes drift{from{transform:scale(1.08)}}
 .silk{position:absolute;z-index:5;top:-2%;left:0;height:104%;background:url(/assets/img/silk-ribbon.webp) 50%/100% 100% no-repeat;pointer-events:none;will-change:transform;filter:drop-shadow(0 0 2.2rem #16060c99)}
 .big{position:relative;display:grid;height:100svh;min-height:33rem;max-height:80rem;overflow:clip;background:var(--ink)}

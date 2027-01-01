@@ -17,9 +17,6 @@ Tout sur vous, en une page
 Everything about you, on one page.
 Tout sur vous, en une page.
 
-Your card, your book, your bookings.
-Votre carte, votre book, vos réservations.
-
 A 3D model turning slowly, with the details we put on your page: height 176 cm, bust 84, waist 62, hips 90, black hair, brown eyes, shoe size 39.
 Un mannequin en 3D qui tourne lentement, avec les détails que nous mettons sur votre page : taille 176 cm, poitrine 84, tour de taille 62, hanches 90, cheveux noirs, yeux marron, pointure 39.
 
@@ -95,17 +92,8 @@ Accepter
 Booked. Your calendar is up to date.
 Réservé. Votre agenda est à jour.
 
-A cover with your name on it.
-Une couverture à votre nom.
-
 Your best photos, page by page.
 Vos plus belles photos, page après page.
-
-Every job, with its credits.
-Chaque contrat, avec ses crédits.
-
-And your card, ready to send.
-Et votre carte, prête à envoyer.
 
 Cover
 Couverture
@@ -134,41 +122,56 @@ Lookbook, Marrakech, 2024
 Looks
 =
 
-Take a photo
-Photographier
-
 Clients book you from your own page
 On vous réserve depuis votre page
 
-Pick a free day.
-Choisissez un jour libre.
+Your cover
+Votre couverture
 
-The request lands on your phone.
-La demande arrive sur votre téléphone.
+Your name, your city and one strong photo.
+Votre nom, votre ville et une photo forte.
 
-One tap, and it is booked.
-Un geste, et c’est réservé.
+Your book
+Votre book
 
-Your turn to be seen.
-À votre tour de briller.
+Your jobs
+Vos contrats
 
-I’m just starting out
-Je débute
+Every show and every campaign, with its credits.
+Chaque défilé et chaque campagne, avec ses crédits.
 
-I already have photos
-J’ai déjà des photos
+Your card
+Votre composite
 
-I work with an agency
-Je travaille avec une agence
+Your measurements, ready to send to an agency.
+Vos mensurations, prêtes à envoyer à une agence.
 
-The casting ends. Your page stays.
-Le casting se termine. Votre page reste.
-
-Photo
+Magazine
 =
 
-Walk through a finished portfolio.
-Visitez un portfolio terminé.
+17 June
+17 juin
 
-Open Imane Sefrioui
-Ouvrir Imane Sefrioui
+They pick a free day
+Le client choisit un jour
+
+Your calendar shows when you are free.
+Votre calendrier montre vos jours libres.
+
+You get the request
+Vous recevez la demande
+
+It reaches your phone with the place and the hours.
+Elle arrive sur votre téléphone, avec le lieu et les heures.
+
+You accept
+Vous acceptez
+
+One tap, and the day is booked.
+Un geste, et la journée est réservée.
+
+See a finished portfolio.
+Voyez un portfolio terminé.
+
+Let’s build your portfolio.
+Créons votre portfolio.

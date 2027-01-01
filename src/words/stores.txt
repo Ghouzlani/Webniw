@@ -12,9 +12,6 @@ Une boutique où l’on aime acheter
 A store people love to shop in.
 Une boutique où l’on aime acheter.
 
-Designed for what you sell.
-Pensée pour ce que vous vendez.
-
 Halo ring
 Bague Halo
 
@@ -45,17 +42,8 @@ Mode
 Home
 Maison
 
-Your store
-Votre boutique
-
 Sold today
 Vendu aujourd’hui
-
-Cash on delivery
-À la livraison
-
-This is a sample. Nothing is sent and nothing is paid.
-Ceci est un exemple. Rien n’est envoyé ni payé.
 
 A ruby leather handbag
 Un sac à main en cuir rubis
@@ -63,26 +51,11 @@ Un sac à main en cuir rubis
 A handbag in 3D. Drag it, or use the arrow keys, to turn it.
 Un sac à main en 3D. Faites-le glisser, ou utilisez les flèches, pour le tourner.
 
-Let them turn it around
-À voir sous tous les angles
-
 Colour
 Couleur
 
-In the basket:
-Dans le panier :
-
 Basket
 Panier
-
-Payment
-Paiement
-
-Order for
-Commander :
-
-Order
-N°
 
 Ruby
 Rubis
@@ -92,12 +65,6 @@ Safran
 
 Ink
 Encre
-
-A living room with a leather sofa, two white armchairs, an oak table, lamps and plants
-Un salon avec un canapé en cuir, deux fauteuils blancs, une table en chêne, des lampes et des plantes
-
-Leather sofa
-Canapé en cuir
 
 White armchair
 Fauteuil blanc
@@ -111,29 +78,8 @@ Lampe de table
 Fiddle-leaf fig
 Figuier lyre
 
-Wool cushion
-Coussin en laine
-
-Try a working store
-Essayez une vraie boutique
-
-Go ahead, buy something.
-Allez-y, achetez.
-
-Good taste. Now order it.
-Bon goût. Commandez.
-
-Sold! Your phone just rang.
-Vendu ! Votre téléphone sonne.
-
-Buy something else
-Acheter autre chose
-
 Order 1041
 N° 1041
-
-Take one out:
-En retirer un :
 
 Emerald
 Émeraude
@@ -144,29 +90,47 @@ Ivoire
 Drag the bag
 Tournez le sac
 
-Open your store.
-Ouvrez votre boutique.
-
-I sell clothes
-Je vends des vêtements
-
-I have a bakery
-J’ai une boulangerie
-
 Four example stores: jewellery, fashion, furniture and a bakery.
 Quatre exemples de boutiques : bijoux, mode, meubles et boulangerie.
 
 Fournil Amina
 =
 
-A beautiful shop window, open to the whole country.
-Une belle vitrine, ouverte à tout le pays.
+Order for 3,540 MAD
+Commander, 3 540 MAD
 
-Walk through a finished store.
-Visitez une boutique terminée.
+New order
+Nouvelle commande
 
-Open Alba
-Ouvrir Alba
+Paid by card
+Payé par carte
 
-I make jewellery
-Je crée des bijoux
+How your store sells
+Comment votre boutique vend
+
+They choose
+On choisit
+
+Your products in real rooms, each with its price.
+Vos produits dans de vrais intérieurs, chacun avec son prix.
+
+They order
+On commande
+
+They pay by card, or in cash on delivery.
+Paiement par carte, ou en espèces à la livraison.
+
+You get paid
+Vous êtes payé
+
+Every order reaches your phone at once.
+Chaque commande arrive aussitôt sur votre téléphone.
+
+Your products, from every side
+Vos produits, sous tous les angles
+
+See a finished store.
+Voyez une boutique terminée.
+
+Let’s build your store.
+Créons votre boutique.

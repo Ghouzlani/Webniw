@@ -42,9 +42,6 @@ Fermer
 Language
 Langue
 
-BillQuiry LLC. The people and brands in our examples are fictional.
-BillQuiry LLC. Les personnes et les marques de nos exemples sont fictives.
-
 Pause
 =
 
@@ -87,17 +84,11 @@ Pythagore
 AI tutor
 Tuteur IA
 
-Why squares?
-Pourquoi des carrés ?
-
 a² + b² = c²
 =
 
 Imane Sefrioui
 =
-
-Card
-Carte
 
 Book me
 Réserver
@@ -128,9 +119,6 @@ Avis
 
 Book a time
 Prendre rendez-vous
-
-March
-Mars
 
 Lina Berrada
 =
@@ -171,21 +159,6 @@ Lampe de lecture
 New booking
 Nouvelle réservation
 
-Tell us about your project
-Parlez-nous de votre projet
-
-Send
-Envoyer
-
-We reply within one working day.
-Réponse sous un jour ouvré.
-
-Turn on the sound
-Activer le son
-
-Sound on
-Son activé
-
 Adam Tazi
 =
 
@@ -197,15 +170,6 @@ Je veux le même
 
 Previous
 Précédent
-
-Drag
-Glissez
-
-Open
-Ouvrir
-
-Turn
-Tournez
 
 See an example
 Voir un exemple
@@ -242,3 +206,15 @@ Réservé, le 12 mars à 10:30
 
 This page is on another planet.
 Cette page est sur une autre planète.
+
+Webniw. The people and brands in our examples are fictional.
+Webniw. Les personnes et les marques de nos exemples sont fictives.
+
+Open the example
+Ouvrir l’exemple
+
+Tell us what you need in four short questions. We reply within one working day.
+Dites-nous ce qu’il vous faut en quatre courtes questions. Nous répondons sous un jour ouvré.
+
+Let’s build your website.
+Créons votre site.

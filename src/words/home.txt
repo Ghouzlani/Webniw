@@ -1,18 +1,12 @@
 ## index home.js !code
 
-hello@yourname.com
-bonjour@votrenom.com
-
-yourname.com
-votrenom.com
+yourname.com, and an email to match.
+votrenom.com, et un e-mail assorti.
 
 ## index home.js
 
 Webniw. Websites for academies, models, professionals and stores
 Webniw. Des sites pour académies, mannequins, professionnels et boutiques
-
-We design and build online academies, model portfolios, websites for professionals and online stores. Start with a chat or a call.
-Nous créons des académies en ligne, des portfolios de mannequins, des sites de professionnels et des boutiques en ligne. Tout commence par un message ou un appel.
 
 We design and build online academies, model portfolios, websites for professionals and online stores.
 Nous créons des académies en ligne, des portfolios de mannequins, des sites de professionnels et des boutiques en ligne.
@@ -22,9 +16,6 @@ Votre site, conçu et créé pour vous
 
 Your website, designed and built for you.
 Votre site, conçu et créé pour vous.
-
-Online academies, portfolios and stores.
-Académies en ligne, portfolios et boutiques.
 
 See what we build
 Découvrir
@@ -52,18 +43,6 @@ Un site où vos clients vous trouvent, vous font confiance et réservent.
 
 An online shop that takes orders and payments day and night.
 Une boutique qui prend commandes et paiements jour et nuit.
-
-It starts with a chat
-Tout commence par un échange
-
-Included with every website
-Inclus dans chaque site
-
-your name
-votre nom
-
-Done
-C’est fait
 
 Good questions
 Bonnes questions
@@ -101,183 +80,6 @@ You do. The address is in your name, and so is everything we design for you.
 Four example websites: a model, an academy, an architect and a store.
 Quatre exemples de sites : un mannequin, une académie, un architecte et une boutique.
 
-Hi! What do you do?
-Bonjour ! Que faites-vous ?
-
-Your answer
-Votre réponse
-
-I live at your own address, with your own email.
-J’ai votre propre adresse et votre propre messagerie.
-
-I look right on every screen.
-Je suis beau sur tous les écrans.
-
-I open fast, and I keep your visitors safe.
-Je suis rapide et je protège vos visiteurs.
-
-When people look for you, they find me.
-Quand on vous cherche, on me trouve.
-
-I speak your clients’ languages.
-Je parle les langues de vos clients.
-
-Need a change? Just send a message.
-Un changement ? Envoyez un message.
-
-Welcome
-Bienvenue
-
-Bienvenue
-Welcome
-
-Bienvenidos
-=
-
-New message
-Nouveau message
-
-The croissant is 14 MAD now.
-Le croissant est à 14 MAD.
-
-I’m a model and I need a portfolio
-Je suis mannequin et je veux un portfolio
-
-We want to open an online school
-Nous ouvrons une école en ligne
-
-I want to sell what I make
-Je veux vendre mes créations
-
-I’m a model
-Je suis mannequin
-
-Lovely. Then your photos should fill the screen.
-Très bien. Alors vos photos doivent remplir l’écran.
-
-Model, Casablanca
-Mannequin, Casablanca
-
-See my photos
-Voir mes photos
-
-Call my agent
-Appeler mon agent
-
-I run a school
-Je dirige une école
-
-Great. Then the first lesson should be right there.
-Parfait. Alors la première leçon doit être juste là.
-
-Take a lesson
-Suivre une leçon
-
-Sign up
-S’inscrire
-
-Call the school
-Appeler l’école
-
-I offer a service
-Je propose un service
-
-Good. Then people must trust you at first sight.
-D’accord. Alors on doit vous faire confiance au premier regard.
-
-Read my reviews
-Lire mes avis
-
-Call me
-M’appeler
-
-I sell things
-Je vends des produits
-
-Nice. Then your product is the star.
-Super. Alors votre produit est la vedette.
-
-Furniture and lighting
-Meubles et luminaires
-
-Buy
-Acheter
-
-Find my shop
-Trouver ma boutique
-
-Write to me
-M’écrire
-
-Elegant
-Élégant
-
-Elegant. Good choice.
-Élégant. Bon choix.
-
-Bold
-Fort
-
-Bold. I like it.
-Un style fort. J’aime beaucoup.
-
-Soft
-Doux
-
-Soft and calm. Done.
-Tout en douceur. C’est fait.
-
-And how should it feel?
-Quel style vous ressemble ?
-
-What should people do on it?
-Que doivent y faire les visiteurs ?
-
-There. A first idea, in less than a minute.
-Voilà. Une première idée, en moins d’une minute.
-
-Shall we make the real one?
-On crée le vrai ensemble ?
-
-Yes, let’s start
-Oui, allons-y
-
-Try another one
-Essayer un autre
-
-Booked
-Réservé
-
-Call now
-Appeler
-
-Free until 18:00
-Disponible jusqu’à 18:00
-
-Lesson 1
-Leçon 1
-
-6 minutes
-=
-
-Join the class
-Rejoindre la classe
-
-Your name
-Votre nom
-
-You’re in
-C’est fait
-
-In your basket
-Dans votre panier
-
-12, rue des Orangers
-=
-
-Open until 20:00
-Ouvert jusqu’à 20:00
-
 Philosophy, lesson 4
 Philosophie, leçon 4
 
@@ -302,74 +104,83 @@ Petit vase
 Speckled vase
 Vase moucheté
 
-We design for people who are judged at first sight.
-Nous créons pour ceux qu’on juge au premier regard.
+We design and build online academies, model portfolios, websites for professionals and online stores. Tell us what you need in four short questions.
+Nous créons des académies en ligne, des portfolios de mannequins, des sites de professionnels et des boutiques en ligne. Dites-nous ce qu’il vous faut en quatre courtes questions.
 
-Same ring. Same price. Which one would you buy?
-Même bague. Même prix. Laquelle achèteriez-vous ?
+diamond ring
+bague diamant
 
-Nour Joaillerie
-=
+Fine jewellery, Casablanca
+Joaillerie, Casablanca
 
-Solitaire
-=
+Halo ring
+Bague Halo
 
-White gold, one diamond
-Or blanc, un diamant
+Alba, today
+Alba, aujourd’hui
 
-Nour Jewelry
-Bijoux Nour
+Moon necklace
+Collier Lune
 
-Home
-Accueil
+Rose bracelet
+Bracelet Rose
 
-About us
-Qui sommes-nous
+Sold
+Vendu
 
-Products
-Produits
+How your website brings you sales
+Comment votre site vous fait vendre
 
-Gallery
-Galerie
+People find you
+On vous trouve
 
-Contact
-=
+Someone searches for what you offer, and your website is there.
+Quelqu’un cherche ce que vous proposez, et votre site est là.
 
-Welcome to our website!
-Bienvenue sur notre site web !
+They trust you
+On vous fait confiance
 
-We are a professional company offering quality products and good service to all our customers. Please contact us for more information about our products.
-Nous sommes une entreprise professionnelle qui offre des produits de qualité et un bon service à tous nos clients. Contactez-nous pour plus d’informations sur nos produits.
+People judge in seconds. A beautiful website makes them stay.
+On juge en quelques secondes. Un beau site donne envie de rester.
 
-Price: 48,000 MAD
-Prix : 48 000 MAD
+They buy
+On achète
 
-CLICK HERE
-CLIQUEZ ICI
+They order, book or pay at any hour, even when you are closed.
+On commande, réserve ou paie à toute heure, même quand vous êtes fermé.
 
-Best viewed on a computer
-À consulter sur un ordinateur
+Every website includes
+Inclus dans chaque site
 
-Compare an ordinary website with ours
-Comparez un site ordinaire avec le nôtre
+Your own address
+Votre propre adresse
 
-Then we build the real one, and it looks after itself.
-Ensuite nous créons le vrai, et il s’occupe de tout.
+Right on every screen
+Parfait sur chaque écran
 
-The first result
-Le premier résultat
+Phones first, then tablets and computers.
+D’abord le téléphone, puis tablette et ordinateur.
 
-Benvenuti
-=
+Fast and protected
+Rapide et protégé
 
-Tell us your idea. We will show you how it looks.
-Racontez-nous votre idée. Nous vous montrerons à quoi elle ressemble.
+It opens quickly and protects your visitors.
+Il s’ouvre vite et protège vos visiteurs.
 
-Philosophy, history, languages
-Philosophie, histoire, langues
+Ready for Google
+Prêt pour Google
 
-Lawyer, Rabat
-Avocate, Rabat
+People who look for you can find you.
+Ceux qui vous cherchent vous trouvent.
 
-“She explained everything.”
-« Elle m’a tout expliqué. »
+Your clients’ languages
+Les langues de vos clients
+
+One website, in every language you need.
+Un seul site, dans toutes les langues utiles.
+
+Changes by message
+Modifié sur un message
+
+A new price or photo? Just write to us.
+Un prix, une photo ? Écrivez-nous.

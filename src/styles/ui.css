@@ -1,5 +1,5 @@
 /* the example websites inside the opening scenes: type and fine lines on the photograph, no boxes */
-.scene--ui{--veil:linear-gradient(90deg,#16060ce0 0,#16060c8c 34%,#16060c00 55%,#16060cb3 74%,#16060ce0 100%),linear-gradient(0deg,#16060cd9 0,#16060c00 28%),linear-gradient(180deg,#16060c99 0,#16060c00 24%)}
+.scene--ui{--veil:linear-gradient(90deg,#16060ce0 0,#16060c8c 34%,#16060c00 55%,#16060cb3 74%,#16060ce0 100%),linear-gradient(0deg,#16060cd9 0,#16060c00 28%),linear-gradient(180deg,#16060ccc 0,#16060c80 11%,#16060c00 28%)}
 .ui__n{font:400 clamp(2.4rem,3.9vw,4.4rem)/.94 var(--serif);letter-spacing:-.035em;text-wrap:balance}.ui__k{color:#ffffffd9}.scene__ui>.ui__k+*{margin-top:-.3rem}
 .ui__l div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid #ffffff66;padding:.62rem 0}.ui__l dd{font:400 1.7rem/1.1 var(--serif);letter-spacing:-.02em;white-space:nowrap}.ui__l--shop dd{font-size:1.35rem}
 .ui__go{display:flex;justify-content:space-between;align-items:center;border-block:1px solid #fff;padding:.85rem 0;font-weight:500}.live .is-on .ui__go .ico{animation:nudge 2.8s 2.4s infinite}@keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateX(.35rem)}}

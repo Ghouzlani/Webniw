@@ -1,5 +1,3 @@
-## academy !code
-
 ## all
 
 French
@@ -18,12 +16,6 @@ Ouvrez votre académie en ligne
 
 Open your own online academy.
 Ouvrez votre académie en ligne.
-
-For schools and learning centres.
-Pour les écoles et les centres de formation.
-
-Talk to us
-Parlons-en
 
 Parts of the academy
 Les parties de l’académie
@@ -55,30 +47,6 @@ Cours vidéo
 Summary to print
 Résumé à imprimer
 
-You send
-Vous envoyez
-
-Notes, slides, a textbook chapter or a voice message.
-Notes, diapos, chapitre de manuel ou message vocal.
-
-We create
-Nous créons
-
-Videos, quizzes, exams and summaries, in your style.
-Vidéos, quiz, examens et résumés, dans votre style.
-
-You approve
-Vous validez
-
-Nothing reaches a student before you say yes.
-Rien n’arrive aux élèves sans votre accord.
-
-Teaching on your own?
-Vous enseignez en solo ?
-
-See professionals
-Voir l’offre solo
-
 Four moments in an online academy: a live class, a quiz, an AI tutor and a certificate.
 Quatre moments d’une académie en ligne : un cours en direct, un quiz, un tuteur IA et un certificat.
 
@@ -97,59 +65,17 @@ Mars
 The red spot is a storm. It is wider than the Earth.
 La tache rouge est une tempête. Elle est plus large que la Terre.
 
-Take a lesson
-Suivre une leçon
-
 Live class
 En direct
 
 Quiz
 =
 
-Take a one-minute lesson
-Une leçon en une minute
-
-This is what your students get.
-Voilà ce que vivent vos élèves.
-
-Play the lesson
-Lancer la leçon
-
-You
-Vous
-
-passed Pythagoras in one minute
-avez réussi Pythagore en une minute
-
 No. 0419
 N° 0419
 
-Watch
-Regarder
-
-Answer
-Répondre
-
-Ask
-Demander
-
 Your whole school on one screen
 Toute votre école sur un écran
-
-28 students. You see every one.
-28 élèves. Vous voyez chacun.
-
-Nadia is stuck on lesson 4.
-Nadia bloque sur la leçon 4.
-
-The AI tutor helps her the same evening.
-Le tuteur IA l’aide le soir même.
-
-By morning, she is back on track.
-Au matin, elle a rattrapé la classe.
-
-Also possible: online payments, a parents’ view, groups and several languages.
-Aussi possible : paiement en ligne, espace parents, groupes et plusieurs langues.
 
 Oh! Now I see it.
 Ah ! Là, je comprends.
@@ -159,66 +85,6 @@ pourquoi au carré ??
 
 → show the tiles
 → montrer les carreaux
-
-Your notes
-Vos notes
-
-Our lesson
-Notre leçon
-
-Your notes, then our lesson
-Vos notes, puis notre leçon
-
-What will your students learn?
-Qu’apprendront vos élèves ?
-
-We are a private school
-Nous sommes une école privée
-
-We are a tutoring centre
-Nous sommes un centre de soutien
-
-We teach languages
-Nous enseignons les langues
-
-Put a square on each side of the triangle.
-Posez un carré sur chaque côté du triangle.
-
-Nine small tiles here, sixteen there.
-Neuf carrés ici, seize carrés là.
-
-Together they fill the big one. Twenty-five.
-Ensemble, ils remplissent le grand. Vingt-cinq.
-
-What is it for?
-À quoi ça sert ?
-
-Test me
-Testez-moi
-
-Because each side is multiplied by itself. Three times three makes nine tiles.
-Parce que chaque côté est multiplié par lui-même. Trois fois trois font neuf carreaux.
-
-To find a distance you cannot measure. A ladder, a roof, a shortcut.
-Pour trouver une distance impossible à mesurer. Une échelle, un toit, un raccourci.
-
-Your turn. The short sides are six and eight. How long is the third?
-À vous. Les petits côtés mesurent six et huit. Combien mesure le troisième ?
-
-Almost. Thirty-six and sixty-four make a hundred. Which number times itself is a hundred?
-Presque. Trente-six plus soixante-quatre, cela fait cent. Quel nombre, multiplié par lui-même, donne cent ?
-
-Ten. Exactly right.
-Dix. Bravo, c’est la bonne réponse.
-
-You passed. Here is your certificate.
-C’est réussi. Voici votre certificat.
-
-Give your students this
-Je le veux pour mes élèves
-
-Take it again
-Recommencer
 
 Live, 28 students are here
 En direct, 28 élèves sont là
@@ -250,9 +116,6 @@ On ne le sait pas vraiment. Et vous, qu’en pensez-vous ?
 has passed History of architecture
 a réussi Histoire de l’architecture
 
-A school that stays open long after the last bell.
-Une école qui reste ouverte bien après la dernière sonnerie.
-
 History of architecture
 Histoire de l’architecture
 
@@ -262,15 +125,6 @@ Leçon
 Mark
 Note
 
-Walk through a finished academy.
-Visitez une académie terminée.
-
-Open Atlas Academy
-Ouvrir l’Académie Atlas
-
-With Premium you teach, and we do the filming, the quizzes and the summaries.
-Avec Premium, vous enseignez. Nous faisons les vidéos, les quiz et les résumés.
-
 I don’t get why it doesn’t fall down.
 Je ne comprends pas pourquoi ça tient debout.
 
@@ -279,3 +133,63 @@ Chaque pierre s’appuie sur la suivante. Si on en enlève une, que se passe-t-i
 
 Oh! Now I see it.
 Ah ! Maintenant je vois.
+
+has passed the theorem of Pythagoras
+a réussi le théorème de Pythagore
+
+One lesson, from start to finish
+Une leçon, du début à la fin
+
+They watch
+Ils regardent
+
+Short videos they can pause and see again.
+Des vidéos courtes, à mettre en pause et à revoir.
+
+They practise
+Ils s’exercent
+
+A quiz after each lesson shows what they have understood.
+Un quiz après chaque leçon montre ce qu’ils ont compris.
+
+They pass
+Ils réussissent
+
+At the end, a certificate with their name.
+À la fin, un certificat à leur nom.
+
+You see every student
+Vous voyez chaque élève
+
+Lessons, progress and marks, always up to date.
+Leçons, progrès et notes, toujours à jour.
+
+The AI tutor helps
+Le tuteur IA aide
+
+Nadia is stuck on lesson 4. The tutor explains it the same evening.
+Nadia bloque sur la leçon 4. Le tuteur la lui explique le soir même.
+
+Nobody falls behind
+Personne ne décroche
+
+By morning Nadia is back on track, and you know it.
+Au matin, Nadia a rattrapé son retard, et vous le savez.
+
+You send your notes
+Vous envoyez vos notes
+
+Slides, a textbook chapter or a voice message work too.
+Des diapositives, un chapitre ou un message vocal conviennent aussi.
+
+We make the lesson
+Nous créons la leçon
+
+With Premium we film it and write the quiz, the flashcards and the summary. You approve everything first.
+Avec Premium, nous la filmons et rédigeons le quiz, les fiches et le résumé. Vous validez tout avant.
+
+See a finished academy.
+Voyez une académie terminée.
+
+Let’s build your academy.
+Créons votre académie.

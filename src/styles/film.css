@@ -1,12 +1,11 @@
 /* ---------- the film: all sections share one screen, scrolling plays the passage between them (js/lib/film.js) ---------- */
 .film__h,.film__u{position:absolute;left:0;top:0;width:0;visibility:hidden;height:100svh}.film__u{height:100lvh}.film__d{display:none}
-.film main{position:relative;height:calc(var(--pics)*100lvh);background:var(--ink)}.film #film{position:sticky;top:0;height:100dvh;overflow:clip;isolation:isolate;background:var(--ink)}
+.film main{position:relative;height:calc(var(--pics)*100lvh);background:var(--ink)}.film body{background:var(--ink)}.film #film{position:sticky;top:0;height:100dvh;overflow:clip;isolation:isolate;background:var(--ink)}
 .film .act.act{position:absolute;inset:0;z-index:1;width:100%;height:100%;min-height:0;max-height:none;overflow:clip}.film .act.is-tall{overflow:hidden}
 /* waiting sections stand beside the screen: their pictures rest, and screen readers still find them */
 .film .act:not(.is-here){translate:-200vw 0}
 .film .film__d{display:block;position:absolute;inset:0;z-index:2;background:var(--ink);opacity:0;pointer-events:none}.film #film>.silk{z-index:4}
-.film .act .scene__bg{scale:var(--z,1)}.film .four.is-mid{background:none}.film .four.is-mid h2{visibility:hidden}
-.film--touch{scroll-snap-type:y mandatory}.film__s{position:absolute;left:0;top:calc(var(--k)*100lvh);width:1px;height:100lvh;visibility:hidden;scroll-snap-align:start;scroll-snap-stop:always}.film--touch .foot{scroll-snap-align:end}html:not(.film) .film__s{display:none}
+.film .act .scene__bg{scale:var(--z,1)}.film .four.is-mid{background:none}.film .four.is-mid li{border-color:#0000!important}.film .four.is-mid h2{visibility:hidden}
 .film .nav:not(.is-over)::before{content:none}.film .nav.is-away{translate:none;visibility:visible}
 
 /* ---------- a story in a few pictures: what happens on the picture, the sentences beside it ---------- */
@@ -18,7 +17,7 @@
 .js .story__l li{display:grid;grid-template-rows:auto 0fr;transition:color .6s,grid-template-rows .9s var(--io)}.js .story__l li p{min-height:0;overflow:hidden;opacity:0;transition:opacity .4s}.js .story__l .is-on{grid-template-rows:auto 1fr}.js .story__l .is-on p{opacity:1;transition:opacity .8s .35s}.story__l .is-on{color:#fff}.story__l .is-on p{padding-top:.4rem}.story__l :is(.is-on,.is-done)::before{transform:none}
 /* the free half of the screen, where the picture of the story is */
 .story__r{position:absolute;left:calc(var(--edge) + min(40vw,40rem) + clamp(2rem,5vw,6rem));right:var(--edge);top:calc(var(--nav) + clamp(.4rem,3svh,2.4rem));bottom:clamp(1.4rem,6svh,4rem)}
-.story--light{background:var(--paper)}.story--light .story__l li{border-color:var(--line);color:#16060ca6}.story--light .story__l li::before{background:var(--ink)}.story--light .story__l p{color:var(--soft)}.story--light .story__l .is-on{color:var(--ink)}
+.story--light{background:var(--paper)}.story--light .story__l li{border-color:var(--line);color:#16060cb8}.story--light .story__l li::before{background:var(--ink)}.story--light .story__l p{color:var(--soft)}.story--light .story__l .is-on{color:var(--ink)}
 /* without the film the story stays in place while the page scrolls past it */
 @media (min-height:33.75rem){.js:not(.film) .story{height:calc(var(--beats,3)*90svh)}.js:not(.film) .story__v{position:sticky;top:0;height:100svh}}
 @media (max-width:60rem){
@@ -30,14 +29,18 @@
 }
 
 /* ---------- the door to a whole example website ---------- */
-.demo a{position:relative;isolation:isolate;display:grid;align-items:end;height:100%;min-height:min(100svh,62rem);padding:0 var(--edge) clamp(1.8rem,8svh,5rem);overflow:hidden;background:var(--ink);color:#fff;text-decoration:none;outline-offset:-8px}.film .demo a{min-height:0}.demo .scene__bg{z-index:-2}.demo .scene__bg img{transition:transform 2.4s var(--out)}.demo a:hover .scene__bg img{transform:scale(1.045)}.demo a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#16060ce0 0,#16060c73 34%,#16060c1a 66%),linear-gradient(180deg,#16060cb3,#16060c00 22%)}
+.demo a{position:relative;isolation:isolate;display:grid;align-items:end;height:100%;min-height:min(100svh,62rem);padding:0 var(--edge) clamp(1.8rem,8svh,5rem);overflow:hidden;background:var(--ink);color:#fff;text-decoration:none;outline-offset:-8px}.film .demo a{min-height:0}.demo .scene__bg{z-index:-2}.demo .scene__bg img{transition:transform 2.4s var(--out)}.demo a:hover .scene__bg img{transform:scale(1.045)}.demo a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(68deg,#16060cd9 0,#16060c8c 34%,#16060c00 62%),linear-gradient(0deg,#16060cd9 0,#16060c66 34%,#16060c1a 66%),linear-gradient(180deg,#16060cbf,#16060c00 24%)}
 .demo__t{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.4rem 3rem}.demo__t>b{font:400 clamp(3rem,min(7.6vw,16svh),9.4rem)/.93 var(--serif);letter-spacing:-.038em;max-width:8em;text-wrap:balance}.demo a:hover .btn{color:#fff;--l:#fff0}.demo a:hover .btn::before{transform:none}.demo a:hover .btn .ico{transform:translateX(.25rem)}@media (max-width:60rem){.demo__t>b{font-size:clamp(2.9rem,min(14vw,10svh),6.4rem)}}
 
 /* ---------- the last section of every page: one sentence, one button ---------- */
 .end{position:relative;isolation:isolate;display:grid;align-items:center;min-height:min(100svh,66rem);padding:calc(var(--nav) + 1.5rem) var(--edge) 3.5rem;background:var(--ink);overflow:clip}.end .scene__bg{z-index:-2}.end::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--veil,linear-gradient(90deg,#16060ce6 0,#16060ca6 42%,#16060c26 78%),linear-gradient(0deg,#16060c99,#16060c00 40%),linear-gradient(180deg,#16060cbf,#16060c00 24%))}
 .end__in{display:grid;gap:clamp(1.3rem,4svh,2.6rem);justify-items:start;max-width:min(60vw,62rem)}.end h2{font-size:clamp(3rem,min(7.6vw,16svh),9.4rem);line-height:.93;letter-spacing:-.038em}.end__p{max-width:25em;font-size:clamp(1.0625rem,1.35vw,1.35rem);line-height:1.45;color:#ffffffe6}
-@media (max-width:60rem){.end{align-items:end;padding-bottom:max(3rem,env(safe-area-inset-bottom))}.end::before{background:var(--veil-s,linear-gradient(0deg,#16060cf2 0,#16060cbf 46%,#16060c33 78%,#16060c66 100%))}.end__in{max-width:38rem}.end h2{font-size:clamp(2.9rem,min(14vw,10svh),6.4rem)}}
+@media (max-width:60rem){.end{align-items:end;padding-bottom:max(3rem,env(safe-area-inset-bottom))}.end::before{background:var(--veil-s,linear-gradient(0deg,#16060cf2 0,#16060cbf 46%,#16060c4d 74%,#16060cb3 94%))}.end__in{max-width:38rem}.end h2{font-size:clamp(2.9rem,min(14vw,10svh),6.4rem)}}
 
 .foot{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.8rem;padding:.55rem var(--edge) max(.55rem,env(safe-area-inset-bottom));font-size:.875rem;color:var(--soft)}.foot p{margin-right:auto;padding:.6rem 0}.foot__links{display:flex;gap:0 1.5rem}.foot a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none}.foot a:hover{text-decoration:underline;text-underline-offset:.3em}.foot .langs{gap:1rem}.foot .langs a{min-width:0;font-size:0}.foot .langs a::after{content:attr(lang);text-transform:uppercase;font-size:.875rem}
 body:has(.end) .foot{background:var(--ink);color:#ffffffc7;--focus:#fff}
 @media (max-width:60rem){.foot p{flex-basis:100%;padding-bottom:0}.foot .langs{margin-left:auto}}
+@media (max-width:60rem) and (max-height:33.7rem){.story__v{min-height:37rem}.bg3__w b{top:56%!important}}
+@media (min-width:60.01rem){:lang(fr) .demo__t>b{max-width:10.4em}}
+/* up and down belong to the film, sideways and zoom to the browser */
+.film :is(main,.foot){touch-action:pan-x pinch-zoom}

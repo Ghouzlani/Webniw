@@ -1,1 +1,0 @@
-var s="webniw-project";function o(t,e){try{let r=JSON.parse(sessionStorage.getItem(s)||"{}");sessionStorage.setItem(s,JSON.stringify({...r,...t&&{kind:t},...e&&{note:e}}))}catch{}}export{s as a,o as b};

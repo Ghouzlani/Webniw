@@ -69,6 +69,6 @@ async function run() {
 await run();
 if (process.argv.includes('--watch') || process.argv.includes('--serve')) { let w; watch('src', { recursive: true }, () => { clearTimeout(w); w = setTimeout(() => run().catch((e) => console.error(e.message)), 120); }); }
 if (process.argv.includes('--serve')) {
-  const T = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.avif': 'image/avif', '.mp3': 'audio/mpeg', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.glb': 'model/gltf-binary', '.xml': 'application/xml', '.txt': 'text/plain' }, port = +process.env.PORT || 8120;
+  const T = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.avif': 'image/avif', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.glb': 'model/gltf-binary', '.xml': 'application/xml', '.txt': 'text/plain' }, port = +process.env.PORT || 8120;
   createServer((q, s) => { const p = decodeURIComponent(new URL(q.url, 'http://x').pathname); let f = join(OUT, p.endsWith('/') ? p + 'index.html' : p), c = 200; if (!extname(f)) f += '.html'; if (!existsSync(f)) { f = join(OUT, p.match(/^\/(fr)\//)?.[1] || '', '404.html'); c = 404; } s.writeHead(c, { 'content-type': T[extname(f)] || 'application/octet-stream' }); s.end(readFileSync(f)); }).listen(port, () => console.log(`http://localhost:${port}`));
 }
